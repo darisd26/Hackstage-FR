@@ -1,6 +1,7 @@
 // Ecranul 4 · top 5 (cel mai important). Primește brandul și rezultatul potrivirii (forma din anexe/18),
 // deci merge la fel pe mock și pe datele reale de la /api/match.
 
+import Link from "next/link";
 import type { CSSProperties } from "react";
 import { Logo } from "@/components/brand/Logo";
 import { Badge, BadgeDateFictive, BadgeGeneratCuAI, Button } from "@/components/ui";
@@ -27,7 +28,9 @@ export function EcranTop5({ brand, rezultat }: EcranTop5Props) {
   return (
     <main className={styles.ecran}>
       <header className={styles.bara}>
-        <Logo inaltime={32} />
+        <Link href="/" aria-label="OVRlap, înapoi la start" style={{ display: "inline-flex" }}>
+          <Logo inaltime={32} />
+        </Link>
         <BadgeDateFictive />
       </header>
 

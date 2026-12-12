@@ -1,0 +1,166 @@
+"use client";
+
+// Ecranul 2 · Firma și brief-ul (anexe/PLAN_DEZVOLTARE §7): site, produsul, despre firmă, brief liber.
+// Exemplele rapide (anexe/25) completează câmpurile. La „Generează amprenta”:
+// - exemplu ales → jobul de brand pe datele fixe ale brandului (/amprenta?brand=…);
+// - altfel → citirea live a site-ului lipit (/amprenta?url=…), care cere cheia AI pe server.
+
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { useState } from "react";
+import { Logo } from "@/components/brand/Logo";
+import { BadgeDateFictive, Button } from "@/components/ui";
+import styles from "./intrare.module.css";
+
+export interface ExempluBrief {
+  id: string;
+  nume: string;
+  /** calea site-ului fictiv, servit de aplicație: /site/brand-03 */
+  site: string;
+  produs: string;
+  detalii: string;
+  brief: string;
+}
+
+export interface EcranBriefProps {
+  exemple: ExempluBrief[];
+  initial: string | null;
+}
+
+export function EcranBrief({ exemple, initial }: EcranBriefProps) {
+  const router = useRouter();
+  const start = exemple.find((e) => e.id === initial) ?? null;
+  const [ales, setAles] = useState<string | null>(start?.id ?? null);
+  const [site, setSite] = useState(start?.site ?? "");
+  const [produs, setProdus] = useState(start?.produs ?? "");
+  const [detalii, setDetalii] = useState(start?.detalii ?? "");
+  const [brief, setBrief] = useState(start?.brief ?? "");
+  const [eroare, setEroare] = useState<string | null>(null);
+
+  function alege(e: ExempluBrief) {
+    setAles(e.id);
+    setSite(e.site);
+    setProdus(e.produs);
+    setDetalii(e.detalii);
+    setBrief(e.brief);
+    setEroare(null);
+  }
+
+  function genereaza() {
+    if (ales) {
+      router.push(`/amprenta?brand=${encodeURIComponent(ales)}`);
+      return;
+    }
+    const url = site.trim();
+    if (!/^https?:\/\//i.test(url)) {
+      setEroare("Lipește adresa completă a site-ului (cu https://) sau alege un exemplu de mai sus.");
+      return;
+    }
+    router.push(`/amprenta?url=${encodeURIComponent(url)}`);
+  }
+
+  // Dacă omul schimbă adresa site-ului, nu mai e exemplul ales.
+  function schimbaSite(v: string) {
+    setSite(v);
+    if (ales && v !== exemple.find((e) => e.id === ales)?.site) setAles(null);
+  }
+
+  return (
+    <main className={styles.ecran}>
+      <header className={styles.bara}>
+        <Link href="/" aria-label="OVRlap, înapoi la start">
+          <Logo inaltime={32} />
+        </Link>
+        <BadgeDateFictive />
+      </header>
+
+      <div className={styles.antet}>
+        <p className={`mono ${styles.eticheta}`}>Pasul 1 din 3 · Firma ta</p>
+        <h1 className={styles.titluPagina}>Spune-ne ce vinzi și ce vrei de la campanie</h1>
+        <p className={styles.explicatie}>
+          Lipești site-ul și scrii brief-ul în cuvintele tale. AI-ul citește tot și face amprenta brandului; pe ea o compară
+          formula cu creatorii.
+        </p>
+      </div>
+
+      <p className={`mono ${styles.eticheta}`}>Exemple rapide</p>
+      <div className={styles.chipuri} role="group" aria-label="Exemple rapide">
+        {exemple.map((e) => (
+          <button key={e.id} type="button" className={styles.chip} aria-pressed={ales === e.id} onClick={() => alege(e)}>
+            {e.nume}
+          </button>
+        ))}
+      </div>
+
+      <form
+        className={styles.formular}
+        onSubmit={(ev) => {
+          ev.preventDefault();
+          genereaza();
+        }}
+      >
+        <div className={styles.camp}>
+          <label className={styles.label} htmlFor="site">
+            Site-ul firmei
+          </label>
+          <div className={styles.campRand}>
+            <input
+              id="site"
+              className={styles.input}
+              type="text"
+              inputMode="url"
+              placeholder="https://firma-ta.ro"
+              value={site}
+              onChange={(e) => schimbaSite(e.target.value)}
+            />
+            {ales && site.startsWith("/site/") && (
+              <a className={styles.link} href={site} target="_blank" rel="noreferrer">
+                Vezi site-ul
+              </a>
+            )}
+          </div>
+        </div>
+
+        <div className={styles.camp}>
+          <label className={styles.label} htmlFor="produs">
+            Produsul pe care îl promovezi
+          </label>
+          <input id="produs" className={styles.input} value={produs} onChange={(e) => setProdus(e.target.value)} />
+        </div>
+
+        <div className={styles.camp}>
+          <label className={styles.label} htmlFor="detalii">
+            Despre firmă
+          </label>
+          <textarea id="detalii" className={styles.textarea} value={detalii} onChange={(e) => setDetalii(e.target.value)} />
+        </div>
+
+        <div className={styles.camp}>
+          <label className={styles.label} htmlFor="brief">
+            Brief-ul, în cuvintele tale
+          </label>
+          <textarea
+            id="brief"
+            className={styles.textarea}
+            placeholder="Pe cine vrei să atingi, ce ton, ce nu vrei să apară, pe ce platformă, ce buget."
+            value={brief}
+            onChange={(e) => setBrief(e.target.value)}
+          />
+        </div>
+
+        <div className={styles.subsol}>
+          {eroare ? (
+            <p className={styles.eroare} role="alert">
+              {eroare}
+            </p>
+          ) : (
+            <p className={styles.explicatie}>Durează câteva secunde. Vezi fiecare pas pe care îl face AI-ul.</p>
+          )}
+          <Button varianta="principal" type="submit">
+            Generează amprenta
+          </Button>
+        </div>
+      </form>
+    </main>
+  );
+}

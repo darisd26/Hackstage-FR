@@ -229,7 +229,7 @@ function construiesteCitire(url: string, text: string, a: CitireSiteAi): CitireS
   };
 }
 
-function construiesteAmprenta(d: {
+export function construiesteAmprenta(d: {
   brand: BrandFix | undefined;
   urlSite: string;
   citire: CitireSite | null;
