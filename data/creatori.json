@@ -1,0 +1,7674 @@
+[
+  {
+    "id": "c01",
+    "handle": "@marius.pe.scena",
+    "nume_afisat": "Marius Pe Scena",
+    "initiale": "MP",
+    "nisa": "muzica",
+    "nisa_afisata": "Muzică / festival",
+    "oras": "București",
+    "platforme": {
+      "tiktok": 820000,
+      "instagram": 205000,
+      "youtube": 239000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 820000,
+    "vizualizari_medii": 240000,
+    "er": 4.4,
+    "q": 11,
+    "comentarii_generice": 22,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 55,
+        "25-34": 35,
+        "35-44": 10,
+        "45+": 0
+      },
+      "gen": {
+        "B": 62,
+        "F": 38
+      },
+      "orase": [
+        {
+          "oras": "București",
+          "procent": 37
+        },
+        {
+          "oras": "Cluj",
+          "procent": 5
+        },
+        {
+          "oras": "Iași",
+          "procent": 5
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 4
+        },
+        {
+          "oras": "Brașov",
+          "procent": 3
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 46
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      539903,
+      548042,
+      563543,
+      589493,
+      614204,
+      646703,
+      672848,
+      683558,
+      713940,
+      747851,
+      785616,
+      820000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 3600,
+    "campanii": [
+      {
+        "brand": "Pixel Arena",
+        "industrie": "gaming",
+        "data": "2026-05",
+        "vizualizari": 93600,
+        "la_timp": true
+      },
+      {
+        "brand": "Nordic Sport",
+        "industrie": "echipament sport",
+        "data": "2026-04",
+        "vizualizari": 97400,
+        "la_timp": true
+      },
+      {
+        "brand": "Burger Strada",
+        "industrie": "restaurante",
+        "data": "2026-02",
+        "vizualizari": 97600,
+        "la_timp": false
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c01-k01",
+        "data": "2026-12-10",
+        "format": "live/scenă",
+        "vizualizari": 509773,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Live: o piesă nouă, prima ascultare"
+      },
+      {
+        "id": "c01-k02",
+        "data": "2026-12-02",
+        "format": "live/scenă",
+        "vizualizari": 517849,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Live: ce iau cu mine la un festival"
+      },
+      {
+        "id": "c01-k03",
+        "data": "2026-11-18",
+        "format": "vorbit la cameră",
+        "vizualizari": 71377,
+        "sponsorizat": "Croșetă",
+        "intrebari_produs": 2,
+        "descriere": "Colaborare cu Croșetă: ziua dinaintea unui spectacol. #parteneriat"
+      },
+      {
+        "id": "c01-k04",
+        "data": "2026-11-12",
+        "format": "trend pe sunet",
+        "vizualizari": 130354,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: o seară de concert într-un club mic"
+      },
+      {
+        "id": "c01-k05",
+        "data": "2026-10-31",
+        "format": "trend pe sunet",
+        "vizualizari": 178442,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: sunetul de la un mixer vechi"
+      },
+      {
+        "id": "c01-k06",
+        "data": "2026-10-21",
+        "format": "vorbit la cameră",
+        "vizualizari": 71377,
+        "sponsorizat": "Studio Verde",
+        "intrebari_produs": 2,
+        "descriere": "Colaborare cu Studio Verde: repetiție cu trupa. #parteneriat"
+      },
+      {
+        "id": "c01-k07",
+        "data": "2026-10-12",
+        "format": "live/scenă",
+        "vizualizari": 496811,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Live: interviu cu o trupă locală"
+      },
+      {
+        "id": "c01-k08",
+        "data": "2026-10-02",
+        "format": "trend pe sunet",
+        "vizualizari": 177435,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: cum aleg melodiile pentru o seară"
+      },
+      {
+        "id": "c01-k09",
+        "data": "2026-09-23",
+        "format": "vorbit la cameră",
+        "vizualizari": 71377,
+        "sponsorizat": "Pâine Bună",
+        "intrebari_produs": 2,
+        "descriere": "Colaborare cu Pâine Bună: culise înainte de concert. #parteneriat"
+      },
+      {
+        "id": "c01-k10",
+        "data": "2026-09-12",
+        "format": "trend pe sunet",
+        "vizualizari": 175205,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: playlist pentru drumul spre festival"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "muzică",
+        "petrecere și festival",
+        "energie",
+        "rebel",
+        "comunitate"
+      ],
+      "ton": {
+        "umor": 0.4,
+        "seriozitate": 0.3,
+        "energie": 0.9,
+        "eleganta": 0.3,
+        "autenticitate": 0.7,
+        "controversa": 0.2
+      },
+      "subiecte": [],
+      "rezumat": "Muzică / festival din București, cu accent pe muzică, petrecere și festival, energie. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c02",
+    "handle": "@ana.vinyl",
+    "nume_afisat": "Ana Vinyl",
+    "initiale": "AV",
+    "nisa": "muzica",
+    "nisa_afisata": "Muzică / festival",
+    "oras": "Cluj",
+    "platforme": {
+      "instagram": 190000,
+      "tiktok": 136000,
+      "youtube": 34000
+    },
+    "platforma_principala": "instagram",
+    "urmaritori": 190000,
+    "vizualizari_medii": 60000,
+    "er": 5.1,
+    "q": 14,
+    "comentarii_generice": 18,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 48,
+        "25-34": 40,
+        "35-44": 12,
+        "45+": 0
+      },
+      "gen": {
+        "B": 39,
+        "F": 61
+      },
+      "orase": [
+        {
+          "oras": "Cluj",
+          "procent": 27
+        },
+        {
+          "oras": "Iași",
+          "procent": 9
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 9
+        },
+        {
+          "oras": "București",
+          "procent": 5
+        },
+        {
+          "oras": "Brașov",
+          "procent": 4
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 46
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      125221,
+      129468,
+      136604,
+      142716,
+      144178,
+      152418,
+      160782,
+      167495,
+      175791,
+      181690,
+      185774,
+      190000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 900,
+    "campanii": [
+      {
+        "brand": "Pixel Arena",
+        "industrie": "gaming",
+        "data": "2026-08",
+        "vizualizari": 49600,
+        "la_timp": true
+      },
+      {
+        "brand": "Nordic Sport",
+        "industrie": "echipament sport",
+        "data": "2026-07",
+        "vizualizari": 57600,
+        "la_timp": true
+      },
+      {
+        "brand": "Studio Verde",
+        "industrie": "design interior",
+        "data": "2026-01",
+        "vizualizari": 70600,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c02-k01",
+        "data": "2026-12-10",
+        "format": "vorbit la cameră",
+        "vizualizari": 115921,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: interviu cu o trupă locală"
+      },
+      {
+        "id": "c02-k02",
+        "data": "2026-12-02",
+        "format": "vlog",
+        "vizualizari": 42582,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: culise înainte de concert"
+      },
+      {
+        "id": "c02-k03",
+        "data": "2026-11-22",
+        "format": "vlog",
+        "vizualizari": 43067,
+        "sponsorizat": "Pâine Bună",
+        "intrebari_produs": 4,
+        "descriere": "Colaborare cu Pâine Bună: repetiție cu trupa. #parteneriat"
+      },
+      {
+        "id": "c02-k04",
+        "data": "2026-11-12",
+        "format": "trend pe sunet",
+        "vizualizari": 38510,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: cum aleg melodiile pentru o seară"
+      },
+      {
+        "id": "c02-k05",
+        "data": "2026-10-31",
+        "format": "vorbit la cameră",
+        "vizualizari": 105985,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: ce iau cu mine la un festival"
+      },
+      {
+        "id": "c02-k06",
+        "data": "2026-10-21",
+        "format": "vlog",
+        "vizualizari": 35300,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: o piesă nouă, prima ascultare"
+      },
+      {
+        "id": "c02-k07",
+        "data": "2026-10-12",
+        "format": "vorbit la cameră",
+        "vizualizari": 119863,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: ziua dinaintea unui spectacol"
+      },
+      {
+        "id": "c02-k08",
+        "data": "2026-10-03",
+        "format": "vlog",
+        "vizualizari": 43143,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: o seară de concert într-un club mic"
+      },
+      {
+        "id": "c02-k09",
+        "data": "2026-09-21",
+        "format": "trend pe sunet",
+        "vizualizari": 28490,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: playlist pentru drumul spre festival"
+      },
+      {
+        "id": "c02-k10",
+        "data": "2026-09-12",
+        "format": "vlog",
+        "vizualizari": 27139,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: sunetul de la un mixer vechi"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "muzică",
+        "creativitate",
+        "autenticitate",
+        "minimalism"
+      ],
+      "ton": {
+        "umor": 0.4,
+        "seriozitate": 0.3,
+        "energie": 0.9,
+        "eleganta": 0.3,
+        "autenticitate": 0.7,
+        "controversa": 0.2
+      },
+      "subiecte": [],
+      "rezumat": "Muzică / festival din Cluj, cu accent pe muzică, creativitate, autenticitate. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c03",
+    "handle": "@dj.raul.ro",
+    "nume_afisat": "Dj Raul Ro",
+    "initiale": "DR",
+    "nisa": "muzica",
+    "nisa_afisata": "Muzică / festival",
+    "oras": "București",
+    "platforme": {
+      "tiktok": 410000,
+      "instagram": 190000,
+      "youtube": 114000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 410000,
+    "vizualizari_medii": 130000,
+    "er": 4,
+    "q": 10,
+    "comentarii_generice": 25,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 60,
+        "25-34": 30,
+        "35-44": 10,
+        "45+": 0
+      },
+      "gen": {
+        "B": 58,
+        "F": 42
+      },
+      "orase": [
+        {
+          "oras": "București",
+          "procent": 40
+        },
+        {
+          "oras": "Brașov",
+          "procent": 9
+        },
+        {
+          "oras": "Cluj",
+          "procent": 5
+        },
+        {
+          "oras": "Iași",
+          "procent": 5
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 4
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 37
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      287966,
+      293386,
+      303887,
+      317976,
+      325740,
+      344065,
+      354850,
+      365759,
+      371593,
+      393779,
+      404577,
+      410000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 1950,
+    "campanii": [
+      {
+        "brand": "Ritm Fest",
+        "industrie": "festival de muzică",
+        "data": "2026-11",
+        "vizualizari": 149000,
+        "la_timp": true
+      },
+      {
+        "brand": "Burger Strada",
+        "industrie": "restaurante",
+        "data": "2026-06",
+        "vizualizari": 155000,
+        "la_timp": true
+      },
+      {
+        "brand": "Nordic Sport",
+        "industrie": "echipament sport",
+        "data": "2026-05",
+        "vizualizari": 121600,
+        "la_timp": true
+      },
+      {
+        "brand": "Pâine Bună",
+        "industrie": "alimente",
+        "data": "2026-03",
+        "vizualizari": 135500,
+        "la_timp": true
+      },
+      {
+        "brand": "Vânt Bike",
+        "industrie": "biciclete",
+        "data": "2026-02",
+        "vizualizari": 167700,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c03-k01",
+        "data": "2026-12-10",
+        "format": "trend pe sunet",
+        "vizualizari": 236292,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: o seară de concert într-un club mic"
+      },
+      {
+        "id": "c03-k02",
+        "data": "2026-11-30",
+        "format": "trend pe sunet",
+        "vizualizari": 236017,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: culise înainte de concert"
+      },
+      {
+        "id": "c03-k03",
+        "data": "2026-11-21",
+        "format": "vorbit la cameră",
+        "vizualizari": 96768,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: repetiție cu trupa"
+      },
+      {
+        "id": "c03-k04",
+        "data": "2026-11-12",
+        "format": "vorbit la cameră",
+        "vizualizari": 97590,
+        "sponsorizat": "Ritm Fest",
+        "intrebari_produs": 5.5,
+        "descriere": "Am fost la Ritm Fest, cel mai tare weekend din noiembrie. #ritmfest #parteneriat"
+      },
+      {
+        "id": "c03-k05",
+        "data": "2026-10-31",
+        "format": "vorbit la cameră",
+        "vizualizari": 89782,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: ce iau cu mine la un festival"
+      },
+      {
+        "id": "c03-k06",
+        "data": "2026-10-21",
+        "format": "trend pe sunet",
+        "vizualizari": 260064,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: o piesă nouă, prima ascultare"
+      },
+      {
+        "id": "c03-k07",
+        "data": "2026-10-12",
+        "format": "vorbit la cameră",
+        "vizualizari": 96235,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: sunetul de la un mixer vechi"
+      },
+      {
+        "id": "c03-k08",
+        "data": "2026-10-04",
+        "format": "vorbit la cameră",
+        "vizualizari": 57103,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: interviu cu o trupă locală"
+      },
+      {
+        "id": "c03-k09",
+        "data": "2026-09-22",
+        "format": "vorbit la cameră",
+        "vizualizari": 75388,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: cum aleg melodiile pentru o seară"
+      },
+      {
+        "id": "c03-k10",
+        "data": "2026-09-12",
+        "format": "vorbit la cameră",
+        "vizualizari": 54761,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: playlist pentru drumul spre festival"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "muzică",
+        "petrecere și festival",
+        "energie"
+      ],
+      "ton": {
+        "umor": 0.4,
+        "seriozitate": 0.3,
+        "energie": 0.9,
+        "eleganta": 0.3,
+        "autenticitate": 0.7,
+        "controversa": 0.2
+      },
+      "subiecte": [],
+      "rezumat": "Muzică / festival din București, cu accent pe muzică, petrecere și festival, energie. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c04",
+    "handle": "@bianca.backstage",
+    "nume_afisat": "Bianca Backstage",
+    "initiale": "BB",
+    "nisa": "muzica",
+    "nisa_afisata": "Muzică / festival",
+    "oras": "Timișoara",
+    "platforme": {
+      "tiktok": 38000,
+      "instagram": 17000,
+      "youtube": 10000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 38000,
+    "vizualizari_medii": 16000,
+    "er": 8.2,
+    "q": 16,
+    "comentarii_generice": 12,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 70,
+        "25-34": 22,
+        "35-44": 8,
+        "45+": 0
+      },
+      "gen": {
+        "B": 43,
+        "F": 57
+      },
+      "orase": [
+        {
+          "oras": "Timișoara",
+          "procent": 32
+        },
+        {
+          "oras": "Iași",
+          "procent": 6
+        },
+        {
+          "oras": "Brașov",
+          "procent": 6
+        },
+        {
+          "oras": "București",
+          "procent": 3
+        },
+        {
+          "oras": "Cluj",
+          "procent": 3
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 50
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      25990,
+      26353,
+      27623,
+      28897,
+      29831,
+      30963,
+      31783,
+      33253,
+      33805,
+      35008,
+      36134,
+      38000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 250,
+    "campanii": [
+      {
+        "brand": "Vânt Bike",
+        "industrie": "biciclete",
+        "data": "2026-04",
+        "vizualizari": 13400,
+        "la_timp": true
+      },
+      {
+        "brand": "Pâine Bună",
+        "industrie": "alimente",
+        "data": "2026-03",
+        "vizualizari": 17600,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c04-k01",
+        "data": "2026-12-10",
+        "format": "vlog",
+        "vizualizari": 32500,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: ce iau cu mine la un festival"
+      },
+      {
+        "id": "c04-k02",
+        "data": "2026-11-28",
+        "format": "live/scenă",
+        "vizualizari": 11741,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Live: playlist pentru drumul spre festival"
+      },
+      {
+        "id": "c04-k03",
+        "data": "2026-11-18",
+        "format": "trend pe sunet",
+        "vizualizari": 6828,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: o piesă nouă, prima ascultare"
+      },
+      {
+        "id": "c04-k04",
+        "data": "2026-11-08",
+        "format": "trend pe sunet",
+        "vizualizari": 9415,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: culise înainte de concert"
+      },
+      {
+        "id": "c04-k05",
+        "data": "2026-10-30",
+        "format": "vlog",
+        "vizualizari": 32063,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: ziua dinaintea unui spectacol"
+      },
+      {
+        "id": "c04-k06",
+        "data": "2026-10-20",
+        "format": "live/scenă",
+        "vizualizari": 11475,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Live: cum aleg melodiile pentru o seară"
+      },
+      {
+        "id": "c04-k07",
+        "data": "2026-10-10",
+        "format": "trend pe sunet",
+        "vizualizari": 12712,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: sunetul de la un mixer vechi"
+      },
+      {
+        "id": "c04-k08",
+        "data": "2026-10-01",
+        "format": "trend pe sunet",
+        "vizualizari": 6938,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: interviu cu o trupă locală"
+      },
+      {
+        "id": "c04-k09",
+        "data": "2026-09-20",
+        "format": "trend pe sunet",
+        "vizualizari": 7605,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: repetiție cu trupa"
+      },
+      {
+        "id": "c04-k10",
+        "data": "2026-09-12",
+        "format": "vlog",
+        "vizualizari": 28723,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: o seară de concert într-un club mic"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "muzică",
+        "petrecere și festival",
+        "local / românesc",
+        "comunitate"
+      ],
+      "ton": {
+        "umor": 0.4,
+        "seriozitate": 0.3,
+        "energie": 0.9,
+        "eleganta": 0.3,
+        "autenticitate": 0.7,
+        "controversa": 0.2
+      },
+      "subiecte": [],
+      "rezumat": "Muzică / festival din Timișoara, cu accent pe muzică, petrecere și festival, local / românesc. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c05",
+    "handle": "@sound.of.iasi",
+    "nume_afisat": "Sound Of Iasi",
+    "initiale": "SO",
+    "nisa": "muzica",
+    "nisa_afisata": "Muzică / festival",
+    "oras": "Iași",
+    "platforme": {
+      "youtube": 95000,
+      "tiktok": 46000,
+      "instagram": 48000
+    },
+    "platforma_principala": "youtube",
+    "urmaritori": 95000,
+    "vizualizari_medii": 30000,
+    "er": 4.6,
+    "q": 13,
+    "comentarii_generice": 20,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 40,
+        "25-34": 42,
+        "35-44": 18,
+        "45+": 0
+      },
+      "gen": {
+        "B": 65,
+        "F": 35
+      },
+      "orase": [
+        {
+          "oras": "Iași",
+          "procent": 37
+        },
+        {
+          "oras": "Cluj",
+          "procent": 7
+        },
+        {
+          "oras": "Brașov",
+          "procent": 5
+        },
+        {
+          "oras": "București",
+          "procent": 4
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 3
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 44
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      62740,
+      63713,
+      66784,
+      68205,
+      71105,
+      73220,
+      77494,
+      79660,
+      83689,
+      85455,
+      90232,
+      95000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 450,
+    "campanii": [
+      {
+        "brand": "Nordic Sport",
+        "industrie": "echipament sport",
+        "data": "2026-08",
+        "vizualizari": 24900,
+        "la_timp": true
+      },
+      {
+        "brand": "Pixel Arena",
+        "industrie": "gaming",
+        "data": "2026-04",
+        "vizualizari": 28900,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c05-k01",
+        "data": "2026-12-10",
+        "format": "vlog",
+        "vizualizari": 24183,
+        "sponsorizat": "Croșetă",
+        "intrebari_produs": 4.6,
+        "descriere": "Colaborare cu Croșetă: ziua dinaintea unui spectacol. #parteneriat"
+      },
+      {
+        "id": "c05-k02",
+        "data": "2026-11-30",
+        "format": "live/scenă",
+        "vizualizari": 58968,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Live: interviu cu o trupă locală"
+      },
+      {
+        "id": "c05-k03",
+        "data": "2026-11-19",
+        "format": "vlog",
+        "vizualizari": 15557,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: sunetul de la un mixer vechi"
+      },
+      {
+        "id": "c05-k04",
+        "data": "2026-11-10",
+        "format": "live/scenă",
+        "vizualizari": 54116,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Live: o seară de concert într-un club mic"
+      },
+      {
+        "id": "c05-k05",
+        "data": "2026-10-29",
+        "format": "vlog",
+        "vizualizari": 15739,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: playlist pentru drumul spre festival"
+      },
+      {
+        "id": "c05-k06",
+        "data": "2026-10-20",
+        "format": "vlog",
+        "vizualizari": 15772,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: repetiție cu trupa"
+      },
+      {
+        "id": "c05-k07",
+        "data": "2026-10-10",
+        "format": "vlog",
+        "vizualizari": 20389,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: culise înainte de concert"
+      },
+      {
+        "id": "c05-k08",
+        "data": "2026-10-03",
+        "format": "vlog",
+        "vizualizari": 22839,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: cum aleg melodiile pentru o seară"
+      },
+      {
+        "id": "c05-k09",
+        "data": "2026-09-22",
+        "format": "vlog",
+        "vizualizari": 21228,
+        "sponsorizat": "Burger Strada",
+        "intrebari_produs": 11.4,
+        "descriere": "Colaborare cu Burger Strada: ce iau cu mine la un festival. #parteneriat"
+      },
+      {
+        "id": "c05-k10",
+        "data": "2026-09-12",
+        "format": "live/scenă",
+        "vizualizari": 51209,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Live: o piesă nouă, prima ascultare"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "muzică",
+        "educație",
+        "creativitate"
+      ],
+      "ton": {
+        "umor": 0.4,
+        "seriozitate": 0.3,
+        "energie": 0.9,
+        "eleganta": 0.3,
+        "autenticitate": 0.7,
+        "controversa": 0.2
+      },
+      "subiecte": [],
+      "rezumat": "Muzică / festival din Iași, cu accent pe muzică, educație, creativitate. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c06",
+    "handle": "@radu.farafiltru",
+    "nume_afisat": "Radu Farafiltru",
+    "initiale": "RF",
+    "nisa": "comedie",
+    "nisa_afisata": "Comedie",
+    "oras": "București",
+    "platforme": {
+      "tiktok": 640000,
+      "instagram": 196000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 640000,
+    "vizualizari_medii": 170000,
+    "er": 5.5,
+    "q": 15,
+    "comentarii_generice": 24,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 58,
+        "25-34": 32,
+        "35-44": 10,
+        "45+": 0
+      },
+      "gen": {
+        "B": 55,
+        "F": 45
+      },
+      "orase": [
+        {
+          "oras": "București",
+          "procent": 32
+        },
+        {
+          "oras": "Iași",
+          "procent": 8
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 6
+        },
+        {
+          "oras": "Cluj",
+          "procent": 3
+        },
+        {
+          "oras": "Brașov",
+          "procent": 3
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 48
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      459741,
+      475204,
+      492748,
+      500045,
+      521244,
+      526600,
+      546838,
+      569314,
+      580676,
+      614924,
+      631806,
+      640000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 2700,
+    "campanii": [
+      {
+        "brand": "Fulger Drink",
+        "industrie": "băuturi",
+        "data": "2026-11",
+        "vizualizari": 205900,
+        "la_timp": true
+      },
+      {
+        "brand": "Burger Strada",
+        "industrie": "restaurante",
+        "data": "2026-07",
+        "vizualizari": 150500,
+        "la_timp": true
+      },
+      {
+        "brand": "Sala 24",
+        "industrie": "fitness",
+        "data": "2026-05",
+        "vizualizari": 188500,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c06-k01",
+        "data": "2026-12-10",
+        "format": "trend pe sunet",
+        "vizualizari": 81380,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: când profa zice că examenul e ușor"
+      },
+      {
+        "id": "c06-k02",
+        "data": "2026-11-30",
+        "format": "vlog",
+        "vizualizari": 293637,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: alarma de dimineață și eu"
+      },
+      {
+        "id": "c06-k03",
+        "data": "2026-11-18",
+        "format": "trend pe sunet",
+        "vizualizari": 129304,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: colegul de apartament și frigiderul"
+      },
+      {
+        "id": "c06-k04",
+        "data": "2026-11-12",
+        "format": "trend pe sunet",
+        "vizualizari": 131040,
+        "sponsorizat": "Fulger Drink",
+        "intrebari_produs": 3.1,
+        "descriere": "Sesiunea de noapte merge doar cu un Fulger Drink rece. #fulgerdrink #reclama"
+      },
+      {
+        "id": "c06-k05",
+        "data": "2026-10-30",
+        "format": "trend pe sunet",
+        "vizualizari": 108989,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: prima zi la un job nou"
+      },
+      {
+        "id": "c06-k06",
+        "data": "2026-10-20",
+        "format": "trend pe sunet",
+        "vizualizari": 95406,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: drumul spre casă cu autobuzul"
+      },
+      {
+        "id": "c06-k07",
+        "data": "2026-10-14",
+        "format": "vlog",
+        "vizualizari": 347221,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: întâlnirea de familie de duminică"
+      },
+      {
+        "id": "c06-k08",
+        "data": "2026-10-03",
+        "format": "trend pe sunet",
+        "vizualizari": 108725,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: cum răspund la mesajele de grup"
+      },
+      {
+        "id": "c06-k09",
+        "data": "2026-09-20",
+        "format": "trend pe sunet",
+        "vizualizari": 111522,
+        "sponsorizat": "Pixel Arena",
+        "intrebari_produs": 5.5,
+        "descriere": "Colaborare cu Pixel Arena: sesiunea vs eu la 3 dimineața. #parteneriat"
+      },
+      {
+        "id": "c06-k10",
+        "data": "2026-09-12",
+        "format": "vlog",
+        "vizualizari": 292776,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: banii de chirie și alte glume"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "umor",
+        "energie",
+        "rebel",
+        "studenție"
+      ],
+      "ton": {
+        "umor": 0.9,
+        "seriozitate": 0.15,
+        "energie": 0.8,
+        "eleganta": 0.2,
+        "autenticitate": 0.7,
+        "controversa": 0.2
+      },
+      "subiecte": [],
+      "rezumat": "Comedie din București, cu accent pe umor, energie, rebel. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c07",
+    "handle": "@tudor.glumeste",
+    "nume_afisat": "Tudor Glumeste",
+    "initiale": "TG",
+    "nisa": "comedie",
+    "nisa_afisata": "Comedie",
+    "oras": "București",
+    "platforme": {
+      "tiktok": 410000,
+      "instagram": 95000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 410000,
+    "vizualizari_medii": 160000,
+    "er": 7.8,
+    "q": 17,
+    "comentarii_generice": 20,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 70,
+        "25-34": 25,
+        "35-44": 5,
+        "45+": 0
+      },
+      "gen": {
+        "B": 55,
+        "F": 45
+      },
+      "orase": [
+        {
+          "oras": "București",
+          "procent": 34
+        },
+        {
+          "oras": "Cluj",
+          "procent": 12
+        },
+        {
+          "oras": "Iași",
+          "procent": 9
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 7
+        },
+        {
+          "oras": "Brașov",
+          "procent": 5
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 33
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      320000,
+      331000,
+      342000,
+      351000,
+      360000,
+      368000,
+      377000,
+      385000,
+      392000,
+      398000,
+      404000,
+      410000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 2000,
+    "campanii": [
+      {
+        "brand": "Croială",
+        "industrie": "brand de haine",
+        "data": "2026-06",
+        "vizualizari": 168000,
+        "la_timp": true
+      },
+      {
+        "brand": "Farfurio",
+        "industrie": "aplicație de food delivery",
+        "data": "2026-09",
+        "vizualizari": 168000,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c07-k01",
+        "data": "2026-12-10",
+        "format": "skit",
+        "vizualizari": 130000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Skit: sesiunea vs eu la 3 dimineața"
+      },
+      {
+        "id": "c07-k02",
+        "data": "2026-12-01",
+        "format": "vlog",
+        "vizualizari": 150000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: planurile de weekend vs realitatea"
+      },
+      {
+        "id": "c07-k03",
+        "data": "2026-11-21",
+        "format": "skit",
+        "vizualizari": 160000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Skit: prima zi la un job nou"
+      },
+      {
+        "id": "c07-k04",
+        "data": "2026-11-08",
+        "format": "vlog",
+        "vizualizari": 140000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: întâlnirea de familie de duminică"
+      },
+      {
+        "id": "c07-k05",
+        "data": "2026-10-31",
+        "format": "skit",
+        "vizualizari": 155000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Skit: banii de chirie și alte glume"
+      },
+      {
+        "id": "c07-k06",
+        "data": "2026-10-23",
+        "format": "vlog",
+        "vizualizari": 145000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: drumul spre casă cu autobuzul"
+      },
+      {
+        "id": "c07-k07",
+        "data": "2026-10-14",
+        "format": "skit",
+        "vizualizari": 160000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Skit: alarma de dimineață și eu"
+      },
+      {
+        "id": "c07-k08",
+        "data": "2026-09-30",
+        "format": "vlog",
+        "vizualizari": 150000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: cum răspund la mesajele de grup"
+      },
+      {
+        "id": "c07-k09",
+        "data": "2026-09-21",
+        "format": "skit",
+        "vizualizari": 152250,
+        "sponsorizat": "Pixel Arena",
+        "intrebari_produs": 7.5,
+        "descriere": "Colaborare cu Pixel Arena: colegul de apartament și frigiderul. #parteneriat"
+      },
+      {
+        "id": "c07-k10",
+        "data": "2026-09-12",
+        "format": "skit",
+        "vizualizari": 157500,
+        "sponsorizat": "Burger Strada",
+        "intrebari_produs": 7.5,
+        "descriere": "Colaborare cu Burger Strada: când profa zice că examenul e ușor. #parteneriat"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "umor",
+        "energie",
+        "sport",
+        "studenție",
+        "preț accesibil",
+        "autenticitate"
+      ],
+      "ton": {
+        "umor": 0.9,
+        "seriozitate": 0.15,
+        "energie": 0.85,
+        "eleganta": 0.2,
+        "autenticitate": 0.8,
+        "controversa": 0.15
+      },
+      "subiecte": [],
+      "rezumat": "Comedie din București, cu accent pe umor, energie, sport. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c08",
+    "handle": "@ioana.si.atat",
+    "nume_afisat": "Ioana Si Atat",
+    "initiale": "IS",
+    "nisa": "comedie",
+    "nisa_afisata": "Comedie",
+    "oras": "Cluj",
+    "platforme": {
+      "tiktok": 52000,
+      "instagram": 12000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 52000,
+    "vizualizari_medii": 21000,
+    "er": 9,
+    "q": 18,
+    "comentarii_generice": 14,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 66,
+        "25-34": 26,
+        "35-44": 8,
+        "45+": 0
+      },
+      "gen": {
+        "B": 37,
+        "F": 63
+      },
+      "orase": [
+        {
+          "oras": "Cluj",
+          "procent": 40
+        },
+        {
+          "oras": "Iași",
+          "procent": 8
+        },
+        {
+          "oras": "București",
+          "procent": 6
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 6
+        },
+        {
+          "oras": "Brașov",
+          "procent": 3
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 37
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      33068,
+      33410,
+      34978,
+      36769,
+      38477,
+      40522,
+      42251,
+      44677,
+      46865,
+      47762,
+      50286,
+      52000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 350,
+    "campanii": [],
+    "clipuri": [
+      {
+        "id": "c08-k01",
+        "data": "2026-12-10",
+        "format": "trend pe sunet",
+        "vizualizari": 14464,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: colegul de apartament și frigiderul"
+      },
+      {
+        "id": "c08-k02",
+        "data": "2026-11-28",
+        "format": "trend pe sunet",
+        "vizualizari": 14600,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: întâlnirea de familie de duminică"
+      },
+      {
+        "id": "c08-k03",
+        "data": "2026-11-21",
+        "format": "vlog",
+        "vizualizari": 13140,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: prima zi la un job nou"
+      },
+      {
+        "id": "c08-k04",
+        "data": "2026-11-12",
+        "format": "vlog",
+        "vizualizari": 15130,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: cum răspund la mesajele de grup"
+      },
+      {
+        "id": "c08-k05",
+        "data": "2026-11-01",
+        "format": "vorbit la cameră",
+        "vizualizari": 38116,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: drumul spre casă cu autobuzul"
+      },
+      {
+        "id": "c08-k06",
+        "data": "2026-10-24",
+        "format": "trend pe sunet",
+        "vizualizari": 9305,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: alarma de dimineață și eu"
+      },
+      {
+        "id": "c08-k07",
+        "data": "2026-10-11",
+        "format": "vorbit la cameră",
+        "vizualizari": 41535,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: planurile de weekend vs realitatea"
+      },
+      {
+        "id": "c08-k08",
+        "data": "2026-09-30",
+        "format": "trend pe sunet",
+        "vizualizari": 10163,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: banii de chirie și alte glume"
+      },
+      {
+        "id": "c08-k09",
+        "data": "2026-09-24",
+        "format": "vorbit la cameră",
+        "vizualizari": 35763,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: când profa zice că examenul e ușor"
+      },
+      {
+        "id": "c08-k10",
+        "data": "2026-09-12",
+        "format": "vlog",
+        "vizualizari": 17784,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: sesiunea vs eu la 3 dimineața"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "umor",
+        "studenție",
+        "autenticitate",
+        "comunitate"
+      ],
+      "ton": {
+        "umor": 0.9,
+        "seriozitate": 0.15,
+        "energie": 0.8,
+        "eleganta": 0.2,
+        "autenticitate": 0.7,
+        "controversa": 0.2
+      },
+      "subiecte": [],
+      "rezumat": "Comedie din Cluj, cu accent pe umor, studenție, autenticitate. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c09",
+    "handle": "@costel.pariaza",
+    "nume_afisat": "Costel Pariaza",
+    "initiale": "CP",
+    "nisa": "comedie",
+    "nisa_afisata": "Comedie",
+    "oras": "Constanța",
+    "platforme": {
+      "tiktok": 300000,
+      "instagram": 121000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 300000,
+    "vizualizari_medii": 70000,
+    "er": 4.2,
+    "q": 9,
+    "comentarii_generice": 35,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 45,
+        "25-34": 40,
+        "35-44": 15,
+        "45+": 0
+      },
+      "gen": {
+        "B": 78,
+        "F": 22
+      },
+      "orase": [
+        {
+          "oras": "Constanța",
+          "procent": 26
+        },
+        {
+          "oras": "Brașov",
+          "procent": 8
+        },
+        {
+          "oras": "Cluj",
+          "procent": 7
+        },
+        {
+          "oras": "Iași",
+          "procent": 6
+        },
+        {
+          "oras": "București",
+          "procent": 5
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 5
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 43
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      181040,
+      186687,
+      197185,
+      203196,
+      214296,
+      223509,
+      236818,
+      243555,
+      258098,
+      272130,
+      287119,
+      300000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 1100,
+    "campanii": [
+      {
+        "brand": "Pixel Arena",
+        "industrie": "gaming",
+        "data": "2026-07",
+        "vizualizari": 69600,
+        "la_timp": true
+      },
+      {
+        "brand": "Studio Verde",
+        "industrie": "design interior",
+        "data": "2026-06",
+        "vizualizari": 81300,
+        "la_timp": true
+      },
+      {
+        "brand": "Vânt Bike",
+        "industrie": "biciclete",
+        "data": "2026-05",
+        "vizualizari": 89600,
+        "la_timp": true
+      },
+      {
+        "brand": "Burger Strada",
+        "industrie": "restaurante",
+        "data": "2026-03",
+        "vizualizari": 83100,
+        "la_timp": true
+      },
+      {
+        "brand": "Croșetă",
+        "industrie": "modă",
+        "data": "2026-01",
+        "vizualizari": 64200,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c09-k01",
+        "data": "2026-12-10",
+        "format": "vorbit la cameră",
+        "vizualizari": 52352,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: întâlnirea de familie de duminică"
+      },
+      {
+        "id": "c09-k02",
+        "data": "2026-12-01",
+        "format": "vorbit la cameră",
+        "vizualizari": 47333,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Biletul de azi, cota 3,20. Cine intră cu mine?"
+      },
+      {
+        "id": "c09-k03",
+        "data": "2026-11-19",
+        "format": "vorbit la cameră",
+        "vizualizari": 38815,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: sesiunea vs eu la 3 dimineața"
+      },
+      {
+        "id": "c09-k04",
+        "data": "2026-11-12",
+        "format": "vorbit la cameră",
+        "vizualizari": 49485,
+        "sponsorizat": "Pâine Bună",
+        "intrebari_produs": 10.2,
+        "descriere": "Colaborare cu Pâine Bună: prima zi la un job nou. #parteneriat"
+      },
+      {
+        "id": "c09-k05",
+        "data": "2026-11-01",
+        "format": "vorbit la cameră",
+        "vizualizari": 42957,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Am prins combinația de weekend, 5 meciuri din 5."
+      },
+      {
+        "id": "c09-k06",
+        "data": "2026-10-24",
+        "format": "vorbit la cameră",
+        "vizualizari": 27239,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: banii de chirie și alte glume"
+      },
+      {
+        "id": "c09-k07",
+        "data": "2026-10-10",
+        "format": "vorbit la cameră",
+        "vizualizari": 56773,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Pariul zilei: sub 2,5 goluri, nu mă contraziceți."
+      },
+      {
+        "id": "c09-k08",
+        "data": "2026-10-02",
+        "format": "skit",
+        "vizualizari": 127240,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Skit: colegul de apartament și frigiderul"
+      },
+      {
+        "id": "c09-k09",
+        "data": "2026-09-22",
+        "format": "skit",
+        "vizualizari": 144079,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Skit: când profa zice că examenul e ușor"
+      },
+      {
+        "id": "c09-k10",
+        "data": "2026-09-12",
+        "format": "skit",
+        "vizualizari": 113727,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Skit: drumul spre casă cu autobuzul"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "umor",
+        "sport",
+        "carieră și bani"
+      ],
+      "ton": {
+        "umor": 0.9,
+        "seriozitate": 0.15,
+        "energie": 0.8,
+        "eleganta": 0.2,
+        "autenticitate": 0.7,
+        "controversa": 0.2
+      },
+      "subiecte": [
+        {
+          "subiect": "pariuri",
+          "citat": "Biletul de azi, cota 3,20"
+        }
+      ],
+      "rezumat": "Comedie din Constanța, cu accent pe umor, sport, carieră și bani. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c10",
+    "handle": "@andrei.schite",
+    "nume_afisat": "Andrei Schite",
+    "initiale": "AS",
+    "nisa": "comedie",
+    "nisa_afisata": "Comedie",
+    "oras": "Timișoara",
+    "platforme": {
+      "youtube": 260000,
+      "tiktok": 138000,
+      "instagram": 124000
+    },
+    "platforma_principala": "youtube",
+    "urmaritori": 260000,
+    "vizualizari_medii": 85000,
+    "er": 4.8,
+    "q": 14,
+    "comentarii_generice": 19,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 42,
+        "25-34": 44,
+        "35-44": 14,
+        "45+": 0
+      },
+      "gen": {
+        "B": 60,
+        "F": 40
+      },
+      "orase": [
+        {
+          "oras": "Timișoara",
+          "procent": 30
+        },
+        {
+          "oras": "București",
+          "procent": 6
+        },
+        {
+          "oras": "Brașov",
+          "procent": 6
+        },
+        {
+          "oras": "Cluj",
+          "procent": 5
+        },
+        {
+          "oras": "Iași",
+          "procent": 3
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 50
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      177079,
+      178951,
+      186789,
+      197810,
+      205620,
+      215658,
+      225357,
+      231796,
+      236752,
+      242292,
+      249103,
+      260000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 1350,
+    "campanii": [
+      {
+        "brand": "Nordic Sport",
+        "industrie": "echipament sport",
+        "data": "2026-08",
+        "vizualizari": 85500,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c10-k01",
+        "data": "2026-12-10",
+        "format": "vlog",
+        "vizualizari": 47760,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: alarma de dimineață și eu"
+      },
+      {
+        "id": "c10-k02",
+        "data": "2026-11-28",
+        "format": "vorbit la cameră",
+        "vizualizari": 148448,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: când profa zice că examenul e ușor"
+      },
+      {
+        "id": "c10-k03",
+        "data": "2026-11-18",
+        "format": "vorbit la cameră",
+        "vizualizari": 167288,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: colegul de apartament și frigiderul"
+      },
+      {
+        "id": "c10-k04",
+        "data": "2026-11-10",
+        "format": "vlog",
+        "vizualizari": 57544,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: sesiunea vs eu la 3 dimineața"
+      },
+      {
+        "id": "c10-k05",
+        "data": "2026-10-30",
+        "format": "vlog",
+        "vizualizari": 59940,
+        "sponsorizat": "Studio Verde",
+        "intrebari_produs": 10.1,
+        "descriere": "Colaborare cu Studio Verde: prima zi la un job nou. #parteneriat"
+      },
+      {
+        "id": "c10-k06",
+        "data": "2026-10-22",
+        "format": "vlog",
+        "vizualizari": 38417,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: drumul spre casă cu autobuzul"
+      },
+      {
+        "id": "c10-k07",
+        "data": "2026-10-11",
+        "format": "vlog",
+        "vizualizari": 34428,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: planurile de weekend vs realitatea"
+      },
+      {
+        "id": "c10-k08",
+        "data": "2026-10-03",
+        "format": "vlog",
+        "vizualizari": 65436,
+        "sponsorizat": "Burger Strada",
+        "intrebari_produs": 6.2,
+        "descriere": "Colaborare cu Burger Strada: banii de chirie și alte glume. #parteneriat"
+      },
+      {
+        "id": "c10-k09",
+        "data": "2026-09-22",
+        "format": "vlog",
+        "vizualizari": 61525,
+        "sponsorizat": "Pixel Arena",
+        "intrebari_produs": 7.9,
+        "descriere": "Colaborare cu Pixel Arena: întâlnirea de familie de duminică. #parteneriat"
+      },
+      {
+        "id": "c10-k10",
+        "data": "2026-09-12",
+        "format": "vorbit la cameră",
+        "vizualizari": 169214,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: cum răspund la mesajele de grup"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "umor",
+        "creativitate",
+        "local / românesc"
+      ],
+      "ton": {
+        "umor": 0.9,
+        "seriozitate": 0.15,
+        "energie": 0.8,
+        "eleganta": 0.2,
+        "autenticitate": 0.7,
+        "controversa": 0.2
+      },
+      "subiecte": [
+        {
+          "subiect": "limbaj vulgar",
+          "citat": "Mă, ce porcărie de examen, pe bune."
+        }
+      ],
+      "rezumat": "Comedie din Timișoara, cu accent pe umor, creativitate, local / românesc. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c11",
+    "handle": "@alex.forta",
+    "nume_afisat": "Alex Forta",
+    "initiale": "AF",
+    "nisa": "fitness",
+    "nisa_afisata": "Fitness",
+    "oras": "București",
+    "platforme": {
+      "instagram": 530000,
+      "tiktok": 473000
+    },
+    "platforma_principala": "instagram",
+    "urmaritori": 530000,
+    "vizualizari_medii": 95000,
+    "er": 3.6,
+    "q": 24,
+    "comentarii_generice": 21,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 40,
+        "25-34": 45,
+        "35-44": 15,
+        "45+": 0
+      },
+      "gen": {
+        "B": 70,
+        "F": 30
+      },
+      "orase": [
+        {
+          "oras": "București",
+          "procent": 28
+        },
+        {
+          "oras": "Cluj",
+          "procent": 9
+        },
+        {
+          "oras": "Iași",
+          "procent": 9
+        },
+        {
+          "oras": "Brașov",
+          "procent": 9
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 6
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 39
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      360033,
+      376767,
+      388974,
+      397726,
+      415221,
+      432568,
+      445491,
+      469389,
+      488379,
+      496834,
+      515817,
+      530000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 1700,
+    "campanii": [
+      {
+        "brand": "Burger Strada",
+        "industrie": "restaurante",
+        "data": "2026-04",
+        "vizualizari": 102400,
+        "la_timp": true
+      },
+      {
+        "brand": "Zâmbet Dental",
+        "industrie": "sănătate",
+        "data": "2026-03",
+        "vizualizari": 91600,
+        "la_timp": true
+      },
+      {
+        "brand": "Vânt Bike",
+        "industrie": "biciclete",
+        "data": "2026-02",
+        "vizualizari": 122400,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c11-k01",
+        "data": "2026-12-10",
+        "format": "tutorial",
+        "vizualizari": 57857,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: încălzirea corectă"
+      },
+      {
+        "id": "c11-k02",
+        "data": "2026-12-01",
+        "format": "tutorial",
+        "vizualizari": 48350,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: rutina de mobilitate"
+      },
+      {
+        "id": "c11-k03",
+        "data": "2026-11-19",
+        "format": "tutorial",
+        "vizualizari": 35367,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: cum încep după o pauză"
+      },
+      {
+        "id": "c11-k04",
+        "data": "2026-11-09",
+        "format": "tutorial",
+        "vizualizari": 61992,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: ce mănânc într-o zi"
+      },
+      {
+        "id": "c11-k05",
+        "data": "2026-10-30",
+        "format": "tutorial",
+        "vizualizari": 72969,
+        "sponsorizat": "Zâmbet Dental",
+        "intrebari_produs": 9.6,
+        "descriere": "Colaborare cu Zâmbet Dental: antrenament de picioare în 20 de minute. #parteneriat"
+      },
+      {
+        "id": "c11-k06",
+        "data": "2026-10-22",
+        "format": "tutorial",
+        "vizualizari": 72460,
+        "sponsorizat": "Sala 24",
+        "intrebari_produs": 7.9,
+        "descriere": "Colaborare cu Sala 24: antrenament acasă, fără aparate. #parteneriat"
+      },
+      {
+        "id": "c11-k07",
+        "data": "2026-10-12",
+        "format": "vorbit la cameră",
+        "vizualizari": 191975,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: progresul pe trei luni"
+      },
+      {
+        "id": "c11-k08",
+        "data": "2026-09-30",
+        "format": "tutorial",
+        "vizualizari": 71958,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: somn și recuperare"
+      },
+      {
+        "id": "c11-k09",
+        "data": "2026-09-21",
+        "format": "vorbit la cameră",
+        "vizualizari": 175017,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: alergarea de dimineață"
+      },
+      {
+        "id": "c11-k10",
+        "data": "2026-09-12",
+        "format": "vorbit la cameră",
+        "vizualizari": 162055,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: greșeli la tracțiuni"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "sport",
+        "sănătate",
+        "energie",
+        "carieră și bani"
+      ],
+      "ton": {
+        "umor": 0.4,
+        "seriozitate": 0.5,
+        "energie": 0.9,
+        "eleganta": 0.3,
+        "autenticitate": 0.6,
+        "controversa": 0.1
+      },
+      "subiecte": [],
+      "rezumat": "Fitness din București, cu accent pe sport, sănătate, energie. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c12",
+    "handle": "@maria.move",
+    "nume_afisat": "Maria Move",
+    "initiale": "MM",
+    "nisa": "fitness",
+    "nisa_afisata": "Fitness",
+    "oras": "Cluj",
+    "platforme": {
+      "tiktok": 210000,
+      "instagram": 65000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 210000,
+    "vizualizari_medii": 50000,
+    "er": 4.8,
+    "q": 28,
+    "comentarii_generice": 16,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 55,
+        "25-34": 35,
+        "35-44": 10,
+        "45+": 0
+      },
+      "gen": {
+        "B": 22,
+        "F": 78
+      },
+      "orase": [
+        {
+          "oras": "Cluj",
+          "procent": 28
+        },
+        {
+          "oras": "Iași",
+          "procent": 9
+        },
+        {
+          "oras": "Brașov",
+          "procent": 8
+        },
+        {
+          "oras": "București",
+          "procent": 7
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 7
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 41
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      145699,
+      154216,
+      159419,
+      163441,
+      166636,
+      175333,
+      182210,
+      188206,
+      198325,
+      201614,
+      203669,
+      210000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 900,
+    "campanii": [
+      {
+        "brand": "Sala 24",
+        "industrie": "fitness",
+        "data": "2026-06",
+        "vizualizari": 46900,
+        "la_timp": true
+      },
+      {
+        "brand": "Studio Verde",
+        "industrie": "design interior",
+        "data": "2026-04",
+        "vizualizari": 43500,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c12-k01",
+        "data": "2026-12-10",
+        "format": "review",
+        "vizualizari": 30620,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: antrenament de picioare în 20 de minute"
+      },
+      {
+        "id": "c12-k02",
+        "data": "2026-11-28",
+        "format": "tutorial",
+        "vizualizari": 96746,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: încălzirea corectă"
+      },
+      {
+        "id": "c12-k03",
+        "data": "2026-11-18",
+        "format": "tutorial",
+        "vizualizari": 95409,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: somn și recuperare"
+      },
+      {
+        "id": "c12-k04",
+        "data": "2026-11-09",
+        "format": "review",
+        "vizualizari": 34767,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: greșeli la tracțiuni"
+      },
+      {
+        "id": "c12-k05",
+        "data": "2026-11-01",
+        "format": "review",
+        "vizualizari": 31456,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: alergarea de dimineață"
+      },
+      {
+        "id": "c12-k06",
+        "data": "2026-10-22",
+        "format": "review",
+        "vizualizari": 23553,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: rutina de mobilitate"
+      },
+      {
+        "id": "c12-k07",
+        "data": "2026-10-14",
+        "format": "tutorial",
+        "vizualizari": 83593,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: antrenament acasă, fără aparate"
+      },
+      {
+        "id": "c12-k08",
+        "data": "2026-10-03",
+        "format": "review",
+        "vizualizari": 37002,
+        "sponsorizat": "Nordic Sport",
+        "intrebari_produs": 11.8,
+        "descriere": "Colaborare cu Nordic Sport: progresul pe trei luni. #parteneriat"
+      },
+      {
+        "id": "c12-k09",
+        "data": "2026-09-20",
+        "format": "review",
+        "vizualizari": 34182,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: cum încep după o pauză"
+      },
+      {
+        "id": "c12-k10",
+        "data": "2026-09-12",
+        "format": "review",
+        "vizualizari": 32672,
+        "sponsorizat": "Vânt Bike",
+        "intrebari_produs": 7.7,
+        "descriere": "Colaborare cu Vânt Bike: ce mănânc într-o zi. #parteneriat"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "sport",
+        "sănătate",
+        "frumusețe",
+        "comunitate"
+      ],
+      "ton": {
+        "umor": 0.4,
+        "seriozitate": 0.5,
+        "energie": 0.9,
+        "eleganta": 0.3,
+        "autenticitate": 0.6,
+        "controversa": 0.1
+      },
+      "subiecte": [],
+      "rezumat": "Fitness din Cluj, cu accent pe sport, sănătate, frumusețe. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c13",
+    "handle": "@fitcuvlad",
+    "nume_afisat": "Fitcuvlad",
+    "initiale": "F",
+    "nisa": "fitness",
+    "nisa_afisata": "Fitness",
+    "oras": "Iași",
+    "platforme": {
+      "tiktok": 680000,
+      "instagram": 188000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 680000,
+    "vizualizari_medii": 13000,
+    "er": 5,
+    "q": 1.8,
+    "comentarii_generice": 75,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 50,
+        "25-34": 30,
+        "35-44": 20,
+        "45+": 0
+      },
+      "gen": {
+        "B": 60,
+        "F": 40
+      },
+      "orase": [
+        {
+          "oras": "București",
+          "procent": 20
+        },
+        {
+          "oras": "Cluj",
+          "procent": 10
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 5
+        },
+        {
+          "oras": "Iași",
+          "procent": 30
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 35
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      440000,
+      448000,
+      455000,
+      460000,
+      466000,
+      470000,
+      474000,
+      480000,
+      680000,
+      681000,
+      682000,
+      683000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 250,
+    "campanii": [
+      {
+        "brand": "Croșetă",
+        "industrie": "modă",
+        "data": "2026-08",
+        "vizualizari": 13100,
+        "la_timp": true
+      },
+      {
+        "brand": "Pixel Arena",
+        "industrie": "gaming",
+        "data": "2026-03",
+        "vizualizari": 11700,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c13-k01",
+        "data": "2026-12-10",
+        "format": "vorbit la cameră",
+        "vizualizari": 8162,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: antrenament de picioare în 20 de minute"
+      },
+      {
+        "id": "c13-k02",
+        "data": "2026-12-01",
+        "format": "tutorial",
+        "vizualizari": 23837,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: somn și recuperare"
+      },
+      {
+        "id": "c13-k03",
+        "data": "2026-11-21",
+        "format": "vorbit la cameră",
+        "vizualizari": 7186,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: progresul pe trei luni"
+      },
+      {
+        "id": "c13-k04",
+        "data": "2026-11-08",
+        "format": "vorbit la cameră",
+        "vizualizari": 9626,
+        "sponsorizat": "Sala 24",
+        "intrebari_produs": 8.2,
+        "descriere": "Colaborare cu Sala 24: ce mănânc într-o zi. #parteneriat"
+      },
+      {
+        "id": "c13-k05",
+        "data": "2026-10-31",
+        "format": "tutorial",
+        "vizualizari": 24167,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: încălzirea corectă"
+      },
+      {
+        "id": "c13-k06",
+        "data": "2026-10-20",
+        "format": "tutorial",
+        "vizualizari": 24045,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: rutina de mobilitate"
+      },
+      {
+        "id": "c13-k07",
+        "data": "2026-10-14",
+        "format": "vorbit la cameră",
+        "vizualizari": 7936,
+        "sponsorizat": "Vânt Bike",
+        "intrebari_produs": 7.4,
+        "descriere": "Colaborare cu Vânt Bike: alergarea de dimineață. #parteneriat"
+      },
+      {
+        "id": "c13-k08",
+        "data": "2026-09-30",
+        "format": "vorbit la cameră",
+        "vizualizari": 9417,
+        "sponsorizat": "Nordic Sport",
+        "intrebari_produs": 4.1,
+        "descriere": "Colaborare cu Nordic Sport: antrenament acasă, fără aparate. #parteneriat"
+      },
+      {
+        "id": "c13-k09",
+        "data": "2026-09-23",
+        "format": "vorbit la cameră",
+        "vizualizari": 8387,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: cum încep după o pauză"
+      },
+      {
+        "id": "c13-k10",
+        "data": "2026-09-12",
+        "format": "vorbit la cameră",
+        "vizualizari": 7237,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: greșeli la tracțiuni"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "sport",
+        "energie"
+      ],
+      "ton": {
+        "umor": 0.4,
+        "seriozitate": 0.5,
+        "energie": 0.9,
+        "eleganta": 0.3,
+        "autenticitate": 0.6,
+        "controversa": 0.1
+      },
+      "subiecte": [],
+      "rezumat": "Fitness din Iași, cu accent pe sport, energie. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c14",
+    "handle": "@elena.run",
+    "nume_afisat": "Elena Run",
+    "initiale": "ER",
+    "nisa": "fitness",
+    "nisa_afisata": "Fitness",
+    "oras": "Brașov",
+    "platforme": {
+      "instagram": 45000,
+      "tiktok": 20000
+    },
+    "platforma_principala": "instagram",
+    "urmaritori": 45000,
+    "vizualizari_medii": 12000,
+    "er": 6.5,
+    "q": 30,
+    "comentarii_generice": 10,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 35,
+        "25-34": 48,
+        "35-44": 17,
+        "45+": 0
+      },
+      "gen": {
+        "B": 30,
+        "F": 70
+      },
+      "orase": [
+        {
+          "oras": "Brașov",
+          "procent": 28
+        },
+        {
+          "oras": "Cluj",
+          "procent": 9
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 9
+        },
+        {
+          "oras": "Iași",
+          "procent": 6
+        },
+        {
+          "oras": "București",
+          "procent": 4
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 44
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      31459,
+      32992,
+      33467,
+      35266,
+      35866,
+      37404,
+      37858,
+      39300,
+      41587,
+      42535,
+      43365,
+      45000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 200,
+    "campanii": [
+      {
+        "brand": "Zâmbet Dental",
+        "industrie": "sănătate",
+        "data": "2026-05",
+        "vizualizari": 14200,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c14-k01",
+        "data": "2026-12-10",
+        "format": "vlog",
+        "vizualizari": 21582,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: cum încep după o pauză"
+      },
+      {
+        "id": "c14-k02",
+        "data": "2026-11-30",
+        "format": "review",
+        "vizualizari": 6642,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: progresul pe trei luni"
+      },
+      {
+        "id": "c14-k03",
+        "data": "2026-11-22",
+        "format": "review",
+        "vizualizari": 8712,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: alergarea de dimineață"
+      },
+      {
+        "id": "c14-k04",
+        "data": "2026-11-08",
+        "format": "vlog",
+        "vizualizari": 23198,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: antrenament acasă, fără aparate"
+      },
+      {
+        "id": "c14-k05",
+        "data": "2026-10-31",
+        "format": "review",
+        "vizualizari": 7480,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: somn și recuperare"
+      },
+      {
+        "id": "c14-k06",
+        "data": "2026-10-24",
+        "format": "review",
+        "vizualizari": 7758,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: încălzirea corectă"
+      },
+      {
+        "id": "c14-k07",
+        "data": "2026-10-14",
+        "format": "review",
+        "vizualizari": 8067,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: rutina de mobilitate"
+      },
+      {
+        "id": "c14-k08",
+        "data": "2026-10-04",
+        "format": "review",
+        "vizualizari": 7817,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: greșeli la tracțiuni"
+      },
+      {
+        "id": "c14-k09",
+        "data": "2026-09-21",
+        "format": "review",
+        "vizualizari": 6011,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: antrenament de picioare în 20 de minute"
+      },
+      {
+        "id": "c14-k10",
+        "data": "2026-09-12",
+        "format": "vlog",
+        "vizualizari": 22733,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: ce mănânc într-o zi"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "sport",
+        "sănătate",
+        "aventură",
+        "sustenabilitate"
+      ],
+      "ton": {
+        "umor": 0.4,
+        "seriozitate": 0.5,
+        "energie": 0.9,
+        "eleganta": 0.3,
+        "autenticitate": 0.6,
+        "controversa": 0.1
+      },
+      "subiecte": [],
+      "rezumat": "Fitness din Brașov, cu accent pe sport, sănătate, aventură. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c15",
+    "handle": "@bogdan.extrem",
+    "nume_afisat": "Bogdan Extrem",
+    "initiale": "BE",
+    "nisa": "fitness",
+    "nisa_afisata": "Fitness",
+    "oras": "Cluj",
+    "platforme": {
+      "youtube": 330000,
+      "tiktok": 207000,
+      "instagram": 66000
+    },
+    "platforma_principala": "youtube",
+    "urmaritori": 330000,
+    "vizualizari_medii": 110000,
+    "er": 4.3,
+    "q": 22,
+    "comentarii_generice": 18,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 52,
+        "25-34": 38,
+        "35-44": 10,
+        "45+": 0
+      },
+      "gen": {
+        "B": 85,
+        "F": 15
+      },
+      "orase": [
+        {
+          "oras": "Cluj",
+          "procent": 36
+        },
+        {
+          "oras": "Iași",
+          "procent": 8
+        },
+        {
+          "oras": "Brașov",
+          "procent": 8
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 7
+        },
+        {
+          "oras": "București",
+          "procent": 4
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 37
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      222371,
+      229498,
+      236319,
+      248126,
+      262613,
+      270775,
+      284570,
+      292731,
+      305619,
+      315591,
+      321145,
+      330000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 2000,
+    "campanii": [
+      {
+        "brand": "Croșetă",
+        "industrie": "modă",
+        "data": "2026-05",
+        "vizualizari": 107800,
+        "la_timp": true
+      },
+      {
+        "brand": "Pâine Bună",
+        "industrie": "alimente",
+        "data": "2026-02",
+        "vizualizari": 88400,
+        "la_timp": true
+      },
+      {
+        "brand": "Sala 24",
+        "industrie": "fitness",
+        "data": "2026-01",
+        "vizualizari": 101600,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c15-k01",
+        "data": "2026-12-10",
+        "format": "tutorial",
+        "vizualizari": 198404,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: antrenament acasă, fără aparate"
+      },
+      {
+        "id": "c15-k02",
+        "data": "2026-12-02",
+        "format": "vlog",
+        "vizualizari": 56697,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: somn și recuperare"
+      },
+      {
+        "id": "c15-k03",
+        "data": "2026-11-22",
+        "format": "tutorial",
+        "vizualizari": 197421,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: încălzirea corectă"
+      },
+      {
+        "id": "c15-k04",
+        "data": "2026-11-10",
+        "format": "vorbit la cameră",
+        "vizualizari": 53461,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: greșeli la tracțiuni"
+      },
+      {
+        "id": "c15-k05",
+        "data": "2026-11-01",
+        "format": "vorbit la cameră",
+        "vizualizari": 88017,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: rutina de mobilitate"
+      },
+      {
+        "id": "c15-k06",
+        "data": "2026-10-20",
+        "format": "tutorial",
+        "vizualizari": 211685,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: ce mănânc într-o zi"
+      },
+      {
+        "id": "c15-k07",
+        "data": "2026-10-11",
+        "format": "vorbit la cameră",
+        "vizualizari": 70161,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: progresul pe trei luni"
+      },
+      {
+        "id": "c15-k08",
+        "data": "2026-09-30",
+        "format": "vorbit la cameră",
+        "vizualizari": 72177,
+        "sponsorizat": "Nordic Sport",
+        "intrebari_produs": 5.5,
+        "descriere": "Colaborare cu Nordic Sport: alergarea de dimineață. #parteneriat"
+      },
+      {
+        "id": "c15-k09",
+        "data": "2026-09-23",
+        "format": "vorbit la cameră",
+        "vizualizari": 90679,
+        "sponsorizat": "Zâmbet Dental",
+        "intrebari_produs": 5.8,
+        "descriere": "Colaborare cu Zâmbet Dental: cum încep după o pauză. #parteneriat"
+      },
+      {
+        "id": "c15-k10",
+        "data": "2026-09-12",
+        "format": "vorbit la cameră",
+        "vizualizari": 61298,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: antrenament de picioare în 20 de minute"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "sport",
+        "aventură",
+        "energie",
+        "rebel"
+      ],
+      "ton": {
+        "umor": 0.4,
+        "seriozitate": 0.5,
+        "energie": 0.9,
+        "eleganta": 0.3,
+        "autenticitate": 0.6,
+        "controversa": 0.1
+      },
+      "subiecte": [
+        {
+          "subiect": "sport extrem",
+          "citat": "Cobor panta asta fără frâne și fără cască, ca să vedeți ce se întâmplă."
+        }
+      ],
+      "rezumat": "Fitness din Cluj, cu accent pe sport, aventură, energie. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c16",
+    "handle": "@irina.outfit",
+    "nume_afisat": "Irina Outfit",
+    "initiale": "IO",
+    "nisa": "fashion",
+    "nisa_afisata": "Fashion",
+    "oras": "București",
+    "platforme": {
+      "instagram": 720000,
+      "tiktok": 637000
+    },
+    "platforma_principala": "instagram",
+    "urmaritori": 720000,
+    "vizualizari_medii": 100000,
+    "er": 3.2,
+    "q": 21,
+    "comentarii_generice": 23,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 45,
+        "25-34": 42,
+        "35-44": 13,
+        "45+": 0
+      },
+      "gen": {
+        "B": 15,
+        "F": 85
+      },
+      "orase": [
+        {
+          "oras": "București",
+          "procent": 39
+        },
+        {
+          "oras": "Brașov",
+          "procent": 6
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 5
+        },
+        {
+          "oras": "Iași",
+          "procent": 4
+        },
+        {
+          "oras": "Cluj",
+          "procent": 3
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 43
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      483171,
+      489880,
+      505227,
+      513342,
+      541613,
+      554095,
+      586512,
+      597056,
+      616161,
+      648608,
+      685655,
+      720000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 2000,
+    "campanii": [
+      {
+        "brand": "Pixel Arena",
+        "industrie": "gaming",
+        "data": "2026-08",
+        "vizualizari": 113800,
+        "la_timp": true
+      },
+      {
+        "brand": "Croșetă",
+        "industrie": "modă",
+        "data": "2026-07",
+        "vizualizari": 104500,
+        "la_timp": true
+      },
+      {
+        "brand": "Vânt Bike",
+        "industrie": "biciclete",
+        "data": "2026-06",
+        "vizualizari": 126400,
+        "la_timp": true
+      },
+      {
+        "brand": "Burger Strada",
+        "industrie": "restaurante",
+        "data": "2026-05",
+        "vizualizari": 94000,
+        "la_timp": true
+      },
+      {
+        "brand": "Sala 24",
+        "industrie": "fitness",
+        "data": "2026-04",
+        "vizualizari": 83300,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c16-k01",
+        "data": "2026-12-10",
+        "format": "trend pe sunet",
+        "vizualizari": 68281,
+        "sponsorizat": "Studio Verde",
+        "intrebari_produs": 5.5,
+        "descriere": "Colaborare cu Studio Verde: accesorii care schimbă tot. #parteneriat"
+      },
+      {
+        "id": "c16-k02",
+        "data": "2026-11-30",
+        "format": "trend pe sunet",
+        "vizualizari": 67253,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: outfit pentru o zi de birou"
+      },
+      {
+        "id": "c16-k03",
+        "data": "2026-11-20",
+        "format": "trend pe sunet",
+        "vizualizari": 52772,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: culori care merg împreună"
+      },
+      {
+        "id": "c16-k04",
+        "data": "2026-11-11",
+        "format": "trend pe sunet",
+        "vizualizari": 52675,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: trei moduri de a purta un sacou"
+      },
+      {
+        "id": "c16-k05",
+        "data": "2026-10-31",
+        "format": "vlog",
+        "vizualizari": 204426,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: garderoba capsulă"
+      },
+      {
+        "id": "c16-k06",
+        "data": "2026-10-22",
+        "format": "trend pe sunet",
+        "vizualizari": 78824,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: haine second-hand găsite într-o după-amiază"
+      },
+      {
+        "id": "c16-k07",
+        "data": "2026-10-11",
+        "format": "vlog",
+        "vizualizari": 177547,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: ce port la o nuntă"
+      },
+      {
+        "id": "c16-k08",
+        "data": "2026-10-02",
+        "format": "trend pe sunet",
+        "vizualizari": 46320,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: ținută de weekend la munte"
+      },
+      {
+        "id": "c16-k09",
+        "data": "2026-09-21",
+        "format": "vlog",
+        "vizualizari": 169660,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: ținută pentru un interviu"
+      },
+      {
+        "id": "c16-k10",
+        "data": "2026-09-12",
+        "format": "trend pe sunet",
+        "vizualizari": 82242,
+        "sponsorizat": "Burger Strada",
+        "intrebari_produs": 4.9,
+        "descriere": "Colaborare cu Burger Strada: cum îmi aleg pantofii. #parteneriat"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "modă",
+        "frumusețe",
+        "premium",
+        "eleganță"
+      ],
+      "ton": {
+        "umor": 0.3,
+        "seriozitate": 0.4,
+        "energie": 0.5,
+        "eleganta": 0.8,
+        "autenticitate": 0.6,
+        "controversa": 0.2
+      },
+      "subiecte": [],
+      "rezumat": "Fashion din București, cu accent pe modă, frumusețe, premium. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c17",
+    "handle": "@thrift.cluj",
+    "nume_afisat": "Thrift Cluj",
+    "initiale": "TC",
+    "nisa": "fashion",
+    "nisa_afisata": "Fashion",
+    "oras": "Cluj",
+    "platforme": {
+      "tiktok": 88000,
+      "instagram": 84000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 88000,
+    "vizualizari_medii": 20000,
+    "er": 5.4,
+    "q": 26,
+    "comentarii_generice": 13,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 68,
+        "25-34": 26,
+        "35-44": 6,
+        "45+": 0
+      },
+      "gen": {
+        "B": 28,
+        "F": 72
+      },
+      "orase": [
+        {
+          "oras": "Cluj",
+          "procent": 26
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 9
+        },
+        {
+          "oras": "Brașov",
+          "procent": 9
+        },
+        {
+          "oras": "București",
+          "procent": 5
+        },
+        {
+          "oras": "Iași",
+          "procent": 3
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 48
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      61249,
+      64697,
+      67192,
+      68313,
+      71902,
+      75450,
+      77118,
+      78680,
+      80018,
+      83015,
+      86741,
+      88000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 400,
+    "campanii": [
+      {
+        "brand": "Sala 24",
+        "industrie": "fitness",
+        "data": "2026-08",
+        "vizualizari": 21700,
+        "la_timp": true
+      },
+      {
+        "brand": "Nordic Sport",
+        "industrie": "echipament sport",
+        "data": "2026-05",
+        "vizualizari": 21400,
+        "la_timp": true
+      },
+      {
+        "brand": "Pâine Bună",
+        "industrie": "alimente",
+        "data": "2026-02",
+        "vizualizari": 22500,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c17-k01",
+        "data": "2026-12-10",
+        "format": "vlog",
+        "vizualizari": 11285,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: cum îmi aleg pantofii"
+      },
+      {
+        "id": "c17-k02",
+        "data": "2026-12-01",
+        "format": "tutorial",
+        "vizualizari": 35806,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: accesorii care schimbă tot"
+      },
+      {
+        "id": "c17-k03",
+        "data": "2026-11-18",
+        "format": "tutorial",
+        "vizualizari": 37623,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: outfit pentru o zi de birou"
+      },
+      {
+        "id": "c17-k04",
+        "data": "2026-11-12",
+        "format": "vlog",
+        "vizualizari": 12997,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: garderoba capsulă"
+      },
+      {
+        "id": "c17-k05",
+        "data": "2026-10-30",
+        "format": "vlog",
+        "vizualizari": 14653,
+        "sponsorizat": "Vânt Bike",
+        "intrebari_produs": 4.8,
+        "descriere": "Colaborare cu Vânt Bike: haine second-hand găsite într-o după-amiază. #parteneriat"
+      },
+      {
+        "id": "c17-k06",
+        "data": "2026-10-24",
+        "format": "vlog",
+        "vizualizari": 13418,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: trei moduri de a purta un sacou"
+      },
+      {
+        "id": "c17-k07",
+        "data": "2026-10-12",
+        "format": "vlog",
+        "vizualizari": 13682,
+        "sponsorizat": "Burger Strada",
+        "intrebari_produs": 5.3,
+        "descriere": "Colaborare cu Burger Strada: ținută de weekend la munte. #parteneriat"
+      },
+      {
+        "id": "c17-k08",
+        "data": "2026-09-30",
+        "format": "vlog",
+        "vizualizari": 11572,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: ținută pentru un interviu"
+      },
+      {
+        "id": "c17-k09",
+        "data": "2026-09-21",
+        "format": "tutorial",
+        "vizualizari": 38599,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: culori care merg împreună"
+      },
+      {
+        "id": "c17-k10",
+        "data": "2026-09-12",
+        "format": "vlog",
+        "vizualizari": 10365,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: ce port la o nuntă"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "modă",
+        "sustenabilitate",
+        "preț accesibil",
+        "creativitate",
+        "studenție"
+      ],
+      "ton": {
+        "umor": 0.3,
+        "seriozitate": 0.4,
+        "energie": 0.5,
+        "eleganta": 0.8,
+        "autenticitate": 0.6,
+        "controversa": 0.2
+      },
+      "subiecte": [],
+      "rezumat": "Fashion din Cluj, cu accent pe modă, sustenabilitate, preț accesibil. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c18",
+    "handle": "@dan.streetwear",
+    "nume_afisat": "Dan Streetwear",
+    "initiale": "DS",
+    "nisa": "fashion",
+    "nisa_afisata": "Fashion",
+    "oras": "București",
+    "platforme": {
+      "tiktok": 260000,
+      "instagram": 247000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 260000,
+    "vizualizari_medii": 45000,
+    "er": 3.9,
+    "q": 18,
+    "comentarii_generice": 20,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 64,
+        "25-34": 28,
+        "35-44": 8,
+        "45+": 0
+      },
+      "gen": {
+        "B": 65,
+        "F": 35
+      },
+      "orase": [
+        {
+          "oras": "București",
+          "procent": 31
+        },
+        {
+          "oras": "Brașov",
+          "procent": 9
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 6
+        },
+        {
+          "oras": "Iași",
+          "procent": 4
+        },
+        {
+          "oras": "Cluj",
+          "procent": 3
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 47
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      179502,
+      187352,
+      191375,
+      194555,
+      202157,
+      207729,
+      219141,
+      226279,
+      239299,
+      243661,
+      252924,
+      260000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 900,
+    "campanii": [
+      {
+        "brand": "Vânt Bike",
+        "industrie": "biciclete",
+        "data": "2026-05",
+        "vizualizari": 53600,
+        "la_timp": true
+      },
+      {
+        "brand": "Studio Verde",
+        "industrie": "design interior",
+        "data": "2026-03",
+        "vizualizari": 50400,
+        "la_timp": true
+      },
+      {
+        "brand": "Zâmbet Dental",
+        "industrie": "sănătate",
+        "data": "2026-01",
+        "vizualizari": 48200,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c18-k01",
+        "data": "2026-12-10",
+        "format": "trend pe sunet",
+        "vizualizari": 30820,
+        "sponsorizat": "Studio Verde",
+        "intrebari_produs": 9.3,
+        "descriere": "Colaborare cu Studio Verde: outfit pentru o zi de birou. #parteneriat"
+      },
+      {
+        "id": "c18-k02",
+        "data": "2026-12-01",
+        "format": "trend pe sunet",
+        "vizualizari": 30492,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: accesorii care schimbă tot"
+      },
+      {
+        "id": "c18-k03",
+        "data": "2026-11-20",
+        "format": "trend pe sunet",
+        "vizualizari": 23453,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: ținută pentru un interviu"
+      },
+      {
+        "id": "c18-k04",
+        "data": "2026-11-11",
+        "format": "review",
+        "vizualizari": 74805,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: haine second-hand găsite într-o după-amiază"
+      },
+      {
+        "id": "c18-k05",
+        "data": "2026-10-31",
+        "format": "trend pe sunet",
+        "vizualizari": 30884,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: cum îmi aleg pantofii"
+      },
+      {
+        "id": "c18-k06",
+        "data": "2026-10-22",
+        "format": "trend pe sunet",
+        "vizualizari": 27454,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: ce port la o nuntă"
+      },
+      {
+        "id": "c18-k07",
+        "data": "2026-10-11",
+        "format": "trend pe sunet",
+        "vizualizari": 29781,
+        "sponsorizat": "Croșetă",
+        "intrebari_produs": 9.1,
+        "descriere": "Colaborare cu Croșetă: ținută de weekend la munte. #parteneriat"
+      },
+      {
+        "id": "c18-k08",
+        "data": "2026-10-01",
+        "format": "trend pe sunet",
+        "vizualizari": 31035,
+        "sponsorizat": "Vânt Bike",
+        "intrebari_produs": 9.9,
+        "descriere": "Colaborare cu Vânt Bike: garderoba capsulă. #parteneriat"
+      },
+      {
+        "id": "c18-k09",
+        "data": "2026-09-23",
+        "format": "review",
+        "vizualizari": 86379,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: trei moduri de a purta un sacou"
+      },
+      {
+        "id": "c18-k10",
+        "data": "2026-09-12",
+        "format": "review",
+        "vizualizari": 84897,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: culori care merg împreună"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "modă",
+        "rebel",
+        "muzică",
+        "creativitate"
+      ],
+      "ton": {
+        "umor": 0.3,
+        "seriozitate": 0.4,
+        "energie": 0.5,
+        "eleganta": 0.8,
+        "autenticitate": 0.6,
+        "controversa": 0.2
+      },
+      "subiecte": [],
+      "rezumat": "Fashion din București, cu accent pe modă, rebel, muzică. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c19",
+    "handle": "@clara.minimal",
+    "nume_afisat": "Clara Minimal",
+    "initiale": "CM",
+    "nisa": "fashion",
+    "nisa_afisata": "Fashion",
+    "oras": "Timișoara",
+    "platforme": {
+      "instagram": 150000,
+      "tiktok": 88000
+    },
+    "platforma_principala": "instagram",
+    "urmaritori": 150000,
+    "vizualizari_medii": null,
+    "er": null,
+    "q": null,
+    "comentarii_generice": 15,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 38,
+        "25-34": 47,
+        "35-44": 15,
+        "45+": 0
+      },
+      "gen": {
+        "B": 20,
+        "F": 80
+      },
+      "orase": [
+        {
+          "oras": "Timișoara",
+          "procent": 36
+        },
+        {
+          "oras": "București",
+          "procent": 8
+        },
+        {
+          "oras": "Cluj",
+          "procent": 7
+        },
+        {
+          "oras": "Iași",
+          "procent": 7
+        },
+        {
+          "oras": "Brașov",
+          "procent": 6
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 36
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      104061,
+      109796,
+      111073,
+      113026,
+      118201,
+      123210,
+      128652,
+      133574,
+      135722,
+      142027,
+      145169,
+      150000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 600,
+    "campanii": [
+      {
+        "brand": "Sala 24",
+        "industrie": "fitness",
+        "data": "2026-07",
+        "vizualizari": null,
+        "la_timp": true
+      },
+      {
+        "brand": "Burger Strada",
+        "industrie": "restaurante",
+        "data": "2026-03",
+        "vizualizari": null,
+        "la_timp": true
+      },
+      {
+        "brand": "Pâine Bună",
+        "industrie": "alimente",
+        "data": "2026-02",
+        "vizualizari": null,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c19-k01",
+        "data": "2026-12-10",
+        "format": "tutorial",
+        "vizualizari": null,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: trei moduri de a purta un sacou"
+      },
+      {
+        "id": "c19-k02",
+        "data": "2026-11-28",
+        "format": "trend pe sunet",
+        "vizualizari": null,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: outfit pentru o zi de birou"
+      },
+      {
+        "id": "c19-k03",
+        "data": "2026-11-19",
+        "format": "tutorial",
+        "vizualizari": null,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: cum îmi aleg pantofii"
+      },
+      {
+        "id": "c19-k04",
+        "data": "2026-11-12",
+        "format": "tutorial",
+        "vizualizari": null,
+        "sponsorizat": "Vânt Bike",
+        "intrebari_produs": null,
+        "descriere": "Colaborare cu Vânt Bike: ținută pentru un interviu. #parteneriat"
+      },
+      {
+        "id": "c19-k05",
+        "data": "2026-10-30",
+        "format": "tutorial",
+        "vizualizari": null,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: garderoba capsulă"
+      },
+      {
+        "id": "c19-k06",
+        "data": "2026-10-21",
+        "format": "tutorial",
+        "vizualizari": null,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: culori care merg împreună"
+      },
+      {
+        "id": "c19-k07",
+        "data": "2026-10-10",
+        "format": "trend pe sunet",
+        "vizualizari": null,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: haine second-hand găsite într-o după-amiază"
+      },
+      {
+        "id": "c19-k08",
+        "data": "2026-10-03",
+        "format": "trend pe sunet",
+        "vizualizari": null,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: ținută de weekend la munte"
+      },
+      {
+        "id": "c19-k09",
+        "data": "2026-09-24",
+        "format": "tutorial",
+        "vizualizari": null,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: accesorii care schimbă tot"
+      },
+      {
+        "id": "c19-k10",
+        "data": "2026-09-12",
+        "format": "tutorial",
+        "vizualizari": null,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: ce port la o nuntă"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "modă",
+        "minimalism",
+        "eleganță",
+        "sustenabilitate"
+      ],
+      "ton": {
+        "umor": 0.3,
+        "seriozitate": 0.4,
+        "energie": 0.5,
+        "eleganta": 0.8,
+        "autenticitate": 0.6,
+        "controversa": 0.2
+      },
+      "subiecte": [],
+      "rezumat": "Fashion din Timișoara, cu accent pe modă, minimalism, eleganță. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c20",
+    "handle": "@luca.style",
+    "nume_afisat": "Luca Style",
+    "initiale": "LS",
+    "nisa": "fashion",
+    "nisa_afisata": "Fashion",
+    "oras": "Iași",
+    "platforme": {
+      "tiktok": 40000,
+      "instagram": 38000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 40000,
+    "vizualizari_medii": 9000,
+    "er": 6,
+    "q": 22,
+    "comentarii_generice": 17,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 72,
+        "25-34": 22,
+        "35-44": 6,
+        "45+": 0
+      },
+      "gen": {
+        "B": 45,
+        "F": 55
+      },
+      "orase": [
+        {
+          "oras": "Iași",
+          "procent": 35
+        },
+        {
+          "oras": "București",
+          "procent": 9
+        },
+        {
+          "oras": "Brașov",
+          "procent": 6
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 4
+        },
+        {
+          "oras": "Cluj",
+          "procent": 3
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 43
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      27373,
+      28182,
+      29327,
+      29650,
+      30032,
+      30588,
+      32416,
+      33891,
+      35433,
+      36874,
+      38126,
+      40000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 200,
+    "campanii": [],
+    "clipuri": [
+      {
+        "id": "c20-k01",
+        "data": "2026-12-10",
+        "format": "tutorial",
+        "vizualizari": 6945,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: ținută de weekend la munte"
+      },
+      {
+        "id": "c20-k02",
+        "data": "2026-11-29",
+        "format": "trend pe sunet",
+        "vizualizari": 5908,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: trei moduri de a purta un sacou"
+      },
+      {
+        "id": "c20-k03",
+        "data": "2026-11-22",
+        "format": "trend pe sunet",
+        "vizualizari": 5419,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: ce port la o nuntă"
+      },
+      {
+        "id": "c20-k04",
+        "data": "2026-11-10",
+        "format": "trend pe sunet",
+        "vizualizari": 4920,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: accesorii care schimbă tot"
+      },
+      {
+        "id": "c20-k05",
+        "data": "2026-11-01",
+        "format": "tutorial",
+        "vizualizari": 5883,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: haine second-hand găsite într-o după-amiază"
+      },
+      {
+        "id": "c20-k06",
+        "data": "2026-10-22",
+        "format": "trend pe sunet",
+        "vizualizari": 6213,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Trend pe sunet: culori care merg împreună"
+      },
+      {
+        "id": "c20-k07",
+        "data": "2026-10-14",
+        "format": "tutorial",
+        "vizualizari": 5324,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: cum îmi aleg pantofii"
+      },
+      {
+        "id": "c20-k08",
+        "data": "2026-10-04",
+        "format": "review",
+        "vizualizari": 15561,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: ținută pentru un interviu"
+      },
+      {
+        "id": "c20-k09",
+        "data": "2026-09-24",
+        "format": "review",
+        "vizualizari": 17537,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: outfit pentru o zi de birou"
+      },
+      {
+        "id": "c20-k10",
+        "data": "2026-09-12",
+        "format": "review",
+        "vizualizari": 16290,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: garderoba capsulă"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "modă",
+        "umor",
+        "preț accesibil"
+      ],
+      "ton": {
+        "umor": 0.3,
+        "seriozitate": 0.4,
+        "energie": 0.5,
+        "eleganta": 0.8,
+        "autenticitate": 0.6,
+        "controversa": 0.2
+      },
+      "subiecte": [],
+      "rezumat": "Fashion din Iași, cu accent pe modă, umor, preț accesibil. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c21",
+    "handle": "@mihai.plays",
+    "nume_afisat": "Mihai Plays",
+    "initiale": "MP",
+    "nisa": "gaming",
+    "nisa_afisata": "Gaming",
+    "oras": "București",
+    "platforme": {
+      "youtube": 900000,
+      "tiktok": 401000,
+      "instagram": 379000
+    },
+    "platforma_principala": "youtube",
+    "urmaritori": 900000,
+    "vizualizari_medii": 210000,
+    "er": 4.1,
+    "q": 9,
+    "comentarii_generice": 26,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 60,
+        "25-34": 30,
+        "35-44": 10,
+        "45+": 0
+      },
+      "gen": {
+        "B": 88,
+        "F": 12
+      },
+      "orase": [
+        {
+          "oras": "București",
+          "procent": 39
+        },
+        {
+          "oras": "Cluj",
+          "procent": 9
+        },
+        {
+          "oras": "Brașov",
+          "procent": 9
+        },
+        {
+          "oras": "Iași",
+          "procent": 6
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 6
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 31
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      605651,
+      616039,
+      647432,
+      663601,
+      691721,
+      700342,
+      726740,
+      744700,
+      781211,
+      825863,
+      865186,
+      900000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 2750,
+    "campanii": [
+      {
+        "brand": "Pâine Bună",
+        "industrie": "alimente",
+        "data": "2026-08",
+        "vizualizari": 211600,
+        "la_timp": true
+      },
+      {
+        "brand": "Nordic Sport",
+        "industrie": "echipament sport",
+        "data": "2026-07",
+        "vizualizari": 225500,
+        "la_timp": false
+      },
+      {
+        "brand": "Studio Verde",
+        "industrie": "design interior",
+        "data": "2026-04",
+        "vizualizari": 256400,
+        "la_timp": true
+      },
+      {
+        "brand": "Burger Strada",
+        "industrie": "restaurante",
+        "data": "2026-01",
+        "vizualizari": 175800,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c21-k01",
+        "data": "2026-12-10",
+        "format": "tutorial",
+        "vizualizari": 105015,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: configurația mea de birou"
+      },
+      {
+        "id": "c21-k02",
+        "data": "2026-11-30",
+        "format": "vlog",
+        "vizualizari": 379102,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: recenzia unui controller"
+      },
+      {
+        "id": "c21-k03",
+        "data": "2026-11-18",
+        "format": "tutorial",
+        "vizualizari": 141999,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: cum îmi aleg monitorul"
+      },
+      {
+        "id": "c21-k04",
+        "data": "2026-11-09",
+        "format": "vlog",
+        "vizualizari": 401799,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: cele mai bune setări pentru un joc nou"
+      },
+      {
+        "id": "c21-k05",
+        "data": "2026-10-31",
+        "format": "tutorial",
+        "vizualizari": 153053,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: trucuri pentru începători"
+      },
+      {
+        "id": "c21-k06",
+        "data": "2026-10-20",
+        "format": "vlog",
+        "vizualizari": 383181,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: o rundă care a mers prost"
+      },
+      {
+        "id": "c21-k07",
+        "data": "2026-10-11",
+        "format": "tutorial",
+        "vizualizari": 154762,
+        "sponsorizat": "Pâine Bună",
+        "intrebari_produs": 11.3,
+        "descriere": "Colaborare cu Pâine Bună: un joc indie care merită. #parteneriat"
+      },
+      {
+        "id": "c21-k08",
+        "data": "2026-10-04",
+        "format": "tutorial",
+        "vizualizari": 109357,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: turneu între prieteni"
+      },
+      {
+        "id": "c21-k09",
+        "data": "2026-09-20",
+        "format": "tutorial",
+        "vizualizari": 136761,
+        "sponsorizat": "Studio Verde",
+        "intrebari_produs": 4.4,
+        "descriere": "Colaborare cu Studio Verde: cel mai amuzant bug din săptămână. #parteneriat"
+      },
+      {
+        "id": "c21-k10",
+        "data": "2026-09-12",
+        "format": "tutorial",
+        "vizualizari": 134971,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: cum strâng puncte mai repede"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "gaming",
+        "tehnologie",
+        "umor",
+        "comunitate"
+      ],
+      "ton": {
+        "umor": 0.6,
+        "seriozitate": 0.4,
+        "energie": 0.7,
+        "eleganta": 0.1,
+        "autenticitate": 0.6,
+        "controversa": 0.3
+      },
+      "subiecte": [],
+      "rezumat": "Gaming din București, cu accent pe gaming, tehnologie, umor. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c22",
+    "handle": "@gaming.cu.sara",
+    "nume_afisat": "Gaming Cu Sara",
+    "initiale": "GC",
+    "nisa": "gaming",
+    "nisa_afisata": "Gaming",
+    "oras": "Cluj",
+    "platforme": {
+      "tiktok": 140000,
+      "instagram": 67000,
+      "youtube": 21000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 140000,
+    "vizualizari_medii": 35000,
+    "er": 5.6,
+    "q": 11,
+    "comentarii_generice": 18,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 66,
+        "25-34": 28,
+        "35-44": 6,
+        "45+": 0
+      },
+      "gen": {
+        "B": 52,
+        "F": 48
+      },
+      "orase": [
+        {
+          "oras": "Cluj",
+          "procent": 28
+        },
+        {
+          "oras": "București",
+          "procent": 7
+        },
+        {
+          "oras": "Brașov",
+          "procent": 7
+        },
+        {
+          "oras": "Iași",
+          "procent": 4
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 4
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 50
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      86382,
+      91071,
+      96441,
+      101949,
+      107489,
+      113907,
+      119750,
+      122818,
+      125251,
+      129398,
+      135916,
+      140000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 450,
+    "campanii": [
+      {
+        "brand": "Zâmbet Dental",
+        "industrie": "sănătate",
+        "data": "2026-07",
+        "vizualizari": 31200,
+        "la_timp": true
+      },
+      {
+        "brand": "Studio Verde",
+        "industrie": "design interior",
+        "data": "2026-06",
+        "vizualizari": 37700,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c22-k01",
+        "data": "2026-12-10",
+        "format": "vorbit la cameră",
+        "vizualizari": 22307,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: cum îmi aleg monitorul"
+      },
+      {
+        "id": "c22-k02",
+        "data": "2026-12-01",
+        "format": "vorbit la cameră",
+        "vizualizari": 23554,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: recenzia unui controller"
+      },
+      {
+        "id": "c22-k03",
+        "data": "2026-11-22",
+        "format": "tutorial",
+        "vizualizari": 57990,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: configurația mea de birou"
+      },
+      {
+        "id": "c22-k04",
+        "data": "2026-11-11",
+        "format": "vorbit la cameră",
+        "vizualizari": 16419,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: cel mai amuzant bug din săptămână"
+      },
+      {
+        "id": "c22-k05",
+        "data": "2026-11-02",
+        "format": "vorbit la cameră",
+        "vizualizari": 25883,
+        "sponsorizat": "Burger Strada",
+        "intrebari_produs": 6.3,
+        "descriere": "Colaborare cu Burger Strada: cum strâng puncte mai repede. #parteneriat"
+      },
+      {
+        "id": "c22-k06",
+        "data": "2026-10-20",
+        "format": "vorbit la cameră",
+        "vizualizari": 17838,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: cele mai bune setări pentru un joc nou"
+      },
+      {
+        "id": "c22-k07",
+        "data": "2026-10-11",
+        "format": "vorbit la cameră",
+        "vizualizari": 22387,
+        "sponsorizat": "Pixel Arena",
+        "intrebari_produs": 3.1,
+        "descriere": "Colaborare cu Pixel Arena: turneu între prieteni. #parteneriat"
+      },
+      {
+        "id": "c22-k08",
+        "data": "2026-10-04",
+        "format": "tutorial",
+        "vizualizari": 69316,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: trucuri pentru începători"
+      },
+      {
+        "id": "c22-k09",
+        "data": "2026-09-20",
+        "format": "tutorial",
+        "vizualizari": 70121,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: o rundă care a mers prost"
+      },
+      {
+        "id": "c22-k10",
+        "data": "2026-09-12",
+        "format": "vorbit la cameră",
+        "vizualizari": 24185,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: un joc indie care merită"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "gaming",
+        "umor",
+        "comunitate",
+        "creativitate"
+      ],
+      "ton": {
+        "umor": 0.6,
+        "seriozitate": 0.4,
+        "energie": 0.7,
+        "eleganta": 0.1,
+        "autenticitate": 0.6,
+        "controversa": 0.3
+      },
+      "subiecte": [],
+      "rezumat": "Gaming din Cluj, cu accent pe gaming, umor, comunitate. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c23",
+    "handle": "@tech.tavi",
+    "nume_afisat": "Tech Tavi",
+    "initiale": "TT",
+    "nisa": "gaming",
+    "nisa_afisata": "Gaming",
+    "oras": "Timișoara",
+    "platforme": {
+      "youtube": 230000,
+      "tiktok": 162000,
+      "instagram": 51000
+    },
+    "platforma_principala": "youtube",
+    "urmaritori": 230000,
+    "vizualizari_medii": 60000,
+    "er": 4.4,
+    "q": 13,
+    "comentarii_generice": 15,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 38,
+        "25-34": 46,
+        "35-44": 16,
+        "45+": 0
+      },
+      "gen": {
+        "B": 90,
+        "F": 10
+      },
+      "orase": [
+        {
+          "oras": "Timișoara",
+          "procent": 37
+        },
+        {
+          "oras": "Cluj",
+          "procent": 9
+        },
+        {
+          "oras": "Brașov",
+          "procent": 6
+        },
+        {
+          "oras": "București",
+          "procent": 5
+        },
+        {
+          "oras": "Iași",
+          "procent": 5
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 38
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      162399,
+      169981,
+      172000,
+      175745,
+      180965,
+      183920,
+      192474,
+      202929,
+      212611,
+      217574,
+      226830,
+      230000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 800,
+    "campanii": [
+      {
+        "brand": "Pâine Bună",
+        "industrie": "alimente",
+        "data": "2026-05",
+        "vizualizari": 65000,
+        "la_timp": true
+      },
+      {
+        "brand": "Studio Verde",
+        "industrie": "design interior",
+        "data": "2026-04",
+        "vizualizari": 50700,
+        "la_timp": true
+      },
+      {
+        "brand": "Pixel Arena",
+        "industrie": "gaming",
+        "data": "2026-02",
+        "vizualizari": 72100,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c23-k01",
+        "data": "2026-12-10",
+        "format": "tutorial",
+        "vizualizari": 43222,
+        "sponsorizat": "Pâine Bună",
+        "intrebari_produs": 5.1,
+        "descriere": "Colaborare cu Pâine Bună: cele mai bune setări pentru un joc nou. #parteneriat"
+      },
+      {
+        "id": "c23-k02",
+        "data": "2026-11-28",
+        "format": "review",
+        "vizualizari": 45339,
+        "sponsorizat": "Burger Strada",
+        "intrebari_produs": 10.5,
+        "descriere": "Colaborare cu Burger Strada: recenzia unui controller. #parteneriat"
+      },
+      {
+        "id": "c23-k03",
+        "data": "2026-11-22",
+        "format": "tutorial",
+        "vizualizari": 24170,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: cum îmi aleg monitorul"
+      },
+      {
+        "id": "c23-k04",
+        "data": "2026-11-12",
+        "format": "review",
+        "vizualizari": 31765,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: cel mai amuzant bug din săptămână"
+      },
+      {
+        "id": "c23-k05",
+        "data": "2026-11-01",
+        "format": "vorbit la cameră",
+        "vizualizari": 104302,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: configurația mea de birou"
+      },
+      {
+        "id": "c23-k06",
+        "data": "2026-10-22",
+        "format": "tutorial",
+        "vizualizari": 32494,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: trucuri pentru începători"
+      },
+      {
+        "id": "c23-k07",
+        "data": "2026-10-11",
+        "format": "review",
+        "vizualizari": 47672,
+        "sponsorizat": "Studio Verde",
+        "intrebari_produs": 7,
+        "descriere": "Colaborare cu Studio Verde: un joc indie care merită. #parteneriat"
+      },
+      {
+        "id": "c23-k08",
+        "data": "2026-10-03",
+        "format": "vorbit la cameră",
+        "vizualizari": 109490,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: cum strâng puncte mai repede"
+      },
+      {
+        "id": "c23-k09",
+        "data": "2026-09-20",
+        "format": "review",
+        "vizualizari": 44949,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: turneu între prieteni"
+      },
+      {
+        "id": "c23-k10",
+        "data": "2026-09-12",
+        "format": "vorbit la cameră",
+        "vizualizari": 116597,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: o rundă care a mers prost"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "tehnologie",
+        "gaming",
+        "inovație",
+        "educație"
+      ],
+      "ton": {
+        "umor": 0.6,
+        "seriozitate": 0.4,
+        "energie": 0.7,
+        "eleganta": 0.1,
+        "autenticitate": 0.6,
+        "controversa": 0.3
+      },
+      "subiecte": [],
+      "rezumat": "Gaming din Timișoara, cu accent pe tehnologie, gaming, inovație. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c24",
+    "handle": "@noob.razvan",
+    "nume_afisat": "Noob Razvan",
+    "initiale": "NR",
+    "nisa": "gaming",
+    "nisa_afisata": "Gaming",
+    "oras": "Craiova",
+    "platforme": {
+      "tiktok": 33000,
+      "instagram": 16000,
+      "youtube": 8000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 33000,
+    "vizualizari_medii": 11000,
+    "er": 7.4,
+    "q": 12,
+    "comentarii_generice": 20,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 74,
+        "25-34": 20,
+        "35-44": 6,
+        "45+": 0
+      },
+      "gen": {
+        "B": 80,
+        "F": 20
+      },
+      "orase": [
+        {
+          "oras": "Craiova",
+          "procent": 40
+        },
+        {
+          "oras": "București",
+          "procent": 7
+        },
+        {
+          "oras": "Brașov",
+          "procent": 7
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 6
+        },
+        {
+          "oras": "Cluj",
+          "procent": 5
+        },
+        {
+          "oras": "Iași",
+          "procent": 5
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 30
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      22539,
+      23430,
+      23820,
+      24509,
+      25286,
+      26653,
+      27143,
+      28415,
+      29407,
+      30270,
+      31588,
+      33000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 150,
+    "campanii": [
+      {
+        "brand": "Pâine Bună",
+        "industrie": "alimente",
+        "data": "2026-06",
+        "vizualizari": 13900,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c24-k01",
+        "data": "2026-12-10",
+        "format": "vorbit la cameră",
+        "vizualizari": 21219,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: cum îmi aleg monitorul"
+      },
+      {
+        "id": "c24-k02",
+        "data": "2026-11-30",
+        "format": "review",
+        "vizualizari": 5813,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: turneu între prieteni"
+      },
+      {
+        "id": "c24-k03",
+        "data": "2026-11-22",
+        "format": "review",
+        "vizualizari": 7041,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: cele mai bune setări pentru un joc nou"
+      },
+      {
+        "id": "c24-k04",
+        "data": "2026-11-09",
+        "format": "review",
+        "vizualizari": 8730,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: trucuri pentru începători"
+      },
+      {
+        "id": "c24-k05",
+        "data": "2026-10-29",
+        "format": "review",
+        "vizualizari": 6850,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: recenzia unui controller"
+      },
+      {
+        "id": "c24-k06",
+        "data": "2026-10-22",
+        "format": "tutorial",
+        "vizualizari": 7461,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: un joc indie care merită"
+      },
+      {
+        "id": "c24-k07",
+        "data": "2026-10-14",
+        "format": "vorbit la cameră",
+        "vizualizari": 20907,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: o rundă care a mers prost"
+      },
+      {
+        "id": "c24-k08",
+        "data": "2026-10-04",
+        "format": "vorbit la cameră",
+        "vizualizari": 19541,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: cel mai amuzant bug din săptămână"
+      },
+      {
+        "id": "c24-k09",
+        "data": "2026-09-22",
+        "format": "tutorial",
+        "vizualizari": 6581,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: cum strâng puncte mai repede"
+      },
+      {
+        "id": "c24-k10",
+        "data": "2026-09-12",
+        "format": "tutorial",
+        "vizualizari": 5857,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: configurația mea de birou"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "gaming",
+        "umor",
+        "studenție"
+      ],
+      "ton": {
+        "umor": 0.6,
+        "seriozitate": 0.4,
+        "energie": 0.7,
+        "eleganta": 0.1,
+        "autenticitate": 0.6,
+        "controversa": 0.3
+      },
+      "subiecte": [],
+      "rezumat": "Gaming din Craiova, cu accent pe gaming, umor, studenție. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c25",
+    "handle": "@esports.ro",
+    "nume_afisat": "Esports Ro",
+    "initiale": "ER",
+    "nisa": "gaming",
+    "nisa_afisata": "Gaming",
+    "oras": "București",
+    "platforme": {
+      "tiktok": 410000,
+      "instagram": 232000,
+      "youtube": 107000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 410000,
+    "vizualizari_medii": 90000,
+    "er": 3.8,
+    "q": 8,
+    "comentarii_generice": 30,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 62,
+        "25-34": 30,
+        "35-44": 8,
+        "45+": 0
+      },
+      "gen": {
+        "B": 82,
+        "F": 18
+      },
+      "orase": [
+        {
+          "oras": "București",
+          "procent": 36
+        },
+        {
+          "oras": "Iași",
+          "procent": 9
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 9
+        },
+        {
+          "oras": "Brașov",
+          "procent": 7
+        },
+        {
+          "oras": "Cluj",
+          "procent": 5
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 34
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      284278,
+      293288,
+      302800,
+      306728,
+      314777,
+      331464,
+      340772,
+      355464,
+      375387,
+      390592,
+      405473,
+      410000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 1150,
+    "campanii": [
+      {
+        "brand": "Studio Verde",
+        "industrie": "design interior",
+        "data": "2026-05",
+        "vizualizari": 76200,
+        "la_timp": true
+      },
+      {
+        "brand": "Croșetă",
+        "industrie": "modă",
+        "data": "2026-02",
+        "vizualizari": 101200,
+        "la_timp": true
+      },
+      {
+        "brand": "Zâmbet Dental",
+        "industrie": "sănătate",
+        "data": "2026-01",
+        "vizualizari": 96300,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c25-k01",
+        "data": "2026-12-10",
+        "format": "tutorial",
+        "vizualizari": 58541,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: trucuri pentru începători"
+      },
+      {
+        "id": "c25-k02",
+        "data": "2026-11-30",
+        "format": "tutorial",
+        "vizualizari": 56013,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: cum strâng puncte mai repede"
+      },
+      {
+        "id": "c25-k03",
+        "data": "2026-11-22",
+        "format": "tutorial",
+        "vizualizari": 68673,
+        "sponsorizat": "Pixel Arena",
+        "intrebari_produs": 6.5,
+        "descriere": "Colaborare cu Pixel Arena: cum îmi aleg monitorul. #parteneriat"
+      },
+      {
+        "id": "c25-k04",
+        "data": "2026-11-10",
+        "format": "tutorial",
+        "vizualizari": 42586,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: configurația mea de birou"
+      },
+      {
+        "id": "c25-k05",
+        "data": "2026-11-01",
+        "format": "tutorial",
+        "vizualizari": 68628,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: o rundă care a mers prost"
+      },
+      {
+        "id": "c25-k06",
+        "data": "2026-10-20",
+        "format": "vorbit la cameră",
+        "vizualizari": 161402,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: recenzia unui controller"
+      },
+      {
+        "id": "c25-k07",
+        "data": "2026-10-11",
+        "format": "tutorial",
+        "vizualizari": 39738,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: cel mai amuzant bug din săptămână"
+      },
+      {
+        "id": "c25-k08",
+        "data": "2026-09-30",
+        "format": "tutorial",
+        "vizualizari": 68952,
+        "sponsorizat": "Studio Verde",
+        "intrebari_produs": 8,
+        "descriere": "Colaborare cu Studio Verde: cele mai bune setări pentru un joc nou. #parteneriat"
+      },
+      {
+        "id": "c25-k09",
+        "data": "2026-09-20",
+        "format": "vorbit la cameră",
+        "vizualizari": 156857,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: un joc indie care merită"
+      },
+      {
+        "id": "c25-k10",
+        "data": "2026-09-12",
+        "format": "vorbit la cameră",
+        "vizualizari": 178610,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vorbit la cameră: turneu între prieteni"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "gaming",
+        "sport",
+        "energie"
+      ],
+      "ton": {
+        "umor": 0.6,
+        "seriozitate": 0.4,
+        "energie": 0.7,
+        "eleganta": 0.1,
+        "autenticitate": 0.6,
+        "controversa": 0.3
+      },
+      "subiecte": [
+        {
+          "subiect": "limbaj vulgar",
+          "citat": "Ce naiba, echipa asta e o glumă proastă."
+        }
+      ],
+      "rezumat": "Gaming din București, cu accent pe gaming, sport, energie. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c26",
+    "handle": "@gatitcuoana",
+    "nume_afisat": "Gatitcuoana",
+    "initiale": "G",
+    "nisa": "food",
+    "nisa_afisata": "Food",
+    "oras": "București",
+    "platforme": {
+      "instagram": 610000,
+      "tiktok": 445000
+    },
+    "platforma_principala": "instagram",
+    "urmaritori": 610000,
+    "vizualizari_medii": 140000,
+    "er": 4.6,
+    "q": 34,
+    "comentarii_generice": 14,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 30,
+        "25-34": 45,
+        "35-44": 25,
+        "45+": 0
+      },
+      "gen": {
+        "B": 24,
+        "F": 76
+      },
+      "orase": [
+        {
+          "oras": "București",
+          "procent": 39
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 8
+        },
+        {
+          "oras": "Iași",
+          "procent": 7
+        },
+        {
+          "oras": "Brașov",
+          "procent": 6
+        },
+        {
+          "oras": "Cluj",
+          "procent": 4
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 36
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      435470,
+      444082,
+      465784,
+      488858,
+      500173,
+      508846,
+      533686,
+      549213,
+      569847,
+      588043,
+      597739,
+      610000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 2400,
+    "campanii": [
+      {
+        "brand": "Pâine Bună",
+        "industrie": "alimente",
+        "data": "2026-08",
+        "vizualizari": 166700,
+        "la_timp": true
+      },
+      {
+        "brand": "Burger Strada",
+        "industrie": "restaurante",
+        "data": "2026-07",
+        "vizualizari": 137400,
+        "la_timp": true
+      },
+      {
+        "brand": "Vânt Bike",
+        "industrie": "biciclete",
+        "data": "2026-06",
+        "vizualizari": 155200,
+        "la_timp": true
+      },
+      {
+        "brand": "Sala 24",
+        "industrie": "fitness",
+        "data": "2026-05",
+        "vizualizari": 180100,
+        "la_timp": false
+      },
+      {
+        "brand": "Studio Verde",
+        "industrie": "design interior",
+        "data": "2026-04",
+        "vizualizari": 132400,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c26-k01",
+        "data": "2026-12-10",
+        "format": "vlog",
+        "vizualizari": 105319,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: gogoși ca la bunica"
+      },
+      {
+        "id": "c26-k02",
+        "data": "2026-12-01",
+        "format": "vlog",
+        "vizualizari": 104391,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: paste în 15 minute"
+      },
+      {
+        "id": "c26-k03",
+        "data": "2026-11-19",
+        "format": "POV",
+        "vizualizari": 275050,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "POV: mic dejun pentru o săptămână"
+      },
+      {
+        "id": "c26-k04",
+        "data": "2026-11-11",
+        "format": "vlog",
+        "vizualizari": 63294,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: supă de legume de toamnă"
+      },
+      {
+        "id": "c26-k05",
+        "data": "2026-11-02",
+        "format": "tutorial",
+        "vizualizari": 102186,
+        "sponsorizat": "Burger Strada",
+        "intrebari_produs": 4.8,
+        "descriere": "Colaborare cu Burger Strada: ce găsesc într-un frigider gol. #parteneriat"
+      },
+      {
+        "id": "c26-k06",
+        "data": "2026-10-23",
+        "format": "vlog",
+        "vizualizari": 91439,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: cum aleg roșiile de la piață"
+      },
+      {
+        "id": "c26-k07",
+        "data": "2026-10-10",
+        "format": "POV",
+        "vizualizari": 224726,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "POV: cel mai bun loc de street food din oraș"
+      },
+      {
+        "id": "c26-k08",
+        "data": "2026-10-03",
+        "format": "POV",
+        "vizualizari": 268296,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "POV: cină pentru patru, sub 40 de lei"
+      },
+      {
+        "id": "c26-k09",
+        "data": "2026-09-22",
+        "format": "vlog",
+        "vizualizari": 60289,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: cum ascut cuțitele"
+      },
+      {
+        "id": "c26-k10",
+        "data": "2026-09-12",
+        "format": "tutorial",
+        "vizualizari": 105010,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: desert fără cuptor"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "mâncare",
+        "gătit acasă",
+        "familie",
+        "preț accesibil"
+      ],
+      "ton": {
+        "umor": 0.6,
+        "seriozitate": 0.4,
+        "energie": 0.5,
+        "eleganta": 0.4,
+        "autenticitate": 0.8,
+        "controversa": 0.1
+      },
+      "subiecte": [],
+      "rezumat": "Food din București, cu accent pe mâncare, gătit acasă, familie. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c27",
+    "handle": "@street.food.cluj",
+    "nume_afisat": "Street Food Cluj",
+    "initiale": "SF",
+    "nisa": "food",
+    "nisa_afisata": "Food",
+    "oras": "Cluj",
+    "platforme": {
+      "tiktok": 180000,
+      "instagram": 107000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 180000,
+    "vizualizari_medii": 55000,
+    "er": 5.8,
+    "q": 28,
+    "comentarii_generice": 17,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 58,
+        "25-34": 32,
+        "35-44": 10,
+        "45+": 0
+      },
+      "gen": {
+        "B": 50,
+        "F": 50
+      },
+      "orase": [
+        {
+          "oras": "Cluj",
+          "procent": 27
+        },
+        {
+          "oras": "Brașov",
+          "procent": 9
+        },
+        {
+          "oras": "Iași",
+          "procent": 7
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 4
+        },
+        {
+          "oras": "București",
+          "procent": 3
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 50
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      131125,
+      133999,
+      136396,
+      140956,
+      148068,
+      153211,
+      159255,
+      164614,
+      168503,
+      171481,
+      178198,
+      180000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 950,
+    "campanii": [
+      {
+        "brand": "Sala 24",
+        "industrie": "fitness",
+        "data": "2026-06",
+        "vizualizari": 58100,
+        "la_timp": true
+      },
+      {
+        "brand": "Pixel Arena",
+        "industrie": "gaming",
+        "data": "2026-03",
+        "vizualizari": 57700,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c27-k01",
+        "data": "2026-12-10",
+        "format": "tutorial",
+        "vizualizari": 31577,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: supă de legume de toamnă"
+      },
+      {
+        "id": "c27-k02",
+        "data": "2026-11-29",
+        "format": "vlog",
+        "vizualizari": 93033,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: cum aleg roșiile de la piață"
+      },
+      {
+        "id": "c27-k03",
+        "data": "2026-11-22",
+        "format": "POV",
+        "vizualizari": 34928,
+        "sponsorizat": "Studio Verde",
+        "intrebari_produs": 9,
+        "descriere": "Colaborare cu Studio Verde: mic dejun pentru o săptămână. #parteneriat"
+      },
+      {
+        "id": "c27-k04",
+        "data": "2026-11-09",
+        "format": "vlog",
+        "vizualizari": 111481,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: cină pentru patru, sub 40 de lei"
+      },
+      {
+        "id": "c27-k05",
+        "data": "2026-10-30",
+        "format": "POV",
+        "vizualizari": 40535,
+        "sponsorizat": "Zâmbet Dental",
+        "intrebari_produs": 3.6,
+        "descriere": "Colaborare cu Zâmbet Dental: gogoși ca la bunica. #parteneriat"
+      },
+      {
+        "id": "c27-k06",
+        "data": "2026-10-22",
+        "format": "tutorial",
+        "vizualizari": 27626,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: cel mai bun loc de street food din oraș"
+      },
+      {
+        "id": "c27-k07",
+        "data": "2026-10-12",
+        "format": "tutorial",
+        "vizualizari": 40081,
+        "sponsorizat": "Burger Strada",
+        "intrebari_produs": 9.6,
+        "descriere": "Colaborare cu Burger Strada: paste în 15 minute. #parteneriat"
+      },
+      {
+        "id": "c27-k08",
+        "data": "2026-10-01",
+        "format": "tutorial",
+        "vizualizari": 38549,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: cum ascut cuțitele"
+      },
+      {
+        "id": "c27-k09",
+        "data": "2026-09-23",
+        "format": "POV",
+        "vizualizari": 31780,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "POV: desert fără cuptor"
+      },
+      {
+        "id": "c27-k10",
+        "data": "2026-09-12",
+        "format": "vlog",
+        "vizualizari": 100410,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: ce găsesc într-un frigider gol"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "mâncare",
+        "local / românesc",
+        "călătorii",
+        "umor"
+      ],
+      "ton": {
+        "umor": 0.6,
+        "seriozitate": 0.4,
+        "energie": 0.5,
+        "eleganta": 0.4,
+        "autenticitate": 0.8,
+        "controversa": 0.1
+      },
+      "subiecte": [],
+      "rezumat": "Food din Cluj, cu accent pe mâncare, local / românesc, călătorii. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c28",
+    "handle": "@vegan.vlad",
+    "nume_afisat": "Vegan Vlad",
+    "initiale": "VV",
+    "nisa": "food",
+    "nisa_afisata": "Food",
+    "oras": "București",
+    "platforme": {
+      "instagram": 95000,
+      "tiktok": 81000
+    },
+    "platforma_principala": "instagram",
+    "urmaritori": 95000,
+    "vizualizari_medii": 25000,
+    "er": 5.2,
+    "q": 32,
+    "comentarii_generice": 12,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 44,
+        "25-34": 42,
+        "35-44": 14,
+        "45+": 0
+      },
+      "gen": {
+        "B": 38,
+        "F": 62
+      },
+      "orase": [
+        {
+          "oras": "București",
+          "procent": 40
+        },
+        {
+          "oras": "Iași",
+          "procent": 8
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 7
+        },
+        {
+          "oras": "Brașov",
+          "procent": 5
+        },
+        {
+          "oras": "Cluj",
+          "procent": 3
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 37
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      66590,
+      67756,
+      68610,
+      72207,
+      75163,
+      76613,
+      78494,
+      80265,
+      83037,
+      87546,
+      92239,
+      95000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 450,
+    "campanii": [
+      {
+        "brand": "Sala 24",
+        "industrie": "fitness",
+        "data": "2026-08",
+        "vizualizari": 31800,
+        "la_timp": true
+      },
+      {
+        "brand": "Vânt Bike",
+        "industrie": "biciclete",
+        "data": "2026-01",
+        "vizualizari": 31800,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c28-k01",
+        "data": "2026-12-10",
+        "format": "review",
+        "vizualizari": 13413,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: cum aleg roșiile de la piață"
+      },
+      {
+        "id": "c28-k02",
+        "data": "2026-12-01",
+        "format": "review",
+        "vizualizari": 19303,
+        "sponsorizat": "Studio Verde",
+        "intrebari_produs": 5.2,
+        "descriere": "Colaborare cu Studio Verde: desert fără cuptor. #parteneriat"
+      },
+      {
+        "id": "c28-k03",
+        "data": "2026-11-19",
+        "format": "tutorial",
+        "vizualizari": 11582,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: mic dejun pentru o săptămână"
+      },
+      {
+        "id": "c28-k04",
+        "data": "2026-11-09",
+        "format": "POV",
+        "vizualizari": 44289,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "POV: paste în 15 minute"
+      },
+      {
+        "id": "c28-k05",
+        "data": "2026-10-30",
+        "format": "POV",
+        "vizualizari": 42369,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "POV: gogoși ca la bunica"
+      },
+      {
+        "id": "c28-k06",
+        "data": "2026-10-22",
+        "format": "review",
+        "vizualizari": 15820,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: cum ascut cuțitele"
+      },
+      {
+        "id": "c28-k07",
+        "data": "2026-10-13",
+        "format": "tutorial",
+        "vizualizari": 16439,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: cină pentru patru, sub 40 de lei"
+      },
+      {
+        "id": "c28-k08",
+        "data": "2026-10-04",
+        "format": "review",
+        "vizualizari": 18736,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: ce găsesc într-un frigider gol"
+      },
+      {
+        "id": "c28-k09",
+        "data": "2026-09-23",
+        "format": "review",
+        "vizualizari": 17613,
+        "sponsorizat": "Pâine Bună",
+        "intrebari_produs": 11.8,
+        "descriere": "Colaborare cu Pâine Bună: supă de legume de toamnă. #parteneriat"
+      },
+      {
+        "id": "c28-k10",
+        "data": "2026-09-12",
+        "format": "POV",
+        "vizualizari": 50436,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "POV: cel mai bun loc de street food din oraș"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "mâncare",
+        "sustenabilitate",
+        "sănătate"
+      ],
+      "ton": {
+        "umor": 0.6,
+        "seriozitate": 0.4,
+        "energie": 0.5,
+        "eleganta": 0.4,
+        "autenticitate": 0.8,
+        "controversa": 0.1
+      },
+      "subiecte": [],
+      "rezumat": "Food din București, cu accent pe mâncare, sustenabilitate, sănătate. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c29",
+    "handle": "@papa.iasi",
+    "nume_afisat": "Papa Iasi",
+    "initiale": "PI",
+    "nisa": "food",
+    "nisa_afisata": "Food",
+    "oras": "Iași",
+    "platforme": {
+      "tiktok": 29000,
+      "instagram": 7000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 29000,
+    "vizualizari_medii": 10000,
+    "er": 9.5,
+    "q": 31,
+    "comentarii_generice": 11,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 64,
+        "25-34": 26,
+        "35-44": 10,
+        "45+": 0
+      },
+      "gen": {
+        "B": 48,
+        "F": 52
+      },
+      "orase": [
+        {
+          "oras": "Iași",
+          "procent": 34
+        },
+        {
+          "oras": "Cluj",
+          "procent": 6
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 5
+        },
+        {
+          "oras": "București",
+          "procent": 4
+        },
+        {
+          "oras": "Brașov",
+          "procent": 3
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 48
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      19319,
+      19944,
+      20795,
+      21966,
+      22518,
+      22961,
+      24333,
+      25466,
+      26262,
+      26719,
+      27467,
+      29000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 150,
+    "campanii": [
+      {
+        "brand": "Sala 24",
+        "industrie": "fitness",
+        "data": "2026-03",
+        "vizualizari": 12600,
+        "la_timp": true
+      },
+      {
+        "brand": "Vânt Bike",
+        "industrie": "biciclete",
+        "data": "2026-01",
+        "vizualizari": 13000,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c29-k01",
+        "data": "2026-12-10",
+        "format": "tutorial",
+        "vizualizari": 6341,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: cum ascut cuțitele"
+      },
+      {
+        "id": "c29-k02",
+        "data": "2026-11-29",
+        "format": "tutorial",
+        "vizualizari": 5289,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: mic dejun pentru o săptămână"
+      },
+      {
+        "id": "c29-k03",
+        "data": "2026-11-22",
+        "format": "review",
+        "vizualizari": 17630,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: cină pentru patru, sub 40 de lei"
+      },
+      {
+        "id": "c29-k04",
+        "data": "2026-11-10",
+        "format": "tutorial",
+        "vizualizari": 7056,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: gogoși ca la bunica"
+      },
+      {
+        "id": "c29-k05",
+        "data": "2026-11-02",
+        "format": "review",
+        "vizualizari": 20030,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: desert fără cuptor"
+      },
+      {
+        "id": "c29-k06",
+        "data": "2026-10-24",
+        "format": "tutorial",
+        "vizualizari": 6073,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: cum aleg roșiile de la piață"
+      },
+      {
+        "id": "c29-k07",
+        "data": "2026-10-10",
+        "format": "tutorial",
+        "vizualizari": 3887,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: paste în 15 minute"
+      },
+      {
+        "id": "c29-k08",
+        "data": "2026-10-03",
+        "format": "tutorial",
+        "vizualizari": 6571,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: ce găsesc într-un frigider gol"
+      },
+      {
+        "id": "c29-k09",
+        "data": "2026-09-22",
+        "format": "review",
+        "vizualizari": 18999,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Review: cel mai bun loc de street food din oraș"
+      },
+      {
+        "id": "c29-k10",
+        "data": "2026-09-12",
+        "format": "tutorial",
+        "vizualizari": 8124,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: supă de legume de toamnă"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "mâncare",
+        "studenție",
+        "preț accesibil",
+        "local / românesc"
+      ],
+      "ton": {
+        "umor": 0.6,
+        "seriozitate": 0.4,
+        "energie": 0.5,
+        "eleganta": 0.4,
+        "autenticitate": 0.8,
+        "controversa": 0.1
+      },
+      "subiecte": [],
+      "rezumat": "Food din Iași, cu accent pe mâncare, studenție, preț accesibil. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c30",
+    "handle": "@chef.horia",
+    "nume_afisat": "Chef Horia",
+    "initiale": "CH",
+    "nisa": "food",
+    "nisa_afisata": "Food",
+    "oras": "Timișoara",
+    "platforme": {
+      "youtube": 340000,
+      "tiktok": 169000,
+      "instagram": 184000
+    },
+    "platforma_principala": "youtube",
+    "urmaritori": 340000,
+    "vizualizari_medii": 90000,
+    "er": 4.2,
+    "q": 29,
+    "comentarii_generice": 16,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 28,
+        "25-34": 44,
+        "35-44": 28,
+        "45+": 0
+      },
+      "gen": {
+        "B": 55,
+        "F": 45
+      },
+      "orase": [
+        {
+          "oras": "Timișoara",
+          "procent": 38
+        },
+        {
+          "oras": "Iași",
+          "procent": 9
+        },
+        {
+          "oras": "București",
+          "procent": 5
+        },
+        {
+          "oras": "Brașov",
+          "procent": 5
+        },
+        {
+          "oras": "Cluj",
+          "procent": 4
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 39
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      244066,
+      246633,
+      253974,
+      264255,
+      266965,
+      270313,
+      281718,
+      296247,
+      312800,
+      322258,
+      334614,
+      340000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 1550,
+    "campanii": [
+      {
+        "brand": "Vânt Bike",
+        "industrie": "biciclete",
+        "data": "2026-08",
+        "vizualizari": 110800,
+        "la_timp": true
+      },
+      {
+        "brand": "Zâmbet Dental",
+        "industrie": "sănătate",
+        "data": "2026-06",
+        "vizualizari": 99800,
+        "la_timp": true
+      },
+      {
+        "brand": "Pixel Arena",
+        "industrie": "gaming",
+        "data": "2026-03",
+        "vizualizari": 73900,
+        "la_timp": true
+      },
+      {
+        "brand": "Sala 24",
+        "industrie": "fitness",
+        "data": "2026-01",
+        "vizualizari": 80900,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c30-k01",
+        "data": "2026-12-10",
+        "format": "tutorial",
+        "vizualizari": 155157,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: paste în 15 minute"
+      },
+      {
+        "id": "c30-k02",
+        "data": "2026-11-28",
+        "format": "vlog",
+        "vizualizari": 54926,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: cum aleg roșiile de la piață"
+      },
+      {
+        "id": "c30-k03",
+        "data": "2026-11-18",
+        "format": "vlog",
+        "vizualizari": 70420,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: mic dejun pentru o săptămână"
+      },
+      {
+        "id": "c30-k04",
+        "data": "2026-11-11",
+        "format": "tutorial",
+        "vizualizari": 167778,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: supă de legume de toamnă"
+      },
+      {
+        "id": "c30-k05",
+        "data": "2026-10-29",
+        "format": "POV",
+        "vizualizari": 36902,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "POV: gogoși ca la bunica"
+      },
+      {
+        "id": "c30-k06",
+        "data": "2026-10-20",
+        "format": "POV",
+        "vizualizari": 41953,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "POV: ce găsesc într-un frigider gol"
+      },
+      {
+        "id": "c30-k07",
+        "data": "2026-10-13",
+        "format": "vlog",
+        "vizualizari": 68357,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Vlog: cum ascut cuțitele"
+      },
+      {
+        "id": "c30-k08",
+        "data": "2026-10-04",
+        "format": "POV",
+        "vizualizari": 53953,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "POV: desert fără cuptor"
+      },
+      {
+        "id": "c30-k09",
+        "data": "2026-09-24",
+        "format": "tutorial",
+        "vizualizari": 173196,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Tutorial: cel mai bun loc de street food din oraș"
+      },
+      {
+        "id": "c30-k10",
+        "data": "2026-09-12",
+        "format": "vlog",
+        "vizualizari": 77358,
+        "sponsorizat": "Zâmbet Dental",
+        "intrebari_produs": 6.4,
+        "descriere": "Colaborare cu Zâmbet Dental: cină pentru patru, sub 40 de lei. #parteneriat"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": false,
+    "amprenta": {
+      "valori": [
+        "gătit acasă",
+        "premium",
+        "eleganță",
+        "educație"
+      ],
+      "ton": {
+        "umor": 0.6,
+        "seriozitate": 0.4,
+        "energie": 0.5,
+        "eleganta": 0.4,
+        "autenticitate": 0.8,
+        "controversa": 0.1
+      },
+      "subiecte": [],
+      "rezumat": "Food din Timișoara, cu accent pe gătit acasă, premium, eleganță. [provizoriu, P7 le înlocuiește]"
+    }
+  },
+  {
+    "id": "c31",
+    "handle": "@gym.cu.george",
+    "nume_afisat": "Gym Cu George",
+    "initiale": "GC",
+    "nisa": "fitness",
+    "nisa_afisata": "fitness",
+    "oras": "București",
+    "platforme": {
+      "instagram": 390000,
+      "tiktok": 262000
+    },
+    "platforma_principala": "instagram",
+    "urmaritori": 390000,
+    "vizualizari_medii": 70000,
+    "er": 4.1,
+    "q": 26,
+    "comentarii_generice": 20,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 52,
+        "25-34": 36,
+        "35-44": 12,
+        "45+": 0
+      },
+      "gen": {
+        "B": 65,
+        "F": 35
+      },
+      "orase": [
+        {
+          "oras": "București",
+          "procent": 29
+        },
+        {
+          "oras": "Brașov",
+          "procent": 9
+        },
+        {
+          "oras": "Cluj",
+          "procent": 7
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 6
+        },
+        {
+          "oras": "Iași",
+          "procent": 4
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 45
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      265899,
+      275222,
+      290618,
+      305949,
+      311567,
+      327831,
+      342097,
+      350007,
+      354144,
+      358804,
+      376180,
+      390000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 1250,
+    "campanii": [
+      {
+        "brand": "Burger Strada",
+        "industrie": "restaurante",
+        "data": "2026-05",
+        "vizualizari": 81500,
+        "la_timp": false
+      },
+      {
+        "brand": "Vânt Bike",
+        "industrie": "biciclete",
+        "data": "2026-03",
+        "vizualizari": 80700,
+        "la_timp": true
+      },
+      {
+        "brand": "Zâmbet Dental",
+        "industrie": "sănătate",
+        "data": "2026-02",
+        "vizualizari": 74400,
+        "la_timp": true
+      },
+      {
+        "brand": "Sala 24",
+        "industrie": "fitness",
+        "data": "2026-01",
+        "vizualizari": 84000,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c31-k01",
+        "data": "2026-12-10",
+        "format": "tutorial",
+        "vizualizari": 65000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Antrenament piept, 4 exerciții"
+      },
+      {
+        "id": "c31-k02",
+        "data": "2026-11-28",
+        "format": "vlog",
+        "vizualizari": 60000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Rutina mea de dimineață"
+      },
+      {
+        "id": "c31-k03",
+        "data": "2026-11-20",
+        "format": "vorbit la cameră",
+        "vizualizari": 140000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Ce iau pentru liniște"
+      },
+      {
+        "id": "c31-k04",
+        "data": "2026-11-11",
+        "format": "tutorial",
+        "vizualizari": 55000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Greșeli la genuflexiuni"
+      },
+      {
+        "id": "c31-k05",
+        "data": "2026-10-29",
+        "format": "vlog",
+        "vizualizari": 70000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Ce mănânc într-o zi"
+      },
+      {
+        "id": "c31-k06",
+        "data": "2026-10-21",
+        "format": "tutorial",
+        "vizualizari": 50000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Antrenament acasă, fără aparate"
+      },
+      {
+        "id": "c31-k07",
+        "data": "2026-10-10",
+        "format": "vorbit la cameră",
+        "vizualizari": 75000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Q&A: cât dorm"
+      },
+      {
+        "id": "c31-k08",
+        "data": "2026-10-02",
+        "format": "tutorial",
+        "vizualizari": 60000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Spate în 15 minute"
+      },
+      {
+        "id": "c31-k09",
+        "data": "2026-09-24",
+        "format": "vlog",
+        "vizualizari": 65000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Transformarea unui client"
+      },
+      {
+        "id": "c31-k10",
+        "data": "2026-09-12",
+        "format": "tutorial",
+        "vizualizari": 60000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Încălzirea corectă"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": true,
+    "amprenta": null
+  },
+  {
+    "id": "c32",
+    "handle": "@tm.vibes",
+    "nume_afisat": "Tm Vibes",
+    "initiale": "TV",
+    "nisa": "muzica",
+    "nisa_afisata": "muzică / lifestyle",
+    "oras": "Timișoara",
+    "platforme": {
+      "tiktok": 120000,
+      "instagram": 37000,
+      "youtube": 21000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 120000,
+    "vizualizari_medii": 45000,
+    "er": 6.8,
+    "q": 13,
+    "comentarii_generice": 15,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 72,
+        "25-34": 22,
+        "35-44": 6,
+        "45+": 0
+      },
+      "gen": {
+        "B": 50,
+        "F": 50
+      },
+      "orase": [
+        {
+          "oras": "Timișoara",
+          "procent": 40
+        },
+        {
+          "oras": "Cluj",
+          "procent": 10
+        },
+        {
+          "oras": "București",
+          "procent": 10
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 40
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      81568,
+      84332,
+      87171,
+      91027,
+      96171,
+      97247,
+      102599,
+      105831,
+      111520,
+      113353,
+      115573,
+      120000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 700,
+    "campanii": [
+      {
+        "brand": "Croșetă",
+        "industrie": "modă",
+        "data": "2026-08",
+        "vizualizari": 56100,
+        "la_timp": true
+      },
+      {
+        "brand": "Sala 24",
+        "industrie": "fitness",
+        "data": "2026-06",
+        "vizualizari": 56700,
+        "la_timp": true
+      },
+      {
+        "brand": "Burger Strada",
+        "industrie": "restaurante",
+        "data": "2026-04",
+        "vizualizari": 56600,
+        "la_timp": false
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c32-k01",
+        "data": "2026-12-10",
+        "format": "review",
+        "vizualizari": 42000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Top 5 concerte mici din Timișoara"
+      },
+      {
+        "id": "c32-k02",
+        "data": "2026-11-29",
+        "format": "vlog",
+        "vizualizari": 40000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "O seară în Piața Unirii"
+      },
+      {
+        "id": "c32-k03",
+        "data": "2026-11-19",
+        "format": "vlog",
+        "vizualizari": 55000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Am fost voluntar la un festival"
+      },
+      {
+        "id": "c32-k04",
+        "data": "2026-11-11",
+        "format": "review",
+        "vizualizari": 48000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Playlist pentru sesiune"
+      },
+      {
+        "id": "c32-k05",
+        "data": "2026-10-29",
+        "format": "vlog",
+        "vizualizari": 38000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Interviu cu o trupă locală"
+      },
+      {
+        "id": "c32-k06",
+        "data": "2026-10-22",
+        "format": "vorbit la cameră",
+        "vizualizari": 44000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "De ce nu fac reclame la pariuri"
+      },
+      {
+        "id": "c32-k07",
+        "data": "2026-10-11",
+        "format": "vlog",
+        "vizualizari": 50000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Ce iau cu mine la festival"
+      },
+      {
+        "id": "c32-k08",
+        "data": "2026-09-30",
+        "format": "review",
+        "vizualizari": 36000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Cafenele unde poți învăța"
+      },
+      {
+        "id": "c32-k09",
+        "data": "2026-09-22",
+        "format": "review",
+        "vizualizari": 47000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Recenzie concert de jazz"
+      },
+      {
+        "id": "c32-k10",
+        "data": "2026-09-12",
+        "format": "vlog",
+        "vizualizari": 50000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Timișoara pe bicicletă"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": true,
+    "amprenta": null
+  },
+  {
+    "id": "c33",
+    "handle": "@sorina.vlog",
+    "nume_afisat": "Sorina Vlog",
+    "initiale": "SV",
+    "nisa": "comedie",
+    "nisa_afisata": "lifestyle",
+    "oras": "Cluj",
+    "platforme": {
+      "tiktok": 470000,
+      "instagram": 177000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 470000,
+    "vizualizari_medii": 110000,
+    "er": 4.5,
+    "q": 16,
+    "comentarii_generice": 20,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 55,
+        "25-34": 35,
+        "35-44": 10,
+        "45+": 0
+      },
+      "gen": {
+        "B": 30,
+        "F": 70
+      },
+      "orase": [
+        {
+          "oras": "Cluj",
+          "procent": 30
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 7
+        },
+        {
+          "oras": "Brașov",
+          "procent": 7
+        },
+        {
+          "oras": "București",
+          "procent": 3
+        },
+        {
+          "oras": "Iași",
+          "procent": 3
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 50
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      297049,
+      312369,
+      323288,
+      341913,
+      350982,
+      363638,
+      376621,
+      396066,
+      418975,
+      435970,
+      457062,
+      470000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 1750,
+    "campanii": [
+      {
+        "brand": "Croșetă",
+        "industrie": "modă",
+        "data": "2026-08",
+        "vizualizari": 143000,
+        "la_timp": true
+      },
+      {
+        "brand": "Nordic Sport",
+        "industrie": "echipament sport",
+        "data": "2026-07",
+        "vizualizari": 118200,
+        "la_timp": false
+      },
+      {
+        "brand": "Burger Strada",
+        "industrie": "restaurante",
+        "data": "2026-05",
+        "vizualizari": 137200,
+        "la_timp": true
+      },
+      {
+        "brand": "Zâmbet Dental",
+        "industrie": "sănătate",
+        "data": "2026-04",
+        "vizualizari": 117200,
+        "la_timp": false
+      },
+      {
+        "brand": "Vânt Bike",
+        "industrie": "biciclete",
+        "data": "2026-01",
+        "vizualizari": 120800,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c33-k01",
+        "data": "2026-12-10",
+        "format": "vlog",
+        "vizualizari": 100000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "O zi din viața mea în Cluj"
+      },
+      {
+        "id": "c33-k02",
+        "data": "2026-11-28",
+        "format": "tutorial",
+        "vizualizari": 95000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Cum îmi fac bugetul lunar"
+      },
+      {
+        "id": "c33-k03",
+        "data": "2026-11-21",
+        "format": "vorbit la cameră",
+        "vizualizari": 130000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Ce am învățat din 2024"
+      },
+      {
+        "id": "c33-k04",
+        "data": "2026-11-09",
+        "format": "vlog",
+        "vizualizari": 105000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Apartament mic, organizat"
+      },
+      {
+        "id": "c33-k05",
+        "data": "2026-11-02",
+        "format": "vlog",
+        "vizualizari": 120000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Weekend în Apuseni"
+      },
+      {
+        "id": "c33-k06",
+        "data": "2026-10-24",
+        "format": "vlog",
+        "vizualizari": 90000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Rutina de seară"
+      },
+      {
+        "id": "c33-k07",
+        "data": "2026-10-13",
+        "format": "vlog",
+        "vizualizari": 110000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Cărți citite în noiembrie"
+      },
+      {
+        "id": "c33-k08",
+        "data": "2026-10-01",
+        "format": "vlog",
+        "vizualizari": 115000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Haine pe care le port de 5 ani"
+      },
+      {
+        "id": "c33-k09",
+        "data": "2026-09-24",
+        "format": "vorbit la cameră",
+        "vizualizari": 125000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Q&A: anxietatea de la 25 de ani"
+      },
+      {
+        "id": "c33-k10",
+        "data": "2026-09-12",
+        "format": "tutorial",
+        "vizualizari": 110000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Cum am învățat să gătesc"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": true,
+    "amprenta": null
+  },
+  {
+    "id": "c34",
+    "handle": "@crypto.cosmin",
+    "nume_afisat": "Crypto Cosmin",
+    "initiale": "CC",
+    "nisa": "comedie",
+    "nisa_afisata": "carieră și bani",
+    "oras": "București",
+    "platforme": {
+      "tiktok": 260000,
+      "instagram": 57000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 260000,
+    "vizualizari_medii": 60000,
+    "er": 3.7,
+    "q": 12,
+    "comentarii_generice": 30,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 50,
+        "25-34": 38,
+        "35-44": 12,
+        "45+": 0
+      },
+      "gen": {
+        "B": 80,
+        "F": 20
+      },
+      "orase": [
+        {
+          "oras": "București",
+          "procent": 38
+        },
+        {
+          "oras": "Brașov",
+          "procent": 8
+        },
+        {
+          "oras": "Cluj",
+          "procent": 7
+        },
+        {
+          "oras": "Iași",
+          "procent": 4
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 4
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 39
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      167802,
+      175790,
+      184238,
+      192422,
+      198239,
+      204112,
+      209512,
+      220065,
+      232996,
+      240045,
+      249220,
+      260000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 950,
+    "campanii": [
+      {
+        "brand": "Nordic Sport",
+        "industrie": "echipament sport",
+        "data": "2026-06",
+        "vizualizari": 75300,
+        "la_timp": false
+      },
+      {
+        "brand": "Zâmbet Dental",
+        "industrie": "sănătate",
+        "data": "2026-03",
+        "vizualizari": 59000,
+        "la_timp": true
+      },
+      {
+        "brand": "Studio Verde",
+        "industrie": "design interior",
+        "data": "2026-01",
+        "vizualizari": 66300,
+        "la_timp": true
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c34-k01",
+        "data": "2026-12-10",
+        "format": "vorbit la cameră",
+        "vizualizari": 55000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Cum am făcut primul milion"
+      },
+      {
+        "id": "c34-k02",
+        "data": "2026-12-02",
+        "format": "vorbit la cameră",
+        "vizualizari": 48000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "De ce salariul e o capcană"
+      },
+      {
+        "id": "c34-k03",
+        "data": "2026-11-20",
+        "format": "vorbit la cameră",
+        "vizualizari": 120000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Platforma care mi-a dublat banii"
+      },
+      {
+        "id": "c34-k04",
+        "data": "2026-11-12",
+        "format": "vlog",
+        "vizualizari": 52000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Mașina nouă"
+      },
+      {
+        "id": "c34-k05",
+        "data": "2026-10-31",
+        "format": "vorbit la cameră",
+        "vizualizari": 60000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Răspund criticilor"
+      },
+      {
+        "id": "c34-k06",
+        "data": "2026-10-22",
+        "format": "review",
+        "vizualizari": 45000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "3 cărți despre bani"
+      },
+      {
+        "id": "c34-k07",
+        "data": "2026-10-14",
+        "format": "vlog",
+        "vizualizari": 58000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Dubai, ziua 1"
+      },
+      {
+        "id": "c34-k08",
+        "data": "2026-10-04",
+        "format": "vorbit la cameră",
+        "vizualizari": 50000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Live cu întrebări"
+      },
+      {
+        "id": "c34-k09",
+        "data": "2026-09-20",
+        "format": "vorbit la cameră",
+        "vizualizari": 62000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Cum să renunți la job în 6 luni"
+      },
+      {
+        "id": "c34-k10",
+        "data": "2026-09-12",
+        "format": "vorbit la cameră",
+        "vizualizari": 50000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Mesaj pentru cei care au pierdut"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": true,
+    "amprenta": null
+  },
+  {
+    "id": "c35",
+    "handle": "@dana.da.sfaturi",
+    "nume_afisat": "Dana Da Sfaturi",
+    "initiale": "DD",
+    "nisa": "comedie",
+    "nisa_afisata": "educație",
+    "oras": "Iași",
+    "platforme": {
+      "tiktok": 75000,
+      "instagram": 17000
+    },
+    "platforma_principala": "tiktok",
+    "urmaritori": 75000,
+    "vizualizari_medii": 24000,
+    "er": 7.1,
+    "q": 18,
+    "comentarii_generice": 10,
+    "audienta": {
+      "varsta": {
+        "13-17": 0,
+        "18-24": 60,
+        "25-34": 30,
+        "35-44": 10,
+        "45+": 0
+      },
+      "gen": {
+        "B": 32,
+        "F": 68
+      },
+      "orase": [
+        {
+          "oras": "Iași",
+          "procent": 28
+        },
+        {
+          "oras": "Timișoara",
+          "procent": 9
+        },
+        {
+          "oras": "București",
+          "procent": 8
+        },
+        {
+          "oras": "Cluj",
+          "procent": 8
+        },
+        {
+          "oras": "Brașov",
+          "procent": 6
+        },
+        {
+          "oras": "Alte orașe",
+          "procent": 41
+        }
+      ]
+    },
+    "urmaritori_lunari": [
+      54651,
+      55791,
+      57559,
+      59988,
+      62481,
+      63158,
+      66887,
+      68800,
+      70915,
+      71696,
+      73598,
+      75000
+    ],
+    "viral_pe_luna": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      false
+    ],
+    "onorariu_eur": 400,
+    "campanii": [
+      {
+        "brand": "Studio Verde",
+        "industrie": "design interior",
+        "data": "2026-06",
+        "vizualizari": 29300,
+        "la_timp": false
+      }
+    ],
+    "clipuri": [
+      {
+        "id": "c35-k01",
+        "data": "2026-12-10",
+        "format": "tutorial",
+        "vizualizari": 22000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Cum înveți pentru examen în 3 zile"
+      },
+      {
+        "id": "c35-k02",
+        "data": "2026-11-28",
+        "format": "tutorial",
+        "vizualizari": 25000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Metoda Pomodoro, testată o lună"
+      },
+      {
+        "id": "c35-k03",
+        "data": "2026-11-22",
+        "format": "tutorial",
+        "vizualizari": 20000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Cum scrii un CV la 20 de ani"
+      },
+      {
+        "id": "c35-k04",
+        "data": "2026-11-11",
+        "format": "review",
+        "vizualizari": 28000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Burse pentru studenți"
+      },
+      {
+        "id": "c35-k05",
+        "data": "2026-11-02",
+        "format": "tutorial",
+        "vizualizari": 24000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Cum îți faci orarul"
+      },
+      {
+        "id": "c35-k06",
+        "data": "2026-10-22",
+        "format": "review",
+        "vizualizari": 23000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Ce aplicații folosesc"
+      },
+      {
+        "id": "c35-k07",
+        "data": "2026-10-10",
+        "format": "vorbit la cameră",
+        "vizualizari": 26000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Primul interviu"
+      },
+      {
+        "id": "c35-k08",
+        "data": "2026-10-03",
+        "format": "tutorial",
+        "vizualizari": 21000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Cum citești mai repede"
+      },
+      {
+        "id": "c35-k09",
+        "data": "2026-09-20",
+        "format": "review",
+        "vizualizari": 27000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Greșeli în primul an"
+      },
+      {
+        "id": "c35-k10",
+        "data": "2026-09-12",
+        "format": "vorbit la cameră",
+        "vizualizari": 24000,
+        "sponsorizat": null,
+        "intrebari_produs": null,
+        "descriere": "Cum ceri ajutor la profesor"
+      }
+    ],
+    "exclusivitati": [],
+    "linii_rosii_proprii": [],
+    "live": true,
+    "amprenta": null
+  }
+]

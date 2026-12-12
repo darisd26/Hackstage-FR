@@ -1,9 +1,10 @@
 // Worker-ul de analiză: proces Node separat (pm2). Doar pornirea, bucla și oprirea;
 // logica testabilă e în lib/jobs.
 import 'dotenv/config';
+import { creeazaClientAnthropic, type ClientAi } from '../lib/analiza/ai';
 import { getDb, getPool } from '../lib/db';
 import { creeazaBucla } from '../lib/jobs/bucla';
-import { ruleazaJobSimulat } from '../lib/jobs/ruleaza';
+import { ruleazaJobAnaliza, ruleazaJobSimulat } from '../lib/jobs/ruleaza';
 import { magazinPostgres } from '../lib/jobs/store';
 
 let seOpreste = false;
@@ -53,6 +54,14 @@ async function main() {
   const concurenta = citesteConcurenta();
   const intarziereMs = citesteIntarziere();
 
+  // Cu cheie AI, analizele creatorilor rulează real; fără ea, simulat (o singură dată în log).
+  let clientAi: ClientAi | null = null;
+  if (process.env.ANTHROPIC_API_KEY) {
+    clientAi = creeazaClientAnthropic();
+  } else {
+    console.log('[worker] fără cheie AI: pași simulați');
+  }
+
   try {
     const repuse = await magazin.repuneInLucru();
     if (repuse > 0) console.log(`[worker] repuse în coadă: ${repuse}`);
@@ -66,7 +75,11 @@ async function main() {
     log: (m) => console.log(m),
     ruleaza: async (job) => {
       console.log(`[worker] încep ${job.id} (${job.tip_job})`);
-      await ruleazaJobSimulat(job, { magazin, intarziereMs });
+      if (clientAi && job.tip_job === 'analiza_creator') {
+        await ruleazaJobAnaliza(job, { magazin, client: clientAi, db });
+      } else {
+        await ruleazaJobSimulat(job, { magazin, intarziereMs });
+      }
       console.log(`[worker] terminat ${job.id}`);
     },
   });

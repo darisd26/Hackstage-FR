@@ -3,15 +3,32 @@
 import dotenv from "dotenv";
 import { sql } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/node-postgres";
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import { Pool } from "pg";
+import type { CreatorMotor } from "../lib/engine/intrari";
 import { branduri, creatori, type BrandNou, type CreatorNou } from "../lib/db/schema";
 
 dotenv.config({ path: ".env.local" });
 dotenv.config({ path: ".env" });
 
-// Se umplu la Pasul 3, din data/. Nu se inventează date aici.
+// Brandurile se umplu la Pasul 3, din data/. Nu se inventează date aici.
 const BRANDURI: BrandNou[] = [];
-const CREATORI: CreatorNou[] = [];
+
+// Creatorii (c01–c35) vin din data/creatori.json, generat o singură dată de scripts/genereaza-creatori.ts.
+// live = c31–c35; date = obiectul întreg. Upsert-ul de mai jos e idempotent; nu atinge tabelul `rapoarte`.
+function incarcaCreatori(): CreatorNou[] {
+  const brut = JSON.parse(readFileSync(path.resolve(process.cwd(), "data/creatori.json"), "utf8")) as CreatorMotor[];
+  return brut.map((c) => ({
+    id: c.id,
+    handle: c.handle,
+    nisa: c.nisa,
+    live: /^c3[1-5]$/.test(c.id),
+    date: c as unknown as Record<string, unknown>,
+  }));
+}
+
+const CREATORI: CreatorNou[] = incarcaCreatori();
 
 async function main() {
   const url = process.env.DATABASE_URL;

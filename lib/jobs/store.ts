@@ -2,7 +2,7 @@
 import { randomUUID } from 'node:crypto';
 import { and, asc, eq, gt, inArray, sql } from 'drizzle-orm';
 import type { getDb } from '../db';
-import { evenimenteJob, joburi, type Job } from '../db/schema';
+import { evenimenteJob, joburi, rapoarte, type Job } from '../db/schema';
 import type { EvenimentProgres } from '../types';
 
 export type { Job };
@@ -30,6 +30,9 @@ export interface MagazinJoburi {
   marcheazaEsuat(job_id: string, mesaj: string): Promise<void>;
   /** La pornire: joburile rămase in_lucru se repun în coadă (evenimentele lor se șterg). Întoarce câte. */
   repuneInLucru(): Promise<number>;
+  /** Upsert pe creator_id în rapoarte (opțional: doar analiza reală îl folosește). */
+  salveazaRaport?(creator_id: string, job_id: string, date: Record<string, unknown>): Promise<void>;
+  citesteRaport?(creator_id: string): Promise<{ job_id: string | null; date: Record<string, unknown> } | null>;
 }
 
 export function idJob(): string {
@@ -42,6 +45,7 @@ export function magazinInMemorie(): MagazinJoburi {
   const joburiMap = new Map<string, Job>();
   let evenimente: { id: number; job_id: string; date: EvenimentProgres }[] = [];
   let urmatorulId = 1;
+  const rapoarteMap = new Map<string, { job_id: string | null; date: Record<string, unknown> }>();
 
   return {
     async creeaza(date) {
@@ -99,6 +103,12 @@ export function magazinInMemorie(): MagazinJoburi {
       j.stare = 'esuat';
       j.eroare = mesaj;
       j.terminat_la = new Date();
+    },
+    async salveazaRaport(creator_id, job_id, date) {
+      rapoarteMap.set(creator_id, { job_id, date });
+    },
+    async citesteRaport(creator_id) {
+      return rapoarteMap.get(creator_id) ?? null;
     },
     async repuneInLucru() {
       let n = 0;
@@ -176,6 +186,19 @@ export function magazinPostgres(db: Db): MagazinJoburi {
         .update(joburi)
         .set({ stare: 'esuat', eroare: mesaj, terminat_la: new Date() })
         .where(eq(joburi.id, job_id));
+    },
+    async salveazaRaport(creator_id, job_id, date) {
+      await db
+        .insert(rapoarte)
+        .values({ creator_id, job_id, date, generat_cu_ai: true })
+        .onConflictDoUpdate({
+          target: rapoarte.creator_id,
+          set: { job_id, date, generat_cu_ai: true, creat_la: new Date() },
+        });
+    },
+    async citesteRaport(creator_id) {
+      const [r] = await db.select().from(rapoarte).where(eq(rapoarte.creator_id, creator_id)).limit(1);
+      return r ? { job_id: r.job_id, date: r.date } : null;
     },
     async repuneInLucru() {
       const randuri = await db
