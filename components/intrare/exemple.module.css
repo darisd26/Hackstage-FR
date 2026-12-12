@@ -1,0 +1,67 @@
+/* Fereastra „Branduri demo” de pe start. Fără umbre sau blur (03_design_ovrlap.md);
+   intrarea: 180 ms, opacity + scale 0.97→1. Cu prefers-reduced-motion rămâne doar fade-ul. */
+
+.dialog {
+  width: min(880px, calc(100vw - 2 * var(--sp-5)));
+  max-height: calc(100vh - 2 * var(--sp-6));
+  padding: 0;
+  border: 1px solid var(--linie);
+  border-radius: var(--raza-card);
+  background: var(--alb-pur);
+  color: var(--indigo-inchis);
+}
+
+.dialog[open] {
+  animation: intra var(--durata-ecran) var(--ease-out);
+}
+
+.dialog::backdrop {
+  background: color-mix(in srgb, var(--indigo-inchis) 45%, transparent);
+}
+
+.interior {
+  padding: var(--sp-6);
+}
+
+.cap {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--sp-4);
+}
+
+.actiuni {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  flex-shrink: 0;
+}
+
+@keyframes intra {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes apare {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dialog[open] {
+    animation-name: apare;
+  }
+}
+
+@media (max-width: 800px) {
+  .cap {
+    flex-direction: column;
+  }
+}

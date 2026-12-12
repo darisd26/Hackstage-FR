@@ -1,8 +1,9 @@
 // Ecranul 1 · Start (anexe/PLAN_DEZVOLTARE §7): logoul, fraza, cele două uși.
-// Anexa 25: nu există „Generează un brand”; ecranul 1 arată cele 8 branduri fictive ca exemple rapide.
+// Anexa 25: nu există „Generează un brand”; cele 8 branduri fictive se aleg din fereastra „Alege un brand demo”.
 import Link from "next/link";
 import { Logo } from "@/components/brand/Logo";
-import { BadgeDateFictive, Button } from "@/components/ui";
+import { AlegeExemplu } from "@/components/intrare/AlegeExemplu";
+import { BadgeDateFictive } from "@/components/ui";
 import ui from "@/components/ui/ui.module.css";
 import styles from "@/components/intrare/intrare.module.css";
 import { BRANDURI } from "@/data/branduri";
@@ -32,33 +33,15 @@ export default function Start() {
           <Link href="/creator" className={`${ui.buton} ${ui.secundar} ${styles.butonLink}`}>
             Sunt creator: caut branduri
           </Link>
-          <Button varianta="fantoma" disabled aria-describedby="nota-agentie">
-            Sunt agenție: caut branduri
-          </Button>
+          <AlegeExemplu
+            exemple={BRANDURI.map((b) => ({
+              id: b.id,
+              nume: b.nume,
+              industrie: b.industrie,
+              detalii: `${b.produs_promovat} · ${PLATFORME[b.platforma_principala] ?? b.platforma_principala}`,
+            }))}
+          />
         </div>
-        <p id="nota-agentie" className={styles.notaAgentie}>
-          Modul agenție (artistul tău → ce branduri să suni) vine după MVP.
-        </p>
-      </section>
-
-      <section aria-labelledby="titlu-exemple">
-        <h2 id="titlu-exemple" className={styles.titluSectiune}>
-          Exemple rapide
-        </h2>
-        <p className={styles.explicatie}>Opt branduri fictive, fiecare cu site-ul și brief-ul lui. Alege unul ca să pornești.</p>
-        <ul className={styles.grilaExemple}>
-          {BRANDURI.map((b) => (
-            <li key={b.id}>
-              <Link href={`/brief?exemplu=${b.id}`} className={styles.exemplu}>
-                <span className={styles.exempluNume}>{b.nume}</span>
-                <span className={styles.exempluMeta}>{b.industrie}</span>
-                <span className={styles.exempluMeta}>
-                  {b.produs_promovat} · {PLATFORME[b.platforma_principala] ?? b.platforma_principala}
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
       </section>
     </main>
   );
