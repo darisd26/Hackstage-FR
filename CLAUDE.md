@@ -14,6 +14,7 @@ Stack: **Next.js + TypeScript pe VPS, PostgreSQL + Drizzle, worker Node separat,
 - `anexe/25_branduri_fictive.md`: cele 8 branduri.
 - `anexe/26_creatori_fictivi.md`: cei 35 de creatori. `anexe/27_profiluri_live.md`: clipurile, comentariile și presa pentru c31–c35.
 - `build-plan/*/03_design_ovrlap.md`: identitatea vizuală.
+- `build-plan/` e planul cel mai nou. Unde `anexe/PLAN_FINAL.md` (scris vineri) spune altceva despre roluri, căpitan, cine face motorul și ecranele, folderul `docs/` sau pașii de la 10:00, câștigă `build-plan/`. Căpitanul e **Daris**.
 - Dacă două surse se contrazic: la forma datelor câștigă `anexe/18`, la aspect câștigă `03_design_ovrlap.md`. În orice alt caz te oprești și întrebi.
 
 ## Ce e vechi
