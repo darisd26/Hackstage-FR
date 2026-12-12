@@ -29,6 +29,9 @@ export default function Start() {
           <Link href="/brief" className={`${ui.buton} ${ui.principal} ${styles.butonLink}`}>
             Sunt brand: caut creatori
           </Link>
+          <Link href="/creator" className={`${ui.buton} ${ui.secundar} ${styles.butonLink}`}>
+            Sunt creator: caut branduri
+          </Link>
           <Button varianta="fantoma" disabled aria-describedby="nota-agentie">
             Sunt agenție: caut branduri
           </Button>

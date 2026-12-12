@@ -1,32 +1,14 @@
 // GET /api/creator/:id?brand=:id → DetaliuCreator. Calcul local, fără AI (anexe/18).
 // POST /api/creator/:id cu { amprenta } → același răspuns, pe amprenta corectată pe ecranul 3
 // (aceeași cu care s-a calculat top-ul), ca scorul din panou să fie cel de pe card.
-import { brandDupaId as brandFixDupaId } from "@/data/branduri";
-import { construiesteAmprenta } from "@/lib/brand-job/job";
+import { amprentaFixa } from "@/lib/creator/branduri-fixe";
 import { detaliuCuExtra } from "@/lib/engine/detaliu";
-import { ECOU_FEST } from "@/lib/engine/fixtures/brand-03";
 import { CREATORI } from "@/lib/engine/sursa-creatori";
 import { valideazaCerere } from "@/lib/engine/validare";
 import type { AmprentaBrand } from "@/lib/types";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
-
-// Amprenta fixă a unuia dintre cele 8 branduri, fără AI: brand-03 din fixture, restul din data/branduri.ts.
-function amprentaFixa(id: string): AmprentaBrand | null {
-  if (id === ECOU_FEST.id) return ECOU_FEST;
-  const fix = brandFixDupaId(id);
-  if (!fix) return null;
-  return construiesteAmprenta({
-    brand: fix,
-    urlSite: "",
-    citire: null,
-    citireAi: null,
-    publicAi: null,
-    valoriAi: null,
-    liniiAi: null,
-  });
-}
 
 function raspunde(brand: AmprentaBrand, id: string): Response {
   const creator = CREATORI.find((c) => c.id === id);
