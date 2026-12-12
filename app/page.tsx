@@ -181,11 +181,7 @@ export default function Start() {
           <Link href="/exemplu" className={styles.navLink}>
             Exemplu complet
           </Link>
-          <Link href="/creator" className={styles.navLink}>
-            Sunt creator
-          </Link>
         </nav>
-        <span className={styles.badgeFictivPeInchis}>Date fictive pentru demo</span>
       </header>
 
       {/* 1. HERO: ce primești, într-o propoziție */}
@@ -202,10 +198,6 @@ export default function Start() {
 
         <div className={`${styles.container} ${styles.heroGrila}`}>
           <div className={styles.heroContinut}>
-            <p className={`mono ${styles.etichetaHero}`}>
-              <span className={styles.punctViu} aria-hidden="true" />
-              Pentru firmele care vor să lucreze cu influenceri
-            </p>
             <h1 id="titlu-hero" className={`${styles.titluHero} cuvinte`}>
               <Cuvinte text="Influencerii" />
               <span className={styles.titluAccent}>
@@ -219,15 +211,17 @@ export default function Start() {
             </p>
 
             <div className={styles.butoaneHero}>
-              {/* Singurul buton portocaliu de pe ecran */}
-              <Link href="/brief" className={`${ui.buton} ${ui.principal} ${styles.butonMare}`}>
-                Caută influenceri pentru firma mea <span aria-hidden="true">→</span>
-              </Link>
+              <div className={styles.butoaneRand}>
+                {/* Singurul buton portocaliu de pe ecran; „Sunt creator” e indigo, culoarea pereche din logo */}
+                <Link href="/brief" className={`${ui.buton} ${ui.principal} ${styles.butonMare}`}>
+                  Caută influenceri pentru firma mea <span aria-hidden="true">→</span>
+                </Link>
+                <Link href="/creator" className={`${ui.buton} ${ui.secundar} ${styles.butonMare} ${styles.butonCreator}`}>
+                  Sunt creator: caut branduri
+                </Link>
+              </div>
               <Link href="/exemplu" className={styles.butonSecundarInchis}>
                 Vezi un exemplu complet
-              </Link>
-              <Link href="/creator" className={styles.butonSecundarInchis}>
-                Sunt creator: caut branduri
               </Link>
             </div>
           </div>
@@ -461,6 +455,7 @@ export default function Start() {
               <Link href="/exemplu">Exemplu complet</Link>
               <Link href="/pitch">Slide-uri pitch</Link>
             </div>
+            <span className={styles.badgeFictivPeInchis}>Date fictive pentru demo</span>
           </div>
           <p className={styles.subsolNota}>
             OVRlap · HACKSTAGE 2026 · Toate datele despre branduri și creatori sunt fictive, pentru demo.

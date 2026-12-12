@@ -61,6 +61,16 @@
   margin-left: auto;
 }
 
+/* pe ecran lat, bara stă mereu pe un singur rând */
+@media (min-width: 901px) {
+  .navLinkuri {
+    flex-wrap: nowrap;
+  }
+  .navLink {
+    white-space: nowrap;
+  }
+}
+
 .navLink {
   padding: 8px 14px;
   border-radius: var(--raza-pastila);
@@ -292,10 +302,23 @@
 
 .butoaneHero {
   display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  margin-top: var(--sp-2);
+}
+
+/* rândul cu cele două uși: brand (portocaliu) și creator (indigo); „Vezi un exemplu” stă dedesubt */
+.butoaneRand {
+  display: flex;
   flex-wrap: wrap;
   gap: var(--sp-3);
   align-items: center;
-  margin-top: var(--sp-2);
+}
+
+/* indigo pe fundalul închis al hero-ului: conturul lavandă îl ține vizibil */
+.butoaneRand .butonCreator {
+  border-color: rgba(139, 128, 232, 0.55);
 }
 
 .butonMare {
