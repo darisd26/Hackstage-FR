@@ -276,7 +276,11 @@ export async function executaAnaliza(
       surse,
     );
     const semne = filtreazaCitate(r.semne_bune, surse);
-    const nr = riscuri.pastrate.length;
+    // numărul afișat include și riscul comentarii_toxice, pe care asambleazaRaport îl adaugă după (aceeași regulă)
+    const etichetePas4 = piese.linii?.comentarii ?? [];
+    const toxicAdaugat =
+      etichetePas4.length > 0 && pesteToxic(procenteComentarii(etichetePas4.map((e) => e.eticheta)));
+    const nr = riscuri.pastrate.length + (toxicAdaugat ? 1 : 0);
     let mesaj = nr === 0 ? 'Niciun risc găsit' : pluralizeaza(nr, 'risc găsit', 'riscuri găsite');
     if (r.nimic_in_presa) mesaj += ' · Nimic negativ în presă';
     return {

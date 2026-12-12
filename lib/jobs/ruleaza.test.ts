@@ -353,3 +353,37 @@ describe('ruleazaJobAnaliza', () => {
     expect(apeluri).toHaveLength(0);
   });
 });
+
+// ---------- Numărul de riscuri din pasul investigator = numărul din raport ----------
+
+describe('pasul investigator numără și riscul comentarii_toxice', () => {
+  function cuToxice(id: string, nrToxice: number) {
+    const baza = raspunsuriBune(id);
+    const t = TEXTE[id]!;
+    return (pas: string): unknown => {
+      if (pas !== 'linii_rosii') return baza(pas);
+      const r = baza(pas) as Record<string, unknown>;
+      return {
+        ...r,
+        comentarii: t.comentarii.map((c, i) => ({ nr: c.nr, eticheta: i < nrToxice ? 'tox' : 'poz' })),
+      };
+    };
+  }
+
+  it('peste prag (35%): mesajul pasului spune 1 risc, cât are și raportul', async () => {
+    const { client } = clientFals(cuToxice('c34', 7));
+    const { evenimente, raport } = await ruleazaAnaliza('c34', client);
+    const investigator = evenimente.find((e) => e.pas === 'investigator' && e.stare_pas === 'gata')!;
+    expect(investigator.mesaj).toMatch(/^1 risc găsit/);
+    expect(raport!.riscuri).toHaveLength(1);
+    expect(raport!.riscuri[0]!.tip).toBe('comentarii_toxice');
+  });
+
+  it('la prag (30%): niciun risc, nici în pas, nici în raport', async () => {
+    const { client } = clientFals(cuToxice('c34', 6));
+    const { evenimente, raport } = await ruleazaAnaliza('c34', client);
+    const investigator = evenimente.find((e) => e.pas === 'investigator' && e.stare_pas === 'gata')!;
+    expect(investigator.mesaj).toMatch(/^Niciun risc găsit/);
+    expect(raport!.riscuri).toHaveLength(0);
+  });
+});
