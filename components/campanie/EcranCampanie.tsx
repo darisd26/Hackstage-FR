@@ -5,6 +5,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Logo } from "@/components/brand/Logo";
+import { IncarcareEmblema } from "@/components/efecte/IncarcareEmblema";
 import { BadgeDateFictive, BadgeGeneratCuAI, Button, Card } from "@/components/ui";
 import { citesteAmprenta } from "@/lib/amprenta/sesiune";
 import type { ConceptCampanie } from "@/lib/types";
@@ -153,18 +154,13 @@ export function EcranCampanie({ brand_id, creator_id, numeBrand, handleCreator, 
 
       {stare.tip === "incarca" && (
         <section aria-busy="true" aria-live="polite" className={styles.aparitie}>
-          <p className={styles.stareText}>Scriu conceptele…</p>
-          {lent && <p className={`${styles.stareText} ${styles.lent}`}>Durează mai mult decât de obicei…</p>}
-          <div className={styles.lista} aria-hidden="true">
-            {[0, 1, 2].map((i) => (
-              <Card key={i} className={styles.schelet}>
-                <div className={styles.barSchelet} style={{ width: "30%" }} />
-                <div className={styles.barSchelet} style={{ width: "60%", height: 32 }} />
-                <div className={styles.barSchelet} style={{ width: "90%", height: 56 }} />
-                <div className={styles.barSchelet} style={{ width: "75%" }} />
-              </Card>
-            ))}
-          </div>
+          <IncarcareEmblema marime={240} />
+          <p className={styles.stareText} style={{ textAlign: "center" }}>Scriu conceptele…</p>
+          {lent && (
+            <p className={`${styles.stareText} ${styles.lent}`} style={{ textAlign: "center" }}>
+              Durează mai mult decât de obicei…
+            </p>
+          )}
         </section>
       )}
 

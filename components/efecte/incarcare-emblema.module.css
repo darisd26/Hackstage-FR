@@ -1,0 +1,60 @@
+/* Încărcarea conceptelor: emblema plată se rotește lent în 3D pe o axă înclinată la 30°,
+   iar buclele se suprapun și se distanțează. Fără umbre, degradeuri sau contururi în plus. */
+
+.cadru {
+  aspect-ratio: 7 / 4;
+  margin: var(--sp-4) auto;
+  perspective: 700px;
+}
+
+/* axa de rotație, înclinată la 30° față de verticală */
+.axa {
+  width: 100%;
+  height: 100%;
+  transform: rotate(30deg);
+  transform-style: preserve-3d;
+}
+
+.rotire {
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  animation: rotire 10s linear infinite;
+}
+
+.svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+/* bucla brandului vine spre centru, cea a creatorului la fel, apoi se distanțează */
+.brand {
+  animation: spreDreapta 2.6s ease-in-out infinite alternate;
+}
+
+.creator {
+  animation: spreStanga 2.6s ease-in-out infinite alternate;
+}
+
+@keyframes rotire {
+  from { transform: rotateY(0deg); }
+  to { transform: rotateY(360deg); }
+}
+
+@keyframes spreDreapta {
+  from { transform: translateX(-6px); }
+  to { transform: translateX(18px); }
+}
+
+@keyframes spreStanga {
+  from { transform: translateX(6px); }
+  to { transform: translateX(-18px); }
+}
+
+/* fără mișcare: logoul static, drept, cu geometria lui obișnuită */
+@media (prefers-reduced-motion: reduce) {
+  .axa { transform: none; }
+  .rotire, .brand, .creator { animation: none; }
+}

@@ -6,6 +6,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { BlocConcept } from "@/components/campanie/BlocConcept";
+import { IncarcareEmblema } from "@/components/efecte/IncarcareEmblema";
 import { BadgeGeneratCuAI, Button } from "@/components/ui";
 import { citesteAmprenta } from "@/lib/amprenta/sesiune";
 import type { ConceptCampanie } from "@/lib/types";
@@ -76,14 +77,8 @@ export function ConceptInPanou({ brandId, creatorId }: { brandId: string; creato
 
       {stare.tip === "incarca" && (
         <div className={styles.schelet} aria-busy="true" aria-label="Se scrie conceptul de campanie">
-          <p className={styles.mut}>Se scriu conceptele…</p>
-          {[0, 1].map((i) => (
-            <div key={i} className={styles.sceletSectiune}>
-              <div className={`${styles.sceletBloc} ${styles.sceletTitlu}`} />
-              <div className={styles.sceletBloc} />
-              <div className={`${styles.sceletBloc} ${styles.sceletScurt}`} />
-            </div>
-          ))}
+          <IncarcareEmblema marime={150} />
+          <p className={styles.mut} style={{ textAlign: "center" }}>Se scriu conceptele…</p>
         </div>
       )}
 
