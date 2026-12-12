@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://ovrlap.ro"><strong>🌐 ovrlap.ro</strong></a> ·
   <a href="prezentare/OVRlap_prezentare.pdf"><strong>📊 Prezentarea</strong></a> (<a href="prezentare/OVRlap_prezentare.pdf">PDF</a>, <a href="prezentare/OVRlap_prezentare.pptx">PowerPoint</a>) ·
-  <strong>🎬 Videoul</strong> (în curând)
+  <a href="prezentare/OVRlap_video.mp4"><strong>🎬 Videoul</strong></a> (1:50, MP4)
 </p>
 
 <p align="center">Proiect pentru <strong>HACKSTAGE 2026</strong> · Echipa: Daris (căpitan) și Andrei</p>
