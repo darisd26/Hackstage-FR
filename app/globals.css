@@ -1,5 +1,6 @@
-/* Tokenurile de culoare din build-plan/Daris/03_design_ovrlap.md. Fonturile și componentele vin la pasul de design. */
+/* Tokenurile OVRlap (sursa: build-plan/Andrei/03_design_ovrlap.md). Oglindite în lib/design/tokens.ts. */
 :root {
+  /* culori */
   --alb-curat: #fafafa;
   --alb-pur: #ffffff;
   --indigo: #3d348b;
@@ -8,14 +9,119 @@
   --risc-verde: #1f9d5b;
   --risc-chihlimbar: #d99a00;
   --risc-rosu: #d92d3a;
+  --indigo-deschis: #ecebf6;
+  --linie: rgba(30, 26, 64, 0.12);
+  --text-secundar: #4a4570;
+  --text-pe-inchis: #ffffff;
+
+  /* fonturi: --font-titlu, --font-text, --font-mono vin din next/font (app/layout.tsx) */
+
+  /* mărimi de text. --text-xs DOAR pentru etichete și badge-uri mono */
+  --text-xs: 14px;
+  --text-base: 16px;
+  --text-lg: 20px;
+  --text-xl: 28px;
+  --text-2xl: 40px;
+  --scor-mare: 64px;
+
+  /* spațiere */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --sp-8: 64px;
+
+  /* raze */
+  --raza-card: 12px;
+  --raza-pastila: 999px;
+  --raza-badge: 6px;
+
+  /* mișcare */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-semnatura: cubic-bezier(0.19, 1, 0.22, 1);
+  --durata-apasare: 120ms;
+  --durata-hover: 150ms;
+  --durata-ecran: 180ms;
+  --durata-scor: 900ms;
+  --pas-bare: 60ms;
+  --pas-carduri: 40ms;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
-html, body {
+html,
+body {
   margin: 0;
+}
+
+body {
   background: var(--alb-curat);
   color: var(--indigo-inchis);
-  font-family: system-ui, sans-serif;
-  font-size: 16px;
+  font-family: var(--font-text);
+  font-size: var(--text-base);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-titlu);
+  color: var(--indigo-inchis);
+  margin: 0;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: var(--text-2xl);
+  font-weight: 700;
+}
+
+h2 {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  color: var(--indigo);
+}
+
+h3 {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--indigo);
+}
+
+a {
+  color: var(--indigo);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--indigo);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--indigo-deschis);
+  color: var(--indigo-inchis);
+}
+
+/* mișcarea de poziție se scoate; opacitatea rămâne */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition-property: opacity, color, background-color, border-color, fill, stroke !important;
+    transition-duration: var(--durata-hover) !important;
+    scroll-behavior: auto !important;
+  }
 }

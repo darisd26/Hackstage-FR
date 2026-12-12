@@ -1,0 +1,335 @@
+/* Componentele de interfață OVRlap. Culorile, fonturile și duratele vin doar din tokenurile din app/globals.css. */
+
+/* ---------- Button ---------- */
+
+.buton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  min-height: 44px;
+  padding: 0 var(--sp-5);
+  border: 1px solid transparent;
+  border-radius: var(--raza-pastila);
+  font-family: var(--font-text);
+  font-size: var(--text-base);
+  font-weight: 500;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color var(--durata-hover) var(--ease-out),
+    color var(--durata-hover) var(--ease-out),
+    transform var(--durata-apasare) var(--ease-out);
+}
+
+.buton:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.buton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.principal {
+  background: var(--portocaliu);
+  color: var(--alb-pur);
+}
+
+.principal:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--portocaliu) 88%, var(--indigo-inchis));
+}
+
+.secundar {
+  background: var(--indigo);
+  color: var(--alb-pur);
+}
+
+.secundar:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--indigo) 88%, var(--indigo-inchis));
+}
+
+.fantoma {
+  background: transparent;
+  color: var(--indigo);
+  border-color: var(--linie);
+}
+
+.fantoma:hover:not(:disabled) {
+  background: var(--indigo-deschis);
+}
+
+/* ---------- Card ---------- */
+
+.card {
+  background: var(--alb-pur);
+  color: var(--indigo-inchis);
+  border: 1px solid var(--linie);
+  border-radius: var(--raza-card);
+  padding: var(--sp-5);
+}
+
+/* ---------- Badge ---------- */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  padding: 2px var(--sp-2);
+  border: 1px solid var(--linie);
+  border-radius: var(--raza-badge);
+  background: var(--alb-pur);
+  color: var(--text-secundar);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.badgeNeutru {
+  background: transparent;
+}
+
+.badgeIndigo {
+  background: var(--indigo-deschis);
+  border-color: transparent;
+  color: var(--indigo);
+}
+
+.badgeAi {
+  background: var(--alb-pur);
+  border-color: var(--indigo);
+  color: var(--indigo);
+}
+
+.badgeFictiv {
+  background: var(--indigo-inchis);
+  border-color: transparent;
+  color: var(--text-pe-inchis);
+}
+
+/* ---------- ScoreBar ---------- */
+
+.scoreBar {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.capat {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--sp-3);
+}
+
+.eticheta {
+  font-family: var(--font-text);
+  font-size: var(--text-base);
+  color: var(--indigo-inchis);
+}
+
+.valoare {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: var(--text-base);
+  color: var(--indigo-inchis);
+  font-variant-numeric: tabular-nums;
+}
+
+.pista {
+  position: relative;
+  height: 8px;
+  border-radius: var(--raza-pastila);
+  background: var(--indigo-deschis);
+  overflow: hidden;
+}
+
+.umplere {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--portocaliu);
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform var(--durata-scor) var(--ease-out);
+}
+
+/* ---------- ScoreRing ---------- */
+
+.inel {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+}
+
+.svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.fond {
+  fill: none;
+  stroke: var(--indigo-deschis);
+}
+
+.arc {
+  fill: none;
+  stroke: var(--portocaliu);
+  stroke-linecap: round;
+}
+
+.centru {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--indigo-inchis);
+  text-align: center;
+}
+
+.numar {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.sufix {
+  margin-top: var(--sp-1);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  color: var(--indigo);
+}
+
+/* ---------- RiskLight ---------- */
+
+.risc {
+  display: grid;
+  gap: var(--sp-1);
+}
+
+.riscCap {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.punct {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.punctVerde {
+  background: var(--risc-verde);
+}
+
+.punctChihlimbar {
+  background: var(--risc-chihlimbar);
+}
+
+.punctRosu {
+  background: var(--risc-rosu);
+}
+
+.cuvant {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--indigo-inchis);
+}
+
+.motiv {
+  margin: 0;
+  font-family: var(--font-text);
+  font-size: var(--text-base);
+  color: var(--text-secundar);
+}
+
+/* ---------- FilterPill ---------- */
+
+.pastila {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: 44px;
+  padding: 0 var(--sp-4);
+  border: 1px solid var(--linie);
+  border-radius: var(--raza-pastila);
+  background: var(--alb-pur);
+  color: var(--indigo-inchis);
+  font-family: var(--font-text);
+  font-size: var(--text-base);
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background-color var(--durata-hover) var(--ease-out),
+    color var(--durata-hover) var(--ease-out);
+}
+
+.pastila:hover {
+  background: var(--indigo-deschis);
+}
+
+.pastilaActiva {
+  background: var(--indigo);
+  border-color: var(--indigo);
+  color: var(--alb-pur);
+}
+
+.pastilaActiva:hover {
+  background: color-mix(in srgb, var(--indigo) 88%, var(--indigo-inchis));
+}
+
+.contor {
+  display: inline-grid;
+  place-items: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 var(--sp-2);
+  border-radius: var(--raza-pastila);
+  background: var(--indigo-deschis);
+  color: var(--indigo);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.pastilaActiva .contor {
+  background: var(--alb-pur);
+  color: var(--indigo);
+}
+
+/* ---------- Focus vizibil și mișcare redusă ---------- */
+
+.buton:focus-visible,
+.pastila:focus-visible {
+  outline: 2px solid var(--indigo);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .buton:active:not(:disabled) {
+    transform: none;
+  }
+
+  .buton,
+  .pastila {
+    transition-property: background-color, color;
+  }
+
+  .umplere {
+    transition: none;
+  }
+}

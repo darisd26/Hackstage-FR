@@ -1,0 +1,355 @@
+{
+  "brand_id": "brand-03",
+  "creatori_analizati": 30,
+  "top": [
+    {
+      "creator_id": "c04",
+      "handle": "@bianca.backstage",
+      "nume_afisat": "Bianca Backstage",
+      "initiale": "BB",
+      "nisa": "muzică / festival",
+      "platforma": "tiktok",
+      "urmaritori": 38000,
+      "er": 8.2,
+      "date_verificate": true,
+      "scor": 87,
+      "componente": {
+        "A": 0.95,
+        "V": 0.8,
+        "P": 0.82,
+        "I": 1,
+        "B": 1
+      },
+      "semafor": "verde",
+      "semafor_motiv": "Niciun semn de risc.",
+      "incredere": "ridicata",
+      "predictie": {
+        "vizualizari": 12800,
+        "min": 8960,
+        "max": 16640,
+        "interval_procent": 30
+      },
+      "onorariu_eur": 250,
+      "cost_pe_vizualizare_eur": 0.02,
+      "cost_la_1000_eur": 19.5,
+      "valori_comune": [
+        "muzică",
+        "petrecere și festival",
+        "local / românesc",
+        "comunitate"
+      ],
+      "ce_ii_merge": {
+        "format": "vlog",
+        "multiplicator": 1.9,
+        "sfat": "Cere-i un vlog din culise, nu o reclamă la cameră."
+      },
+      "de_ce": "70% din publicul ei are 18–24 de ani, ținta ta e 75%; e din Timișoara, orașul festivalului. Vlogurile din culise fac 1,9× media. Cere-i un vlog.",
+      "atentie": null,
+      "semne": [],
+      "avertismente": []
+    },
+    {
+      "creator_id": "c03",
+      "handle": "@dj.raul.ro",
+      "nume_afisat": "DJ Raul Ro",
+      "initiale": "DR",
+      "nisa": "muzică / festival",
+      "platforma": "tiktok",
+      "urmaritori": 410000,
+      "er": 4,
+      "date_verificate": true,
+      "scor": 74,
+      "componente": {
+        "A": 0.88,
+        "V": 0.55,
+        "P": 0.7,
+        "I": 0.9,
+        "B": 1
+      },
+      "semafor": "galben",
+      "semafor_motiv": "A lucrat în noiembrie cu Ritm Fest.",
+      "incredere": "ridicata",
+      "predictie": {
+        "vizualizari": 104000,
+        "min": 72800,
+        "max": 135200,
+        "interval_procent": 30
+      },
+      "onorariu_eur": 1950,
+      "cost_pe_vizualizare_eur": 0.019,
+      "cost_la_1000_eur": 18.8,
+      "valori_comune": [
+        "muzică",
+        "petrecere și festival",
+        "energie"
+      ],
+      "ce_ii_merge": null,
+      "de_ce": "60% din publicul lui are 18–24 de ani, ținta ta e 75%; e din București, unul dintre orașele țintă. Implicare 4,0%, la nivelul nișei (4%).",
+      "atentie": "A lucrat în noiembrie cu Ritm Fest.",
+      "semne": [],
+      "avertismente": [
+        {
+          "cod": "competitor_recent",
+          "text": "A lucrat în noiembrie cu Ritm Fest."
+        }
+      ]
+    },
+    {
+      "creator_id": "c08",
+      "handle": "@ioana.si.atat",
+      "nume_afisat": "Ioana și Atât",
+      "initiale": "IA",
+      "nisa": "comedie",
+      "platforma": "tiktok",
+      "urmaritori": 52000,
+      "er": 9,
+      "date_verificate": false,
+      "scor": 72,
+      "componente": {
+        "A": 0.85,
+        "V": 0.45,
+        "P": 0.9,
+        "I": 1,
+        "B": 1
+      },
+      "semafor": "verde",
+      "semafor_motiv": "Niciun semn de risc.",
+      "incredere": "ridicata",
+      "predictie": {
+        "vizualizari": 16800,
+        "min": 11760,
+        "max": 21840,
+        "interval_procent": 30
+      },
+      "onorariu_eur": 350,
+      "cost_pe_vizualizare_eur": 0.021,
+      "cost_la_1000_eur": 20.8,
+      "valori_comune": [
+        "autenticitate",
+        "comunitate"
+      ],
+      "ce_ii_merge": null,
+      "de_ce": "66% din publicul ei are 18–24 de ani, ținta ta e 75%; e din Cluj, unul dintre orașele țintă. Implicare 9,0%, față de 5% în nișă.",
+      "atentie": null,
+      "semne": [],
+      "avertismente": []
+    },
+    {
+      "creator_id": "c01",
+      "handle": "@marius.pe.scena",
+      "nume_afisat": "Marius pe Scenă",
+      "initiale": "MS",
+      "nisa": "muzică / festival",
+      "platforma": "tiktok",
+      "urmaritori": 820000,
+      "er": 4.4,
+      "date_verificate": false,
+      "scor": 66,
+      "componente": {
+        "A": 0.8,
+        "V": 0.65,
+        "P": 0.45,
+        "I": 0.95,
+        "B": 0.95
+      },
+      "semafor": "verde",
+      "semafor_motiv": "Niciun semn de risc.",
+      "incredere": "ridicata",
+      "predictie": {
+        "vizualizari": 192000,
+        "min": 134400,
+        "max": 249600,
+        "interval_procent": 30
+      },
+      "onorariu_eur": 3600,
+      "cost_pe_vizualizare_eur": 0.019,
+      "cost_la_1000_eur": 18.8,
+      "valori_comune": [
+        "muzică",
+        "petrecere și festival",
+        "energie",
+        "comunitate"
+      ],
+      "ce_ii_merge": null,
+      "de_ce": "55% din publicul lui are 18–24 de ani, ținta ta e 75%; are 820K urmăritori și implicare 4,4%, față de 4% în nișă. Clipurile sponsorizate fac 0,4× față de cele organice.",
+      "atentie": "Reclamele lui fac 0,4× față de clipurile obișnuite.",
+      "semne": [],
+      "avertismente": []
+    },
+    {
+      "creator_id": "c27",
+      "handle": "@street.food.cluj",
+      "nume_afisat": "Street Food Cluj",
+      "initiale": "SF",
+      "nisa": "food",
+      "platforma": "tiktok",
+      "urmaritori": 180000,
+      "er": 5.8,
+      "date_verificate": false,
+      "scor": 64,
+      "componente": {
+        "A": 0.78,
+        "V": 0.4,
+        "P": 0.8,
+        "I": 1,
+        "B": 1
+      },
+      "semafor": "verde",
+      "semafor_motiv": "Niciun semn de risc.",
+      "incredere": "ridicata",
+      "predictie": {
+        "vizualizari": 44000,
+        "min": 30800,
+        "max": 57200,
+        "interval_procent": 30
+      },
+      "onorariu_eur": 950,
+      "cost_pe_vizualizare_eur": 0.022,
+      "cost_la_1000_eur": 21.6,
+      "valori_comune": [
+        "local / românesc"
+      ],
+      "ce_ii_merge": null,
+      "de_ce": "58% din publicul lui are 18–24 de ani, ținta ta e 75%; e din Cluj, unul dintre orașele țintă. Implicare 5,8%, față de 5% în nișă.",
+      "atentie": null,
+      "semne": [],
+      "avertismente": []
+    }
+  ],
+  "exclusi": [
+    {
+      "creator_id": "c09",
+      "handle": "@costel.pariaza",
+      "motiv": "linie_rosie",
+      "text": "Postează despre pariuri: „biletul de azi, cota 3,20”.",
+      "dovada": "biletul de azi, cota 3,20"
+    }
+  ],
+  "combinatie": {
+    "creatori": [
+      "c04",
+      "c03",
+      "c08",
+      "c01",
+      "c27"
+    ],
+    "total_eur": 7100,
+    "vizualizari_estimate": 369600,
+    "include_micro": true
+  },
+  "buget_mesaj": "Cu 10.000 € ajungi la ~600K vizualizări la prețul mediu al nișei.",
+  "semnalati": [
+    {
+      "creator_id": "c13",
+      "handle": "@fitcuvlad",
+      "nume_afisat": "Fit cu Vlad",
+      "initiale": "FV",
+      "nisa": "fitness",
+      "platforma": "tiktok",
+      "urmaritori": 680000,
+      "er": 5,
+      "date_verificate": false,
+      "scor": 38,
+      "componente": {
+        "A": 0.7,
+        "V": 0.2,
+        "P": 0.55,
+        "I": 0.55,
+        "B": 1
+      },
+      "semafor": "rosu",
+      "semafor_motiv": "Semne de urmăritori neautentici.",
+      "incredere": "ridicata",
+      "predictie": {
+        "vizualizari": 10400,
+        "min": 7280,
+        "max": 13520,
+        "interval_procent": 30
+      },
+      "onorariu_eur": 250,
+      "cost_pe_vizualizare_eur": 0.024,
+      "cost_la_1000_eur": 24,
+      "valori_comune": [
+        "energie"
+      ],
+      "ce_ii_merge": null,
+      "de_ce": "50% din publicul lui are 18–24 de ani, ținta ta e 75%; 35% e în Timișoara, Cluj și București. Vizualizările sunt 1,9% din urmăritori (în nișă: 20%).",
+      "atentie": null,
+      "semne": [
+        {
+          "cod": "s1",
+          "valoare": 1,
+          "text": "+200K în octombrie, fără clip viral."
+        },
+        {
+          "cod": "s2",
+          "valoare": 1,
+          "text": "Vizualizările sunt 2% din urmăritori (în nișă: 20%)."
+        },
+        {
+          "cod": "s5",
+          "valoare": 0.9,
+          "text": "75% din comentarii sunt generice."
+        },
+        {
+          "cod": "s4",
+          "valoare": 0.76,
+          "text": "Salvările și distribuirile sunt 1,8% din like-uri (în nișă: 25%)."
+        }
+      ],
+      "avertismente": [
+        {
+          "cod": "semn_puternic",
+          "text": "Semne de urmăritori neautentici: vezi semnele de mai sus."
+        }
+      ]
+    }
+  ],
+  "profiluri_live": [
+    {
+      "creator_id": "c31",
+      "handle": "@gym.cu.george",
+      "nume_afisat": "Gym cu George",
+      "initiale": "GG",
+      "nisa": "fitness",
+      "platforma": "instagram",
+      "urmaritori": 390000
+    },
+    {
+      "creator_id": "c32",
+      "handle": "@tm.vibes",
+      "nume_afisat": "TM Vibes",
+      "initiale": "TV",
+      "nisa": "muzică / lifestyle",
+      "platforma": "tiktok",
+      "urmaritori": 120000
+    },
+    {
+      "creator_id": "c33",
+      "handle": "@sorina.vlog",
+      "nume_afisat": "Sorina Vlog",
+      "initiale": "SV",
+      "nisa": "lifestyle",
+      "platforma": "tiktok",
+      "urmaritori": 470000
+    },
+    {
+      "creator_id": "c34",
+      "handle": "@crypto.cosmin",
+      "nume_afisat": "Crypto Cosmin",
+      "initiale": "CC",
+      "nisa": "carieră și bani",
+      "platforma": "tiktok",
+      "urmaritori": 260000
+    },
+    {
+      "creator_id": "c35",
+      "handle": "@dana.da.sfaturi",
+      "nume_afisat": "Dana da Sfaturi",
+      "initiale": "DS",
+      "nisa": "educație",
+      "platforma": "tiktok",
+      "urmaritori": 75000
+    }
+  ]
+}

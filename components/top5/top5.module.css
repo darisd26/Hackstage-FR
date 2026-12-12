@@ -1,0 +1,474 @@
+/* Ecranul 4 · top 5. Desenat pentru 1440 × 900 (proiector), verificat la zoom 125% și 150%. */
+
+.ecran {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: var(--sp-5) var(--sp-5) var(--sp-8);
+}
+
+.bara {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--sp-6);
+}
+
+/* ---------- brandul ---------- */
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  padding-bottom: var(--sp-5);
+  border-bottom: 1px solid var(--linie);
+  margin-bottom: var(--sp-6);
+}
+
+.titluBrand {
+  margin: var(--sp-1) 0;
+  font-size: var(--text-2xl);
+  line-height: 1.1;
+}
+
+.metaBrand {
+  margin: 0;
+  color: var(--text-secundar);
+}
+
+.valoriBrand {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+/* ---------- secțiuni ---------- */
+.sectiune {
+  margin-bottom: var(--sp-7);
+}
+
+.titluTop {
+  margin: 0 0 var(--sp-2);
+  font-size: var(--text-xl);
+  color: var(--indigo-inchis);
+}
+
+.titluSectiune {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin: 0 0 var(--sp-2);
+  font-size: var(--text-lg);
+  color: var(--indigo-inchis);
+}
+
+.explicatie {
+  margin: 0 0 var(--sp-4);
+  color: var(--text-secundar);
+}
+
+.numar {
+  font-size: var(--text-xs);
+  padding: 2px var(--sp-2);
+  border-radius: var(--raza-pastila);
+  background: var(--indigo-deschis);
+  color: var(--indigo);
+}
+
+.punctRosu {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--risc-rosu);
+}
+
+.lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+
+.eticheta {
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-secundar);
+}
+
+/* ---------- apariția cardurilor: 40 ms între ele, 8 px în sus + fade, o singură dată ---------- */
+.aparitie {
+  animation: apare var(--durata-ecran) var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * var(--pas-carduri));
+}
+
+@keyframes apare {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- cardul ---------- */
+.card {
+  display: grid;
+  grid-template-columns: 152px minmax(0, 1fr) 280px;
+  gap: var(--sp-5) var(--sp-6);
+  align-items: start;
+}
+
+.coloanaScor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.loc {
+  align-self: flex-start;
+  font-size: var(--text-xs);
+  color: var(--text-secundar);
+}
+
+.coloanaMijloc {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  min-width: 0;
+}
+
+.identitate {
+  display: flex;
+  gap: var(--sp-3);
+  align-items: center;
+}
+
+.initiale {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--indigo-deschis);
+  color: var(--indigo);
+  font-family: var(--font-titlu);
+  font-weight: 700;
+}
+
+.nume {
+  margin: 0;
+  font-size: var(--text-lg);
+  color: var(--indigo-inchis);
+}
+
+.meta {
+  margin: 0;
+  font-size: var(--text-xs);
+  color: var(--text-secundar);
+}
+
+.deCe {
+  margin: 0;
+  font-size: var(--text-base);
+  line-height: 1.5;
+}
+
+.atentie {
+  margin: 0;
+  padding: var(--sp-2) var(--sp-3);
+  border-left: 3px solid var(--risc-chihlimbar);
+  background: var(--alb-curat);
+}
+
+.semne {
+  margin: 0;
+  padding-left: var(--sp-5);
+  color: var(--indigo-inchis);
+}
+
+.semne li + li {
+  margin-top: var(--sp-1);
+}
+
+.bare {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--sp-5);
+  margin-top: var(--sp-2);
+}
+
+.coloanaDreapta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  padding-left: var(--sp-5);
+  border-left: 1px solid var(--linie);
+}
+
+.cifre {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.cifre dd {
+  margin: 0;
+}
+
+.cifraMare {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--indigo-inchis);
+}
+
+.cifraMedie {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--indigo-inchis);
+}
+
+.cifraMica {
+  font-size: var(--text-base);
+  font-weight: 400;
+  color: var(--text-secundar);
+}
+
+.valori {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2) var(--sp-3);
+}
+
+.listaBadge {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin: 0;
+}
+
+.actiuni {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+/* ---------- excluși: se pliază cu motivul vizibil ---------- */
+.listaExclusi {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--linie);
+  border-radius: var(--raza-card);
+  background: var(--alb-pur);
+}
+
+.exclus + .exclus {
+  border-top: 1px solid var(--linie);
+}
+
+.exclusCap {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 200px 140px minmax(0, 1fr);
+  gap: var(--sp-4);
+  align-items: baseline;
+  padding: var(--sp-3) var(--sp-4);
+  border: 0;
+  background: transparent;
+  color: var(--indigo-inchis);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--durata-hover) var(--ease-out);
+}
+
+.exclusCap:hover {
+  background: var(--alb-curat);
+}
+
+.exclusHandle {
+  font-size: var(--text-xs);
+}
+
+.exclusMotiv {
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--indigo);
+}
+
+.exclusText {
+  min-width: 0;
+}
+
+.pliabil {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--durata-ecran) var(--ease-in-out);
+}
+
+.pliabil[data-deschis="true"] {
+  grid-template-rows: 1fr;
+}
+
+.pliabilInterior {
+  overflow: hidden;
+}
+
+.dovada {
+  margin: 0;
+  padding: 0 var(--sp-4) var(--sp-3) calc(200px + 140px + var(--sp-4) * 3);
+  color: var(--text-secundar);
+}
+
+/* ---------- profilurile live ---------- */
+.listaLive {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.randLive {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--linie);
+  border-radius: var(--raza-card);
+  background: var(--alb-pur);
+}
+
+.liveNume {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.faraScor {
+  font-size: var(--text-xs);
+  color: var(--text-secundar);
+}
+
+/* ---------- combinația ---------- */
+.combinatie {
+  padding: var(--sp-5);
+  border: 1px solid var(--linie);
+  border-radius: var(--raza-card);
+  background: var(--alb-pur);
+}
+
+.combinatieCifre {
+  display: grid;
+  grid-template-columns: auto auto minmax(0, 1fr);
+  gap: var(--sp-6);
+  margin-bottom: var(--sp-4);
+}
+
+.combinatieCifre p {
+  margin: 0;
+}
+
+.handleuri {
+  margin: var(--sp-1) 0 0;
+  line-height: 1.8;
+}
+
+.bugetBara {
+  height: 8px;
+  border-radius: var(--raza-pastila);
+  background: var(--indigo-deschis);
+  overflow: hidden;
+  margin-bottom: var(--sp-3);
+}
+
+.bugetUmplere {
+  display: block;
+  height: 100%;
+  background: var(--indigo);
+  transform-origin: left;
+  transform: scaleX(var(--p, 0));
+}
+
+/* ---------- ecrane înguste ---------- */
+/* la 125% zoom (≈1152 px) cinci bare pe un rând nu încap: etichetele se suprapun */
+@media (max-width: 1360px) {
+  .bare {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: var(--sp-3);
+  }
+}
+
+/* la 150% zoom (≈960 px, proiectorul): cardul rămâne pe două coloane, ca top 5 să se vadă dintr-o privire;
+   cifrele și butoanele trec sub conținut, pe un rând */
+@media (min-width: 821px) and (max-width: 1100px) {
+  .card {
+    grid-template-columns: 136px minmax(0, 1fr);
+  }
+  .coloanaDreapta {
+    grid-column: 2;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding-left: 0;
+    border-left: 0;
+    padding-top: var(--sp-4);
+    border-top: 1px solid var(--linie);
+  }
+  .cifre {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: var(--sp-3) var(--sp-6);
+  }
+  .actiuni {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 820px) {
+  .card {
+    grid-template-columns: 1fr;
+  }
+  .bare {
+    grid-template-columns: 1fr;
+    gap: var(--sp-2);
+  }
+  .coloanaScor {
+    flex-direction: row;
+    justify-content: flex-start;
+  }
+  .coloanaDreapta {
+    padding-left: 0;
+    border-left: 0;
+    padding-top: var(--sp-4);
+    border-top: 1px solid var(--linie);
+  }
+  .exclusCap {
+    grid-template-columns: 1fr;
+    gap: var(--sp-1);
+  }
+  .dovada {
+    padding-left: var(--sp-4);
+  }
+  .combinatieCifre {
+    grid-template-columns: 1fr;
+    gap: var(--sp-4);
+  }
+  .randLive {
+    flex-wrap: wrap;
+  }
+}

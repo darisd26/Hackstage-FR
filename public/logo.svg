@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 138" width="388" height="138" role="img" aria-label="OVRlap">
+  <g transform="translate(39 39)">
+    <circle cx="30" cy="30" r="30" fill="#3d348b"/>
+    <circle cx="70" cy="30" r="30" fill="#f35b04"/>
+    <text x="118" y="50" font-size="56" fill="#1e1a40" font-family="Space Grotesk, sans-serif"><tspan font-weight="700">OVR</tspan><tspan font-weight="400">lap</tspan></text>
+  </g>
+</svg>

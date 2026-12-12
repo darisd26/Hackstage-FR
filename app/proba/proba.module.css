@@ -1,0 +1,68 @@
+.pagina {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: var(--sp-7) var(--sp-5);
+}
+
+.antet {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--sp-7);
+}
+
+.sectiune {
+  margin-bottom: var(--sp-7);
+}
+
+.sectiune > h2 {
+  margin: 0 0 var(--sp-4);
+}
+
+.rand {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-4);
+}
+
+.coloana {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+
+.inchis {
+  background: var(--indigo-inchis);
+  padding: var(--sp-4);
+  border-radius: var(--raza-card);
+}
+
+.card {
+  display: flex;
+  gap: var(--sp-6);
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.detalii {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.detalii h3,
+.detalii p {
+  margin: 0;
+}
+
+.bare {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  margin-top: var(--sp-3);
+}
