@@ -8,12 +8,17 @@ import path from "node:path";
 import { Pool } from "pg";
 import type { CreatorMotor } from "../lib/engine/intrari";
 import { branduri, creatori, type BrandNou, type CreatorNou } from "../lib/db/schema";
+import { BRANDURI as BRANDURI_FIXE } from "../data/branduri";
 
 dotenv.config({ path: ".env.local" });
 dotenv.config({ path: ".env" });
 
-// Brandurile se umplu la Pasul 3, din data/. Nu se inventează date aici.
-const BRANDURI: BrandNou[] = [];
+// Cele 8 branduri fictive (anexe/25) vin din data/branduri.ts. Nu se inventează date aici.
+const BRANDURI: BrandNou[] = BRANDURI_FIXE.map((b) => ({
+  id: b.id,
+  nume: b.nume,
+  date: b as unknown as Record<string, unknown>,
+}));
 
 // Creatorii (c01–c35) vin din data/creatori.json, generat o singură dată de scripts/genereaza-creatori.ts.
 // live = c31–c35; date = obiectul întreg. Upsert-ul de mai jos e idempotent; nu atinge tabelul `rapoarte`.
