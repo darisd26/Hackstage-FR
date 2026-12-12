@@ -5,7 +5,8 @@ import { magazinPostgres } from '@/lib/jobs/store';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
-const Cerere = z.object({ creator_id: z.string().regex(/^c\d{2}$/) });
+// Doar profilurile live (c31–c35) trec prin analiză; c01–c30 sunt date fixe (CLAUDE.md).
+const Cerere = z.object({ creator_id: z.string().regex(/^c3[1-5]$/) });
 
 export async function POST(req: Request) {
   const db = getDb();
