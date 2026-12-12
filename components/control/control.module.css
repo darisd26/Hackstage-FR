@@ -1,0 +1,471 @@
+/* Camera de control. Culorile, fonturile și duratele vin doar din tokenurile din app/globals.css.
+   Portocaliul apare doar pe butonul principal (components/ui). Panoul închis e indigo închis, conform design-ului. */
+
+.pagina {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--sp-6) var(--sp-5) var(--sp-8);
+  display: grid;
+  gap: var(--sp-6);
+}
+
+.cap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sp-4);
+}
+
+.titluri {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.subtitlu {
+  margin: 0;
+  max-width: 60ch;
+  color: var(--text-secundar);
+}
+
+.nota {
+  margin: 0;
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--linie);
+  border-radius: var(--raza-card);
+  background: var(--alb-pur);
+  color: var(--indigo-inchis);
+}
+
+.coloane {
+  display: grid;
+  grid-template-columns: minmax(300px, 5fr) 7fr;
+  gap: var(--sp-6);
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .coloane {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- scenarii de dezvoltare ---------- */
+
+.mock {
+  display: grid;
+  gap: var(--sp-2);
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px dashed var(--indigo);
+  border-radius: var(--raza-card);
+  font-size: var(--text-base);
+}
+
+.mock p {
+  margin: 0;
+}
+
+.mockNav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2) var(--sp-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+.mockNav a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* ---------- lista creatorilor ---------- */
+
+.lista {
+  display: grid;
+  gap: var(--sp-3);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.listaTitlu {
+  padding: 0;
+  margin-bottom: var(--sp-3);
+  font-family: var(--font-titlu);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--indigo);
+}
+
+.lista:disabled .optiuneCard {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.optiune {
+  display: block;
+  position: relative;
+}
+
+.optiuneInput {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  margin: 0;
+  cursor: pointer;
+}
+
+.optiuneCard {
+  display: flex;
+  gap: var(--sp-4);
+  padding: var(--sp-4);
+  background: var(--alb-pur);
+  border: 1px solid var(--linie);
+  border-radius: var(--raza-card);
+  transition: border-color var(--durata-hover) var(--ease-out), background-color var(--durata-hover) var(--ease-out);
+}
+
+.optiuneInput:checked + .optiuneCard {
+  border-color: var(--indigo);
+  background: var(--indigo-deschis);
+  box-shadow: inset 4px 0 0 var(--indigo);
+}
+
+.optiuneInput:focus-visible + .optiuneCard {
+  outline: 2px solid var(--indigo);
+  outline-offset: 2px;
+}
+
+.avatar {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--indigo);
+  color: var(--text-pe-inchis);
+  font-family: var(--font-mono);
+  font-weight: 700;
+}
+
+.optiuneCorp {
+  display: grid;
+  gap: var(--sp-1);
+  min-width: 0;
+}
+
+.optiuneNume {
+  font-family: var(--font-titlu);
+  font-weight: 600;
+  color: var(--indigo-inchis);
+}
+
+.optiuneHandle {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-secundar);
+}
+
+.optiuneMeta {
+  color: var(--text-secundar);
+}
+
+.optiuneStare {
+  display: flex;
+  gap: var(--sp-2);
+  margin: var(--sp-1) 0;
+}
+
+/* ---------- butonul și panoul ---------- */
+
+.analiza {
+  display: grid;
+  gap: var(--sp-5);
+}
+
+.actiuni {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-4);
+}
+
+.eroare {
+  margin: 0;
+  padding: var(--sp-2) var(--sp-3);
+  border: 1px solid var(--risc-rosu);
+  border-radius: var(--raza-card);
+  background: var(--alb-pur);
+  color: var(--indigo-inchis);
+}
+
+.eroareEticheta {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.panou {
+  display: grid;
+  gap: var(--sp-4);
+  padding: var(--sp-5);
+  background: var(--indigo-inchis);
+  color: var(--text-pe-inchis);
+  border-radius: var(--raza-card);
+}
+
+.panouCap {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-4);
+}
+
+.panou .panouTitlu {
+  color: var(--text-pe-inchis);
+  font-size: var(--text-xl);
+}
+
+.contor {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.avertisment {
+  display: grid;
+  gap: var(--sp-2);
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: var(--raza-card);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.avEticheta {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.avText p {
+  margin: 0 0 var(--sp-2);
+}
+
+.avText p:last-child {
+  margin-bottom: 0;
+}
+
+.butonSec {
+  min-height: 44px;
+  padding: 0 var(--sp-5);
+  border: 1px solid var(--text-pe-inchis);
+  border-radius: var(--raza-pastila);
+  background: transparent;
+  color: var(--text-pe-inchis);
+  font-family: var(--font-text);
+  font-size: var(--text-base);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.butonSec:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.butonSec:focus-visible {
+  outline-color: var(--text-pe-inchis);
+}
+
+/* ---------- pașii ---------- */
+
+.pasi {
+  display: grid;
+  gap: var(--sp-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pas {
+  display: flex;
+  gap: var(--sp-4);
+  align-items: flex-start;
+  padding: var(--sp-3) 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.pas:first-child {
+  border-top: 0;
+}
+
+.semn {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  margin-top: 2px;
+}
+
+.semnPlin {
+  fill: var(--text-pe-inchis);
+}
+
+.tick {
+  fill: none;
+  stroke: var(--indigo-inchis);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 24;
+  stroke-dashoffset: 0;
+  animation: deseneaza var(--durata-ecran) var(--ease-out) both;
+}
+
+@keyframes deseneaza {
+  from {
+    stroke-dashoffset: 24;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.semnContur {
+  fill: none;
+  stroke: var(--text-pe-inchis);
+  stroke-width: 2;
+}
+
+.semnGol {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.4);
+  stroke-width: 2;
+}
+
+.cruce {
+  fill: none;
+  stroke: var(--text-pe-inchis);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.puls {
+  fill: var(--text-pe-inchis);
+  animation: puls 1.2s var(--ease-in-out) infinite;
+}
+
+@keyframes puls {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+
+.pasCorp {
+  display: grid;
+  gap: var(--sp-1);
+  min-width: 0;
+  flex: 1;
+}
+
+.pasRand {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-2) var(--sp-4);
+}
+
+.pasEticheta {
+  font-family: var(--font-titlu);
+  font-size: var(--text-lg);
+  font-weight: 600;
+}
+
+.pasStare {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.pasMesaj {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+  margin: 0;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.pasAsteapta .pasEticheta {
+  color: rgba(255, 255, 255, 0.72);
+  font-weight: 400;
+}
+
+.pasInLucru .pasStare,
+.pasReincerc .pasStare,
+.pasEsuat .pasStare,
+.pasGata .pasStare {
+  color: var(--text-pe-inchis);
+  font-weight: 700;
+}
+
+.pasEsuat .pasEticheta {
+  text-decoration: underline wavy rgba(255, 255, 255, 0.6);
+  text-underline-offset: 4px;
+}
+
+/* ---------- rezultatul ---------- */
+
+.rezultat {
+  display: grid;
+  gap: var(--sp-3);
+  padding: var(--sp-4);
+  border-radius: var(--raza-card);
+  background: var(--alb-pur);
+  color: var(--indigo-inchis);
+}
+
+.rezultatCap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.rezultatText {
+  margin: 0;
+}
+
+.legatura {
+  justify-self: start;
+  font-weight: 500;
+  color: var(--indigo);
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
