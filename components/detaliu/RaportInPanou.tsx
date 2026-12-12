@@ -57,14 +57,38 @@ function numeSursa(sursa: string): string {
   return sursa;
 }
 
-function textSemn(s: unknown): string {
-  if (typeof s === "string") return s;
+// Citatul și locul din care vine (clip, comentariu, presă), la fel pentru riscuri și semne bune.
+function CitatSursa({ citat, sursa }: { citat?: string; sursa?: string }) {
+  if (!citat && !sursa) return null;
+  return (
+    <p className={`mono ${styles.mut}`}>
+      {citat ? `„${citat}”` : ""}
+      {citat && sursa ? " · " : ""}
+      {sursa ? numeSursa(sursa) : ""}
+    </p>
+  );
+}
+
+interface SemnPanou {
+  text: string;
+  citat?: string;
+  sursa?: string;
+}
+
+// Semnele bune vin ca { text, citat, sursa }; acceptăm și text simplu.
+function semnDin(s: unknown): SemnPanou | null {
+  if (typeof s === "string") return s ? { text: s } : null;
   if (s && typeof s === "object") {
-    const o = s as { text?: unknown; descriere?: unknown };
-    if (typeof o.text === "string") return o.text;
-    if (typeof o.descriere === "string") return o.descriere;
+    const o = s as { text?: unknown; descriere?: unknown; citat?: unknown; sursa?: unknown };
+    const text = typeof o.text === "string" ? o.text : typeof o.descriere === "string" ? o.descriere : "";
+    if (!text) return null;
+    return {
+      text,
+      citat: typeof o.citat === "string" && o.citat ? o.citat : undefined,
+      sursa: typeof o.sursa === "string" && o.sursa ? o.sursa : undefined,
+    };
   }
-  return "";
+  return null;
 }
 
 export function RaportInPanou({ creatorId }: { creatorId: string }) {
@@ -97,7 +121,7 @@ export function RaportInPanou({ creatorId }: { creatorId: string }) {
 function Raport({ r }: { r: RaportPanou }) {
   const valori = r.amprenta?.valori ?? [];
   const riscuri = r.riscuri ?? [];
-  const semne = (r.semne_bune ?? []).map(textSemn).filter((t) => t !== "");
+  const semne = (r.semne_bune ?? []).map(semnDin).filter((s): s is SemnPanou => s !== null);
   const procente = r.comentarii?.procente ?? {};
   const chei = (Object.keys(NUME_PROCENT) as CheieProcent[]).filter((k) => (procente[k] ?? 0) > 0);
   // procentele pot veni ca 0–1 sau 0–100
@@ -149,13 +173,7 @@ function Raport({ r }: { r: RaportPanou }) {
           {riscuri.map((x, i) => (
             <li key={`${x.tip}-${i}`}>
               <RiskLight semafor={semaforDin(x.gravitate)} motiv={x.text} />
-              {(x.citat || x.sursa) && (
-                <p className={`mono ${styles.mut}`}>
-                  {x.citat ? `„${x.citat}”` : ""}
-                  {x.citat && x.sursa ? " · " : ""}
-                  {x.sursa ? numeSursa(x.sursa) : ""}
-                </p>
-              )}
+              <CitatSursa citat={x.citat} sursa={x.sursa} />
             </li>
           ))}
         </ul>
@@ -165,8 +183,11 @@ function Raport({ r }: { r: RaportPanou }) {
         <>
           <h4 className={styles.subtitlu}>Semnele bune</h4>
           <ul className={styles.lista}>
-            {semne.map((t, i) => (
-              <li key={i}>{t}</li>
+            {semne.map((s, i) => (
+              <li key={i}>
+                {s.text}
+                <CitatSursa citat={s.citat} sursa={s.sursa} />
+              </li>
             ))}
           </ul>
         </>
