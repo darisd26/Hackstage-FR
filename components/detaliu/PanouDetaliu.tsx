@@ -15,9 +15,15 @@ import {
   fmtProcent,
   numeLuna,
 } from "@/lib/engine/format";
+import type { ExtraDetaliu } from "@/lib/engine/detaliu";
 import type { DetaliuCreator, GrupaVarsta, Motivator, PotrivireCreator } from "@/lib/types";
+import { CardPotrivire } from "./CardPotrivire";
+import { ConceptInPanou } from "./ConceptInPanou";
+import { CumColaborati } from "./CumColaborati";
+import { Cost } from "./Cost";
 import { GraficLunar } from "./GraficLunar";
 import { Radar } from "./Radar";
+import { Semnatura } from "./Semnatura";
 import styles from "./detaliu.module.css";
 
 const DURATA_IESIRE_MS = 120;
@@ -32,7 +38,10 @@ const NUME_MOTIVATOR: Record<Motivator, string> = {
   siguranta: "Siguranță",
 };
 
-type Stare = { tip: "incarca" } | { tip: "eroare"; mesaj: string } | { tip: "gata"; detaliu: DetaliuCreator };
+/** Ce întoarce ruta: contractul + `extra` (regulile „cum colaborați”, brandul, prețul nișei). */
+type DetaliuPanou = DetaliuCreator & { extra?: ExtraDetaliu };
+
+type Stare = { tip: "incarca" } | { tip: "eroare"; mesaj: string } | { tip: "gata"; detaliu: DetaliuPanou };
 
 export interface PanouDetaliuProps {
   creator: PotrivireCreator;
@@ -84,7 +93,7 @@ export function PanouDetaliu({ creator: c, brandId, onInchide }: PanouDetaliuPro
       .then(async (r) => {
         const corp = await r.json().catch(() => null);
         if (!r.ok) throw new Error(corp?.eroare ?? "Nu am putut încărca detaliile.");
-        setStare({ tip: "gata", detaliu: corp as DetaliuCreator });
+        setStare({ tip: "gata", detaliu: corp as DetaliuPanou });
       })
       .catch((e: unknown) => {
         if (control.signal.aborted) return;
@@ -164,7 +173,7 @@ export function PanouDetaliu({ creator: c, brandId, onInchide }: PanouDetaliuPro
             </div>
           )}
 
-          {d && <Continut d={d} p={c} />}
+          {d && <Continut d={d} p={c} brandId={brandId} />}
         </div>
       </aside>
     </div>,
@@ -220,9 +229,11 @@ function BaraDubla({ eticheta, tinta, creator }: { eticheta: string; tinta: numb
 }
 
 // `p` = cardul de pe ecran (aceleași texte și același scor ca pe card); `d` = restul detaliului, de la API.
-function Continut({ d, p }: { d: DetaliuCreator; p: PotrivireCreator }) {
+// Ordinea: semnătura → de ce → cum colaborați → cost → audiența → radarul → integritatea → campanii → clipuri → conceptul → cardul.
+function Continut({ d, p, brandId }: { d: DetaliuPanou; p: PotrivireCreator; brandId: string }) {
   const arataFormate = d.ce_ii_merge.length > 1;
   const arataMotivatori = Object.values(d.audienta.motivatori).some((v) => v > 0);
+  const numeBrand = d.extra?.brand.nume ?? "Brandul";
   const platformeText = Object.entries(d.creator.platforme)
     .filter(([, n]) => n !== null)
     .map(([k, n]) => `${PLATFORME[k] ?? k} ${fmtK(n as number)}`)
@@ -230,7 +241,10 @@ function Continut({ d, p }: { d: DetaliuCreator; p: PotrivireCreator }) {
 
   return (
     <>
-      {(d.creator.bio || d.creator.agentie || platformeText) && (
+      <Semnatura brand={d.radar.brand} creator={d.radar.creator} scor={p.scor} numeBrand={numeBrand} numeCreator={p.nume_afisat} />
+
+      {/* platforma principală e deja în antet; rândul apare doar dacă aduce ceva nou */}
+      {(d.creator.bio || d.creator.agentie || platformeText.includes(" · ")) && (
         <div className={styles.infoCreator}>
           {d.creator.bio && <p>{d.creator.bio}</p>}
           <p className={styles.mut}>
@@ -259,6 +273,16 @@ function Continut({ d, p }: { d: DetaliuCreator; p: PotrivireCreator }) {
             ))}
           </ul>
         )}
+      </Sectiune>
+
+      {d.extra && (
+        <Sectiune titlu="Cum colaborați">
+          <CumColaborati reguli={d.extra.colaborare} />
+        </Sectiune>
+      )}
+
+      <Sectiune titlu="Costul">
+        <Cost card={p} cpmNisa={d.extra?.cpm_nisa ?? null} />
       </Sectiune>
 
       <Sectiune titlu="Audiența față de ținta ta">
@@ -291,6 +315,22 @@ function Continut({ d, p }: { d: DetaliuCreator; p: PotrivireCreator }) {
           ))}
         </ul>
       </Sectiune>
+
+      {arataMotivatori && (
+        <Sectiune titlu="Ce îl mișcă pe public">
+          <ul className={styles.lista}>
+            {(Object.keys(NUME_MOTIVATOR) as Motivator[]).map((m) => (
+              <li key={m} className={styles.motivator}>
+                <span>{NUME_MOTIVATOR[m]}</span>
+                <div className={styles.pista}>
+                  <div className={styles.umplutIndigo} style={{ width: `${Math.min(100, d.audienta.motivatori[m] * 100)}%` }} />
+                </div>
+                <span className="mono">{fmtNumar(d.audienta.motivatori[m] * 100, 0)}%</span>
+              </li>
+            ))}
+          </ul>
+        </Sectiune>
+      )}
 
       <Sectiune titlu="Tonul: brandul față de creator">
         <Radar axe={d.radar.axe} brand={d.radar.brand} creator={d.radar.creator} numeBrand="Brandul" numeCreator={p.nume_afisat} />
@@ -353,22 +393,6 @@ function Continut({ d, p }: { d: DetaliuCreator; p: PotrivireCreator }) {
         </ul>
       </Sectiune>
 
-      {arataMotivatori && (
-        <Sectiune titlu="Ce îl mișcă pe public">
-          <ul className={styles.lista}>
-            {(Object.keys(NUME_MOTIVATOR) as Motivator[]).map((m) => (
-              <li key={m} className={styles.motivator}>
-                <span>{NUME_MOTIVATOR[m]}</span>
-                <div className={styles.pista}>
-                  <div className={styles.umplutIndigo} style={{ width: `${Math.min(100, d.audienta.motivatori[m] * 100)}%` }} />
-                </div>
-                <span className="mono">{fmtNumar(d.audienta.motivatori[m] * 100, 0)}%</span>
-              </li>
-            ))}
-          </ul>
-        </Sectiune>
-      )}
-
       {d.fisa.length > 0 && (
         <Sectiune titlu="Fișa creatorului">
           <ul className={styles.lista}>
@@ -384,6 +408,23 @@ function Continut({ d, p }: { d: DetaliuCreator; p: PotrivireCreator }) {
           </ul>
         </Sectiune>
       )}
+
+      <Sectiune titlu="Conceptul de campanie">
+        <ConceptInPanou brandId={brandId} creatorId={p.creator_id} />
+      </Sectiune>
+
+      <Sectiune titlu="Cardul de potrivire">
+        <CardPotrivire
+          brandId={brandId}
+          creatorId={p.creator_id}
+          numeBrand={numeBrand}
+          numeCreator={p.nume_afisat}
+          scor={p.scor}
+          deCe={p.de_ce}
+          tonBrand={d.radar.brand}
+          tonCreator={d.radar.creator}
+        />
+      </Sectiune>
     </>
   );
 }

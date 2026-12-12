@@ -1,5 +1,5 @@
 // GET /api/creator/:id?brand=:id → DetaliuCreator. Calcul local, fără AI (anexe/18).
-import { detaliuCreator } from "@/lib/engine/detaliu";
+import { detaliuCuExtra } from "@/lib/engine/detaliu";
 import { ECOU_FEST } from "@/lib/engine/fixtures/brand-03";
 import { CREATORI } from "@/lib/engine/sursa-creatori";
 import type { AmprentaBrand } from "@/lib/types";
@@ -24,7 +24,7 @@ export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }
   const creator = CREATORI.find((c) => c.id === id);
   if (!creator) return Response.json({ eroare: `Creatorul „${id}” nu există.` }, { status: 404 });
 
-  const detaliu = detaliuCreator(brand, creator, CREATORI);
+  const detaliu = detaliuCuExtra(brand, creator, CREATORI);
   if (!detaliu) {
     return Response.json({ eroare: `Creatorul „${id}” nu a fost încă analizat.` }, { status: 409 });
   }

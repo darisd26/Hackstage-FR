@@ -3,8 +3,10 @@
 
 import type { AmprentaBrand, DetaliuCreator, Motivator } from "@/lib/types";
 import { AZI_IMPLICIT } from "./adaptor";
+import { reguliColaborare, type RegulaColaborare } from "./colaborare";
 import type { ClipCreator, CreatorMotor, OptiuniPotrivire } from "./intrari";
 import { scoreaza } from "./potrivire";
+import { REPERE } from "./reper";
 import { AXE_TON } from "./score";
 
 const MOTIVATORI: readonly Motivator[] = ["distractie", "apartenenta", "economie", "statut", "curiozitate", "siguranta"];
@@ -112,5 +114,38 @@ export function detaliuCreator(
         descriere: k.descriere,
         hook: creator.hook_pe_clip?.[k.id] ?? { tip: "necunoscut", nota: 0 },
       })),
+  };
+}
+
+// ---------- Date în plus pentru panou (câmpul `extra`, în afara contractului) ----------
+
+/** Ce adaugă panoul peste `DetaliuCreator`; tipul din contract rămâne neschimbat, datele în plus stau în `extra`. */
+export interface ExtraDetaliu {
+  /** brandul pentru care s-a calculat detaliul (numele apare pe semnătură și pe cardul de distribuit) */
+  brand: { id: string; nume: string };
+  /** regulile din „Cum colaborați”, calculate local */
+  colaborare: RegulaColaborare[];
+  /** prețul mediu la 1.000 de vizualizări al nișei creatorului (REPERE), în € */
+  cpm_nisa: number | null;
+}
+
+export type DetaliuCuExtra = DetaliuCreator & { extra: ExtraDetaliu };
+
+/** `detaliuCreator` + `extra`. Îl folosește ruta GET /api/creator/:id. */
+export function detaliuCuExtra(
+  brand: AmprentaBrand,
+  creator: CreatorMotor,
+  toti: CreatorMotor[],
+  optiuni: OptiuniPotrivire = {},
+): DetaliuCuExtra | null {
+  const d = detaliuCreator(brand, creator, toti, optiuni);
+  if (!d) return null;
+  return {
+    ...d,
+    extra: {
+      brand: { id: brand.id, nume: brand.nume },
+      colaborare: reguliColaborare(brand, creator, d.potrivire),
+      cpm_nisa: REPERE[creator.nisa]?.CPM ?? null,
+    },
   };
 }
