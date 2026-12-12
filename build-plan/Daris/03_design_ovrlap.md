@@ -18,7 +18,7 @@
 | Portocaliu energic | #F35B04 | **doar** scorul de potrivire, cifrele mari, butonul principal, intersecția buclelor | 5% |
 | Alb pur | #FFFFFF | cardurile pe fundalul #FAFAFA | – |
 
-Reguli: text pe #FAFAFA doar în #1E1A40 sau #3D348B; pe indigo, text alb. Niciun text lung în portocaliu. **Un singur buton portocaliu pe ecran.**
+Reguli: text pe #FAFAFA doar în #1E1A40 sau #3D348B; pe indigo, text alb. Niciun text lung în portocaliu. **Un singur buton portocaliu pe ecran.** Excepție (decisă pe 12 decembrie 2026): butonul fix „Opțiuni demo” din colțul din dreapta jos, pe `/brief` și `/creator` (componenta `components/intrare/OptiuniDemo.tsx`), e portocaliu pe lângă butonul principal al ecranului. Nu se adaugă alte butoane portocalii.
 
 ## Risc (în afara paletei, ca să nu se confunde cu portocaliul)
 Verde #1F9D5B · Chihlimbar #D99A00 · Roșu #D92D3A. Mereu **punct + cuvânt + motiv** („RISC SCĂZUT”), niciodată doar culoarea. Portocaliul nu înseamnă niciodată risc.
@@ -40,7 +40,7 @@ Scorul se scrie ca în manual: **„90% MATCH”**, în Space Mono, 48–72 px p
 ## Semnătura și efectele (ce se schimbă față de anexa 09)
 - Semnătura: bucla indigo (brandul) și bucla portocalie (creatorul) se apropie; intersecția se umple portocaliu plin. Forma fiecărei bucle e desenată din datele ei. Bucla brandului trece fără tăietură de pe ecranul 3 pe ecranul 4.
 - Scorul numără 0 → 90 (900 ms), barele se umplu la 60 ms una de alta, pașii AI se bifează în timp ce lucrează, creatorul exclus se pliază cu motivul vizibil. Toate rămân, în portocaliu în loc de lime.
-- Lista „Nu facem” rămâne neschimbată. Totul respectă `prefers-reduced-motion`.
+- Lista „Nu facem” rămâne neschimbată, cu o excepție (decisă pe 12 decembrie 2026): 3D-ul ușor din redesign, din `components/efecte/`. Asta înseamnă emblema `Emblema3D` (plutire și înclinare după cursor), înclinarea cardurilor (`data-inclinare`) și apariția la scroll (`data-apare`). Inelul, barele și graficele de scor rămân fără 3D. Totul respectă `prefers-reduced-motion`: fără mișcare, emblema e statică și conținutul apare direct.
 
 ## Testul premium (la 18:00 și înainte de predare)
 Același ca în `anexe/09` §9, cu un punct în plus: pe niciun ecran portocaliul nu depășește aproximativ 5% din suprafață.
