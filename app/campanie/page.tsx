@@ -17,18 +17,25 @@ function unu(v: string | string[] | undefined): string {
 
 export default async function Campanie({ searchParams }: { searchParams: Params }) {
   const sp = await searchParams;
-  const brand = brandDupaId(unu(sp.brand));
+  const brandId = unu(sp.brand);
+  const brand = brandDupaId(brandId);
   const creator = creatorDupaId(unu(sp.creator));
-  if (!brand || !creator) notFound();
+  // Un brand din afara demo-ului (site lipit) nu e în date: numele și amprenta lui vin din sesiunea browserului.
+  if (!brandId || !creator) notFound();
   // Rețeaua vine de pe cardul din top 5 (?retea=); altfel, cea pe care ar posta creatorul pentru brand.
   const cerut = unu(sp.retea);
-  const retea = cerut in PLATFORME ? cerut : (reteaDeCampanie(brand, creator) ?? brand.platforma_principala);
+  const retea =
+    cerut in PLATFORME
+      ? cerut
+      : brand
+        ? (reteaDeCampanie(brand, creator) ?? brand.platforma_principala)
+        : creator.platforma_principala;
 
   return (
     <EcranCampanie
-      brand_id={brand.id}
+      brand_id={brandId}
       creator_id={creator.id}
-      numeBrand={brand.nume}
+      numeBrand={brand?.nume ?? ""}
       handleCreator={creator.handle}
       platforma={PLATFORME[retea] ?? retea}
       retea={retea}

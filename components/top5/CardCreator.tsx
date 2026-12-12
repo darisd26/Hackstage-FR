@@ -28,10 +28,20 @@ export interface CardCreatorProps {
   /** ordinea de apariție pe ecran (cardurile apar la 40 ms unul de altul) */
   index: number;
   /** doar cardul cu singurul buton portocaliu de pe ecran */
+  /** arată butonul „Fă conceptul de campanie” */
   cuButonPrincipal?: boolean;
+  /** culoarea lui: portocaliu doar la primul creator cu risc scăzut */
+  variantaConcept?: "principal" | "secundar";
 }
 
-export function CardCreator({ creator: c, brandId, loc, index, cuButonPrincipal = false }: CardCreatorProps) {
+export function CardCreator({
+  creator: c,
+  brandId,
+  loc,
+  index,
+  cuButonPrincipal = false,
+  variantaConcept = "principal",
+}: CardCreatorProps) {
   const p = c.predictie;
   const platforma = PLATFORME[c.platforma] ?? c.platforma;
 
@@ -125,7 +135,7 @@ export function CardCreator({ creator: c, brandId, loc, index, cuButonPrincipal 
           </dl>
 
           <div className={styles.actiuni}>
-            {cuButonPrincipal && <ButonConcept brandId={brandId} creatorId={c.creator_id} retea={c.platforma} />}
+            {cuButonPrincipal && <ButonConcept brandId={brandId} creatorId={c.creator_id} retea={c.platforma} varianta={variantaConcept} />}
             <ButonDetalii creator={c} brandId={brandId} />
           </div>
         </aside>

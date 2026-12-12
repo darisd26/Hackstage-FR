@@ -72,7 +72,14 @@ export function EcranTop5({ brand, rezultat }: EcranTop5Props) {
             <ol className={styles.lista}>
               {top.map((c, i) => (
                 <li key={c.creator_id}>
-                  <CardCreator creator={c} brandId={brand.id} loc={i + 1} index={i} cuButonPrincipal={i === 0} />
+                  <CardCreator
+                    creator={c}
+                    brandId={brand.id}
+                    loc={i + 1}
+                    index={i}
+                    cuButonPrincipal={c.semafor === "verde"}
+                    variantaConcept={i === top.findIndex((x) => x.semafor === "verde") ? "principal" : "secundar"}
+                  />
                 </li>
               ))}
             </ol>

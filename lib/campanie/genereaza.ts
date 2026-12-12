@@ -7,7 +7,7 @@ import { CREATORI } from "@/lib/engine/sursa-creatori";
 import { analizat } from "@/lib/engine/fixtures/creatori";
 import type { CreatorMotor } from "@/lib/engine/intrari";
 import { fmtMultiplicator, fmtNumar, fmtProcent, fmtEur, listaRo } from "@/lib/engine/format";
-import type { AxaTon, ConceptCampanie } from "@/lib/types";
+import type { AmprentaBrand, AxaTon, ConceptCampanie } from "@/lib/types";
 import { RaspunsCampanieSchema, type RaspunsCampanieAi } from "./schema";
 
 export const MODEL_IMPLICIT_BUN = "claude-sonnet-5-5";
@@ -53,9 +53,54 @@ export interface ParametriGenerare {
   retea?: string;
   model?: string;
   timeoutMs?: number;
+  /** brandul gata construit (brand din afara demo-ului, din amprenta lui); lipsă = căutat după brand_id în data/branduri.ts */
+  brand?: BrandFix;
 }
 
 // ---------- datele din prompt ----------
+
+/**
+ * Un brand din afara celor 8 (site lipit pe ecranul 2), adus la forma folosită de prompt, DOAR din amprenta lui.
+ * Ce nu știm rămâne gol sau „nespecificat”; nu inventăm cod de reducere, conturi sau cifre.
+ */
+export function brandDinAmprenta(a: AmprentaBrand): BrandFix {
+  const varsta = Object.entries(a.public_tinta.varsta)
+    .filter(([, v]) => v > 0)
+    .map(([k, v]) => `${k} ani ${fmtNumar(v)}%`)
+    .join(", ");
+  return {
+    id: a.id,
+    nume: a.nume,
+    industrie: a.industrie,
+    oras_vechime: a.public_tinta.orase.length ? listaRo(a.public_tinta.orase) : "oraș nespecificat",
+    detalii: a.rezumat,
+    produse: a.produs ? [a.produs] : [],
+    produs_promovat: a.produs || a.nume,
+    cod_reducere: null,
+    conturi_sociale: [],
+    competitori: a.competitori,
+    linii_rosii: a.linii_rosii,
+    platforme: a.platforme.length ? a.platforme : [a.platforma_principala],
+    platforma_principala: a.platforma_principala,
+    buget_eur: a.buget_eur,
+    obiectiv: a.obiectiv,
+    perioada: a.perioada || "nespecificată",
+    cati_creatori: a.cati_creatori,
+    masura_succesului: `obiectivul campaniei (${a.obiectiv})`,
+    brief: [a.rezumat, a.linii_rosii_altele.length ? `De evitat și: ${a.linii_rosii_altele.join(", ")}.` : ""]
+      .filter(Boolean)
+      .join(" "),
+    text_site: "",
+    valori_fixe: a.valori,
+    public_fix: {
+      varsta: a.public_tinta.varsta,
+      gen: a.public_tinta.gen,
+      orase: a.public_tinta.orase,
+      varsta_text: varsta || "vârstă nespecificată",
+    },
+    ton_fix: a.ton as Record<AxaTon, number>,
+  };
+}
 
 const PLATFORME: Record<string, string> = { tiktok: "TikTok", instagram: "Instagram", youtube: "YouTube" };
 const AXE: AxaTon[] = ["umor", "seriozitate", "energie", "eleganta", "autenticitate", "controversa"];
@@ -229,7 +274,7 @@ async function cuTimeout<T>(ms: number, f: (signal: AbortSignal) => Promise<T>):
 
 /** Generează conceptul cu AI. JSON invalid, schemă greșită sau cifre inventate: reîncearcă o dată, apoi EroareCampanie. */
 export async function genereazaConcept(p: ParametriGenerare): Promise<ConceptCampanie> {
-  const brand = brandDupaId(p.brand_id);
+  const brand = p.brand ?? brandDupaId(p.brand_id);
   if (!brand) throw new EroareCampanie("brand_necunoscut", "Brand necunoscut.");
   const creator = creatorDupaId(p.creator_id);
   if (!creator) throw new EroareCampanie("creator_necunoscut", "Creator necunoscut.");

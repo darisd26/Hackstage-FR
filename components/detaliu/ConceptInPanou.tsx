@@ -7,6 +7,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { BlocConcept } from "@/components/campanie/BlocConcept";
 import { BadgeGeneratCuAI, Button } from "@/components/ui";
+import { citesteAmprenta } from "@/lib/amprenta/sesiune";
 import type { ConceptCampanie } from "@/lib/types";
 import styles from "./detaliu.module.css";
 
@@ -34,7 +35,15 @@ export function ConceptInPanou({ brandId, creatorId }: { brandId: string; creato
       const r = await fetch("/api/campaign", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ brand_id: brandId, creator_id: creatorId }),
+        // brand din afara demo-ului: trimitem și amprenta lui din sesiune, altfel serverul nu îl cunoaște
+        body: JSON.stringify({
+          brand_id: brandId,
+          creator_id: creatorId,
+          amprenta: (() => {
+            const s = citesteAmprenta();
+            return s && s.id === brandId ? s : undefined;
+          })(),
+        }),
         signal: ac.signal,
       });
       const corp = await r.json().catch(() => null);

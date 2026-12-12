@@ -3,6 +3,7 @@
 import { brandDupaId } from "@/data/branduri";
 import { CAMPANII_CACHE } from "@/data/campanii-cache";
 import type { ConceptCampanie } from "@/lib/types";
+import type { BrandFix } from "@/data/branduri";
 import { genereazaConcept, type ClientCampanie } from "./genereaza";
 
 export function conceptDinCache(brand_id: string, creator_id: string, retea?: string): ConceptCampanie | null {
@@ -19,9 +20,11 @@ export async function obtineConcept(p: {
   creator_id: string;
   retea?: string;
   client: ClientCampanie | null;
+  /** brand din afara demo-ului (din amprenta lui): fără cache, direct AI */
+  brand?: BrandFix;
 }): Promise<ConceptCampanie | null> {
-  const cache = conceptDinCache(p.brand_id, p.creator_id, p.retea);
+  const cache = p.brand ? null : conceptDinCache(p.brand_id, p.creator_id, p.retea);
   if (cache) return cache;
   if (!p.client) return null;
-  return genereazaConcept({ brand_id: p.brand_id, creator_id: p.creator_id, retea: p.retea, client: p.client });
+  return genereazaConcept({ brand_id: p.brand_id, creator_id: p.creator_id, retea: p.retea, client: p.client, brand: p.brand });
 }

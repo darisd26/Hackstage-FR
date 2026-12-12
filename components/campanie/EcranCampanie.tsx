@@ -6,6 +6,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Logo } from "@/components/brand/Logo";
 import { BadgeDateFictive, BadgeGeneratCuAI, Button, Card } from "@/components/ui";
+import { citesteAmprenta } from "@/lib/amprenta/sesiune";
 import type { ConceptCampanie } from "@/lib/types";
 import { BlocConcept } from "./BlocConcept";
 import { textConcepte } from "./text-concept";
@@ -56,16 +57,21 @@ export function EcranCampanie({ brand_id, creator_id, numeBrand, handleCreator, 
   const [copiat, setCopiat] = useState<"nu" | "da" | "esec">("nu");
   const [incercare, setIncercare] = useState(0);
   const timerCopiat = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  const [numeAfisat, setNumeAfisat] = useState(numeBrand || "Brandul tău");
 
   useEffect(() => {
     const ac = new AbortController();
     const timerLent = setTimeout(() => setLent(true), PRAG_LENT_MS);
+    // brand din afara demo-ului: amprenta lui e în sesiunea browserului și o trimitem serverului
+    const salvata = citesteAmprenta();
+    const amprenta = salvata && salvata.id === brand_id ? salvata : undefined;
+    if (amprenta && !numeBrand) setNumeAfisat(amprenta.nume);
     (async () => {
       try {
         const r = await fetch("/api/campaign", {
           method: "POST",
           headers: { "content-type": "application/json" },
-          body: JSON.stringify({ brand_id, creator_id, retea }),
+          body: JSON.stringify({ brand_id, creator_id, retea, amprenta }),
           signal: ac.signal,
         });
         const corp = await r.json().catch(() => null);
@@ -99,7 +105,7 @@ export function EcranCampanie({ brand_id, creator_id, numeBrand, handleCreator, 
     setIncercare((n) => n + 1);
   }, []);
 
-  const titluCopiere = `${numeBrand} × ${handleCreator}`;
+  const titluCopiere = `${numeAfisat} × ${handleCreator}`;
   const copiaza3 = useCallback(async () => {
     if (stare.tip !== "gata") return;
     const ok = await copiaza(textConcepte(stare.concept, titluCopiere));
@@ -125,7 +131,7 @@ export function EcranCampanie({ brand_id, creator_id, numeBrand, handleCreator, 
         <div className={styles.antetText}>
           <p className={`mono ${styles.eticheta}`}>Conceptul de campanie</p>
           <h1 id="titlu-campanie" className={styles.titlu}>
-            {numeBrand} <span className={styles.x}>×</span> {handleCreator}
+            {numeAfisat} <span className={styles.x}>×</span> {handleCreator}
           </h1>
           <p className={styles.meta}>
             Trei idei de clip pentru {platforma}, scrise pe tonul creatorului și în limitele brandului.
