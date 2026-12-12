@@ -194,6 +194,12 @@ const RANDURI: Rand[] = [
 // ---------- Excepții: orașe, campanii, clipuri, subiecte ----------
 
 const ORASE_EXCEPTIE: Record<string, { oras: string; procent: number }[]> = {
+  c03: [
+    { oras: "București", procent: 35 },
+    { oras: "Cluj", procent: 15 },
+    { oras: "Timișoara", procent: 15 },
+    { oras: "Alte orașe", procent: 35 },
+  ],
   c13: [
     { oras: "București", procent: 20 },
     { oras: "Cluj", procent: 10 },
@@ -210,7 +216,7 @@ const ORASE_EXCEPTIE: Record<string, { oras: string; procent: number }[]> = {
 };
 
 const CAMPANII_EXCEPTIE: Record<string, CampanieAnterioara[]> = {
-  c03: [{ brand: "Ritm Fest", industrie: "festival de muzică", data: "2026-11", vizualizari: 110000, la_timp: true }],
+  c03: [{ brand: "Ritm Fest", industrie: "festival de muzică", data: "2026-11", vizualizari: 155000, la_timp: true }],
   c06: [{ brand: "Fulger Drink", industrie: "băuturi", data: "2026-11", vizualizari: 150000, la_timp: true }],
   c07: [
     { brand: "Croială", industrie: "brand de haine", data: "2026-06", vizualizari: 168000, la_timp: true },
@@ -253,6 +259,19 @@ function construiesteCreator(r: Rand): CreatorMotor {
     // 3 din 10 sponsorizate, cu 0,4× vizualizările organice
     clipuri = clipuriStandard(r).map((c, i) =>
       i < 3 ? { ...c, vizualizari: 96000, sponsorizat: "Brand fictiv", descriere: "Clip sponsorizat" } : c,
+    );
+  } else if (r.id === "c03") {
+    // 2 clipuri sponsorizate (inclusiv Ritm Fest) cu performanță solidă și comentarii despre produs, ca c03 să intre în top 5 cu 🟡
+    clipuri = clipuriStandard(r).map((c, i) =>
+      i < 2
+        ? {
+            ...c,
+            vizualizari: 155000,
+            sponsorizat: i === 0 ? "Ritm Fest" : "Brand fictiv",
+            intrebari_produs: 15,
+            descriere: i === 0 ? "Aftermovie și invitație la Ritm Fest" : "Clip sponsorizat",
+          }
+        : { ...c, vizualizari: 123750 },
     );
   } else if (r.id === "c04") {
     // 3 clipuri „vlog din culise” la 1,9× media (16.000 → 30.400); celelalte 7 la 12.600, ca media să rămână ~16.000

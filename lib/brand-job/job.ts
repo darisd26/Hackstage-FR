@@ -16,6 +16,7 @@ import type {
   Valoare,
 } from "@/lib/types";
 import { citestePagina } from "./citire";
+import { extrageBugetDinText, extragePlatformaDinText } from "./local";
 import {
   citireSite,
   modelRapid,
@@ -38,6 +39,9 @@ export const PASI = [
 export interface OptiuniJob {
   brand_id?: string;
   url?: string;
+  produs?: string;
+  detalii?: string;
+  brief?: string;
   emite: (e: EvenimentProgres) => void;
   client: ClientAi;
   fetch?: typeof fetch;
@@ -106,8 +110,16 @@ export async function ruleazaJobBrand(opt: OptiuniJob): Promise<RezultatJob> {
   };
   const esec = (citire: CitireSite | null): RezultatJob => ({ amprenta: null, potrivire: null, citire_site: citire, stare_job: "esuat" });
 
-  if (!brand && !opt.url) {
-    emitePas(0, "esuat", opt.brand_id ? "Brand necunoscut." : "Lipsește brandul sau adresa site-ului.", "esuat");
+  const textDetaliiUser = [
+    opt.produs?.trim() ? `Produs: ${opt.produs.trim()}` : "",
+    opt.detalii?.trim() ? `Despre firmă: ${opt.detalii.trim()}` : "",
+    opt.brief?.trim() ? `Brief: ${opt.brief.trim()}` : "",
+  ]
+    .filter(Boolean)
+    .join("\n");
+
+  if (!brand && !opt.url && !textDetaliiUser) {
+    emitePas(0, "esuat", opt.brand_id ? "Brand necunoscut." : "Lipsește brandul, adresa site-ului sau detaliile firmei.", "esuat");
     return esec(null);
   }
 
@@ -131,22 +143,36 @@ export async function ruleazaJobBrand(opt: OptiuniJob): Promise<RezultatJob> {
   }
 
   // 1. citire_site
-  const urlSite = brand ? `${opt.origin}/site/${brand.id}` : opt.url!;
-  const pagina = await citestePagina(urlSite, { fetch: opt.fetch, origin: opt.origin });
-  let textSite = pagina.text;
-  if (pagina.eroare) {
-    if (!brand) {
+  const urlSite = brand ? `${opt.origin}/site/${brand.id}` : opt.url ?? "";
+  let textSite = "";
+  let siteCitit = false;
+  if (urlSite) {
+    const pagina = await citestePagina(urlSite, { fetch: opt.fetch, origin: opt.origin });
+    if (!pagina.eroare && pagina.text) {
+      textSite = pagina.text;
+      siteCitit = true;
+    } else if (brand) {
+      textSite = brand.text_site; // brandul e în date: nu depindem de rețea
+      siteCitit = true;
+    } else if (!textDetaliiUser) {
       emitePas(0, "esuat", "Nu pot citi site-ul.", "esuat");
       return esec(null);
+    } else {
+      textSite = textDetaliiUser;
     }
-    textSite = brand.text_site; // brandul e în date: nu depindem de rețea
+  } else {
+    textSite = textDetaliiUser;
   }
-  const textAi = brand ? `${textSite}\n\nBrief: ${brand.brief}\nDespre firmă: ${brand.detalii}` : textSite;
+  const textAi = brand
+    ? `${textSite}\n\nBrief: ${brand.brief}\nDespre firmă: ${brand.detalii}`
+    : siteCitit && textDetaliiUser
+      ? `${textSite}\n\n${textDetaliiUser}`
+      : textSite;
 
   const citireAi = await pasAi(
     0,
     (o) => citireSite(textSite, o),
-    (r) => `${brand?.nume ?? r.nume_brand ?? numeDinUrl(urlSite)}: ${r.produs ?? r.ce_vinde ?? "site citit"}`,
+    (r) => `${brand?.nume ?? r.nume_brand ?? (urlSite ? numeDinUrl(urlSite) : "Brand propriu")}: ${r.produs ?? r.ce_vinde ?? "site citit"}`,
   );
   if (!citireAi && !brand) return esec(null);
   const citire: CitireSite | null = citireAi && construiesteCitire(urlSite, textSite, citireAi);
@@ -182,7 +208,16 @@ export async function ruleazaJobBrand(opt: OptiuniJob): Promise<RezultatJob> {
   );
   if (!liniiAi && !brand) return esec(citire);
 
-  const amprenta = construiesteAmprenta({ brand, urlSite, citire, citireAi, publicAi, valoriAi, liniiAi });
+  const amprenta = construiesteAmprenta({
+    brand,
+    urlSite,
+    citire,
+    citireAi,
+    publicAi,
+    valoriAi,
+    liniiAi,
+    custom: brand ? undefined : { produs: opt.produs, detalii: opt.detalii, brief: opt.brief, siteCitit },
+  });
 
   // 5. potrivire
   emitePas(4, "in_lucru", null, "in_lucru", false);
@@ -199,7 +234,9 @@ export async function ruleazaJobBrand(opt: OptiuniJob): Promise<RezultatJob> {
     emitePas(
       4,
       "gata",
-      `${potrivire.creatori_analizati} de creatori verificați, ${potrivire.top.length} în top`,
+      potrivire.top.length > 0
+        ? `${potrivire.creatori_analizati} de creatori verificați, ${potrivire.top.length} în top`
+        : "Analiza brandului e gata (niciun creator nu se potrivește pe criteriile actuale).",
       "gata",
       false,
     );
@@ -229,7 +266,7 @@ function construiesteCitire(url: string, text: string, a: CitireSiteAi): CitireS
   };
 }
 
-function construiesteAmprenta(d: {
+export function construiesteAmprenta(d: {
   brand: BrandFix | undefined;
   urlSite: string;
   citire: CitireSite | null;
@@ -237,11 +274,19 @@ function construiesteAmprenta(d: {
   publicAi: PublicAi | null;
   valoriAi: ValoriAi | null;
   liniiAi: LiniiRosiiAi | null;
+  custom?: { produs?: string; detalii?: string; brief?: string; siteCitit?: boolean };
 }): AmprentaBrand {
-  const { brand, citire, citireAi, publicAi, valoriAi, liniiAi } = d;
+  const { brand, citire, citireAi, publicAi, valoriAi, liniiAi, custom } = d;
   const presupuneri: string[] = [];
-  // Câmpurile completate de AI: la brand fix din site + brief, la URL străin doar din site.
-  const sursaAi: SursaCampo = brand ? "ambele" : "site";
+  const areCustomText = Boolean(custom?.produs?.trim() || custom?.detalii?.trim() || custom?.brief?.trim());
+  // Câmpurile completate de AI: la brand fix din site + brief; la custom din site + detalii sau doar una din ele.
+  const sursaAi: SursaCampo = brand
+    ? "ambele"
+    : custom?.siteCitit && areCustomText
+      ? "ambele"
+      : areCustomText
+        ? "brief"
+        : "site";
 
   const fixPublic = brand?.public_fix ?? null;
   let varsta = fixPublic?.varsta ?? publicAi?.varsta ?? null;
@@ -268,9 +313,9 @@ function construiesteAmprenta(d: {
   const linii: SubiectSensibil[] = brand?.linii_rosii ?? unic(liniiAi?.linii_rosii ?? []);
   const competitori = brand?.competitori ?? unic([...(liniiAi?.competitori ?? []), ...(citire?.competitori_mentionati ?? [])]);
 
-  const nume = brand?.nume ?? citireAi?.nume_brand ?? numeDinUrl(d.urlSite);
-  const industrie = brand?.industrie ?? citireAi?.industrie ?? "necunoscută";
-  const produs = brand?.produs_promovat ?? citireAi?.produs ?? "";
+  const nume = brand?.nume ?? citireAi?.nume_brand ?? (d.urlSite ? numeDinUrl(d.urlSite) : custom?.produs?.trim() || "Brand propriu");
+  const industrie = brand?.industrie ?? citireAi?.industrie ?? "business";
+  const produs = brand?.produs_promovat ?? (custom?.produs?.trim() || citireAi?.produs || "");
 
   let platforme: string[];
   let principala: string;
@@ -290,15 +335,21 @@ function construiesteAmprenta(d: {
       `${brand.nume} (${brand.industrie}, ${brand.oras_vechime}) promovează ${brand.produs_promovat}; ` +
       `obiectiv: ${brand.obiectiv}, pe ${brand.platforma_principala}, buget ${brand.buget_eur} €, ${brand.perioada}.`;
   } else {
-    // Un site nu spune bugetul, platforma sau perioada: omul le completează pe ecranul 3.
-    platforme = ["tiktok"];
-    principala = "tiktok";
-    buget = 0;
+    const textCustom = [custom?.produs, custom?.detalii, custom?.brief].filter(Boolean).join(" ");
+    const bugetExtras = extrageBugetDinText(textCustom);
+    principala = textCustom ? extragePlatformaDinText(textCustom) : "tiktok";
+    platforme = [principala];
+    buget = bugetExtras ?? 5000;
     obiectiv = "notorietate";
     cati = { min: 3, max: 5 };
     perioada = "";
-    presupuneri.push("Site-ul nu spune bugetul, platforma, obiectivul sau perioada: sunt valori de pornire, de completat.");
-    rezumat = `${nume}: ${citireAi?.ce_vinde ?? citire?.ce_vinde ?? "brand citit de pe site"}`;
+    if (!custom?.siteCitit && d.urlSite) {
+      presupuneri.push(`Nu am putut descărca pagina ${d.urlSite}; am analizat detaliile introduse de tine.`);
+    }
+    if (!bugetExtras) {
+      presupuneri.push("Nu ai menționat bugetul; am pus 5.000 € ca punct de pornire — îl poți modifica mai sus.");
+    }
+    rezumat = `${nume}: ${citireAi?.ce_vinde ?? citire?.ce_vinde ?? (custom?.detalii?.trim() || "brand analizat")}`;
   }
 
   return {

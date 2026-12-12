@@ -1,10 +1,12 @@
 // Ecranul 4 · top 5 (cel mai important). Primește brandul și rezultatul potrivirii (forma din anexe/18),
 // deci merge la fel pe mock și pe datele reale de la /api/match.
 
+import Link from "next/link";
 import type { CSSProperties } from "react";
 import { Logo } from "@/components/brand/Logo";
 import { Badge, BadgeDateFictive, BadgeGeneratCuAI, Button } from "@/components/ui";
 import { fmtEur, fmtK, fmtNumar } from "@/lib/engine/format";
+import { CREATORI } from "@/lib/engine/sursa-creatori";
 import type { AmprentaBrand, PotrivireCreator, RezultatPotrivire } from "@/lib/types";
 import { CardCreator } from "./CardCreator";
 import { ExclusiPliati } from "./ExclusiPliati";
@@ -22,12 +24,15 @@ export function EcranTop5({ brand, rezultat }: EcranTop5Props) {
   const semnalati = rezultat.semnalati ?? [];
   const live = rezultat.profiluri_live ?? [];
   const toti: PotrivireCreator[] = [...top, ...semnalati];
-  const handle = (id: string) => toti.find((c) => c.creator_id === id)?.handle ?? id;
+  const handle = (id: string) =>
+    toti.find((c) => c.creator_id === id)?.handle ?? CREATORI.find((c) => c.id === id)?.handle ?? id;
 
   return (
     <main className={styles.ecran}>
       <header className={styles.bara}>
-        <Logo inaltime={32} />
+        <Link href="/" aria-label="OVRlap, înapoi la start" style={{ display: "inline-flex" }}>
+          <Logo inaltime={32} />
+        </Link>
         <BadgeDateFictive />
       </header>
 
@@ -51,20 +56,38 @@ export function EcranTop5({ brand, rezultat }: EcranTop5Props) {
       </section>
 
       <section className={styles.sectiune} aria-labelledby="titlu-top">
-        <h2 id="titlu-top" className={styles.titluTop}>
-          Top {top.length} creatori pentru {brand.nume}
-        </h2>
-        <p className={styles.explicatie}>
-          Din <span className="mono">{fmtNumar(rezultat.creatori_analizati)}</span> creatori verificați. Scorul vine din
-          formulă: audiență, valori și ton, performanță, integritate, buget.
-        </p>
-        <ol className={styles.lista}>
-          {top.map((c, i) => (
-            <li key={c.creator_id}>
-              <CardCreator creator={c} brandId={brand.id} loc={i + 1} index={i} cuButonPrincipal={i === 0} />
-            </li>
-          ))}
-        </ol>
+        {top.length > 0 ? (
+          <>
+            <h2 id="titlu-top" className={styles.titluTop}>
+              Top {top.length} creatori pentru {brand.nume}
+            </h2>
+            <p className={styles.explicatie}>
+              Din <span className="mono">{fmtNumar(rezultat.creatori_analizati)}</span> creatori verificați. Scorul vine din
+              formulă: audiență, valori și ton, performanță, integritate, buget.
+            </p>
+            <ol className={styles.lista}>
+              {top.map((c, i) => (
+                <li key={c.creator_id}>
+                  <CardCreator creator={c} brandId={brand.id} loc={i + 1} index={i} cuButonPrincipal={i === 0} />
+                </li>
+              ))}
+            </ol>
+          </>
+        ) : (
+          <div className={styles.gol} role="status">
+            <h2 id="titlu-top" className={styles.titluTop}>
+              Nu am găsit creatori potriviți pentru {brand.nume}
+            </h2>
+            <p className={styles.explicatie}>
+              Amprenta brandului a fost analizată complet, dar niciun creator din baza curentă nu trece toate filtrele (buget,
+              platformă, orașe țintă sau linii roșii). Poți vedea motivul exact la fiecare creator în secțiunea „Excluși” de mai
+              jos sau poți ajusta criteriile.
+            </p>
+            <Link href="/brief" className={styles.linkActiune}>
+              Modifică brief-ul sau criteriile →
+            </Link>
+          </div>
+        )}
       </section>
 
       {semnalati.length > 0 && (
@@ -116,32 +139,36 @@ export function EcranTop5({ brand, rezultat }: EcranTop5Props) {
         <h2 id="titlu-combinatie" className={styles.titluSectiune}>
           Combinația recomandată în buget
         </h2>
-        <div className={styles.combinatieCifre}>
-          <div>
-            <p className={`mono ${styles.eticheta}`}>Cost total</p>
-            <p className={`mono ${styles.cifraMare}`}>
-              {fmtEur(combinatie.total_eur)}{" "}
-              <span className={styles.cifraMica}>din {fmtEur(brand.buget_eur)}</span>
-            </p>
-          </div>
-          <div>
-            <p className={`mono ${styles.eticheta}`}>Vizualizări estimate</p>
-            <p className={`mono ${styles.cifraMare}`}>~{fmtK(combinatie.vizualizari_estimate)}</p>
-          </div>
-          <div>
-            <p className={`mono ${styles.eticheta}`}>Creatori</p>
-            <p className={`mono ${styles.handleuri}`}>{combinatie.creatori.map(handle).join(" · ")}</p>
-          </div>
-        </div>
-        <div className={styles.bugetBara} aria-hidden="true">
-          <span
-            className={styles.bugetUmplere}
-            style={{ "--p": Math.min(1, combinatie.total_eur / Math.max(1, brand.buget_eur)) } as CSSProperties}
-          />
-        </div>
+        {combinatie.creatori.length > 0 && (
+          <>
+            <div className={styles.combinatieCifre}>
+              <div>
+                <p className={`mono ${styles.eticheta}`}>Cost total</p>
+                <p className={`mono ${styles.cifraMare}`}>
+                  {fmtEur(combinatie.total_eur)}{" "}
+                  <span className={styles.cifraMica}>din {fmtEur(brand.buget_eur)}</span>
+                </p>
+              </div>
+              <div>
+                <p className={`mono ${styles.eticheta}`}>Vizualizări estimate</p>
+                <p className={`mono ${styles.cifraMare}`}>~{fmtK(combinatie.vizualizari_estimate)}</p>
+              </div>
+              <div>
+                <p className={`mono ${styles.eticheta}`}>Creatori</p>
+                <p className={`mono ${styles.handleuri}`}>{combinatie.creatori.map(handle).join(" · ")}</p>
+              </div>
+            </div>
+            <div className={styles.bugetBara} aria-hidden="true">
+              <span
+                className={styles.bugetUmplere}
+                style={{ "--p": Math.min(1, combinatie.total_eur / Math.max(1, brand.buget_eur)) } as CSSProperties}
+              />
+            </div>
+          </>
+        )}
         <p className={styles.explicatie}>
           {rezultat.buget_mesaj}
-          {combinatie.include_micro ? " Include un micro-influencer." : ""}
+          {combinatie.include_micro && !rezultat.buget_mesaj.includes("micro-influencer") ? " Include un micro-influencer." : ""}
         </p>
       </section>
     </main>

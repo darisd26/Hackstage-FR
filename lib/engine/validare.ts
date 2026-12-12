@@ -20,7 +20,7 @@ export function valideazaCerere(corp: unknown): RezultatValidare {
   if (typeof a.industrie !== "string") return { ok: false, eroare: "amprenta.industrie lipsește." };
   if (typeof a.platforma_principala !== "string" || a.platforma_principala === "")
     return { ok: false, eroare: "amprenta.platforma_principala lipsește." };
-  if (!esteNumar(a.buget_eur) || a.buget_eur <= 0) return { ok: false, eroare: "amprenta.buget_eur trebuie să fie un număr pozitiv." };
+  if (!esteNumar(a.buget_eur) || a.buget_eur < 0) return { ok: false, eroare: "amprenta.buget_eur trebuie să fie un număr pozitiv sau 0." };
 
   const pt = a.public_tinta;
   if (!esteObiect(pt)) return { ok: false, eroare: "amprenta.public_tinta lipsește." };
