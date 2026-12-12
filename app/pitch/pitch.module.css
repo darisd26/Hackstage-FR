@@ -1,0 +1,164 @@
+/* Slide-urile de pitch. Proiectate pentru 1440 × 900, lizibile la 125–150% zoom. Text minim 24 px, titluri minim 56 px. */
+
+.pagina {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #1e1a40;
+  color: #ffffff;
+  overflow: hidden;
+  z-index: 50;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(40px, 6vw, 120px);
+  padding-bottom: clamp(96px, 12vh, 140px);
+  animation: aparitie 180ms ease-out both;
+}
+
+@keyframes aparitie {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Buclele OVRlap, supradimensionate, cu transparență subtilă (cel mult 0,12). */
+.bucle {
+  position: absolute;
+  right: -8vw;
+  top: 50%;
+  transform: translateY(-50%);
+  width: min(90vw, 110vh);
+  height: auto;
+  opacity: 0.12;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.titlu {
+  font-family: var(--font-titlu), sans-serif;
+  font-weight: 700;
+  font-size: clamp(56px, 6.4vw, 120px);
+  line-height: 1.05;
+  color: #ffffff;
+  margin: 0;
+  max-width: 26em;
+}
+
+.text {
+  font-family: var(--font-text), sans-serif;
+  font-size: clamp(24px, 2.4vw, 40px);
+  line-height: 1.4;
+  color: #ffffff;
+  margin: clamp(24px, 4vh, 48px) 0 0;
+  max-width: 34em;
+}
+
+.lista {
+  list-style: none;
+  padding: 0;
+  margin: clamp(24px, 4vh, 48px) 0 0;
+  display: grid;
+  gap: 12px;
+  font-family: var(--font-text), sans-serif;
+  font-size: clamp(24px, 2.4vw, 40px);
+  line-height: 1.4;
+}
+
+.lista li::before {
+  content: "— ";
+}
+
+.sursa {
+  font-family: var(--font-mono), monospace;
+  font-size: 24px;
+  color: rgba(255, 255, 255, 0.7);
+  margin: clamp(24px, 4vh, 48px) 0 0;
+}
+
+/* Portocaliul doar pentru o cifră sau un cuvânt-cheie pe slide. */
+.cifra,
+.cuvantCheie {
+  color: var(--portocaliu, #f35b04);
+}
+
+.cuvantCheie {
+  font-style: normal;
+}
+
+.logo {
+  margin-bottom: clamp(32px, 6vh, 72px);
+  line-height: 0;
+}
+
+.adresa {
+  font-family: var(--font-titlu), sans-serif;
+  font-weight: 700;
+  font-size: clamp(48px, 6vw, 110px);
+  line-height: 1.1;
+  color: #ffffff;
+  margin: clamp(32px, 6vh, 72px) 0 0;
+  word-break: break-all;
+}
+
+/* Navigarea: discretă, în partea de jos. */
+.comenzi {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: clamp(16px, 3vh, 40px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  z-index: 2;
+}
+
+.buton {
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: transparent;
+  color: #ffffff;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.buton:hover:not(:disabled) {
+  border-color: rgba(255, 255, 255, 0.7);
+}
+
+.buton:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.buton:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.contor {
+  font-family: var(--font-mono), monospace;
+  font-size: 24px;
+  color: rgba(255, 255, 255, 0.6);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slide {
+    animation: none;
+  }
+}
