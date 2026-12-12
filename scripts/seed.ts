@@ -1,0 +1,73 @@
+// Seed idempotent pentru branduri și creatori.
+// Listele sunt goale: se umplu la Pasul 3, din data/ (c01–c30 fixe, c31–c35 live).
+import dotenv from "dotenv";
+import { sql } from "drizzle-orm";
+import { drizzle } from "drizzle-orm/node-postgres";
+import { Pool } from "pg";
+import { branduri, creatori, type BrandNou, type CreatorNou } from "../lib/db/schema";
+
+dotenv.config({ path: ".env.local" });
+dotenv.config({ path: ".env" });
+
+// Se umplu la Pasul 3, din data/. Nu se inventează date aici.
+const BRANDURI: BrandNou[] = [];
+const CREATORI: CreatorNou[] = [];
+
+async function main() {
+  const url = process.env.DATABASE_URL;
+  if (!url) {
+    console.error("DATABASE_URL lipsește. Pune-l în .env.local sau în .env și rulează din nou.");
+    process.exit(1);
+  }
+
+  const pool = new Pool({ connectionString: url, max: 2 });
+  const db = drizzle(pool);
+
+  try {
+    let brandScrise = 0;
+    let creatoriScrisi = 0;
+
+    if (BRANDURI.length > 0) {
+      const rez = await db
+        .insert(branduri)
+        .values(BRANDURI)
+        .onConflictDoUpdate({
+          target: branduri.id,
+          set: {
+            nume: sql`excluded.nume`,
+            date: sql`excluded.date`,
+            actualizat_la: sql`now()`,
+          },
+        })
+        .returning({ id: branduri.id });
+      brandScrise = rez.length;
+    }
+
+    if (CREATORI.length > 0) {
+      const rez = await db
+        .insert(creatori)
+        .values(CREATORI)
+        .onConflictDoUpdate({
+          target: creatori.id,
+          set: {
+            handle: sql`excluded.handle`,
+            nisa: sql`excluded.nisa`,
+            live: sql`excluded.live`,
+            date: sql`excluded.date`,
+            actualizat_la: sql`now()`,
+          },
+        })
+        .returning({ id: creatori.id });
+      creatoriScrisi = rez.length;
+    }
+
+    console.log(`Seed gata: ${brandScrise} branduri, ${creatoriScrisi} creatori scriși.`);
+  } finally {
+    await pool.end();
+  }
+}
+
+main().catch((err) => {
+  console.error("Seed eșuat:", err instanceof Error ? err.message : err);
+  process.exit(1);
+});
