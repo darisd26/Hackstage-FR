@@ -11,6 +11,7 @@ import { useState } from "react";
 import { Logo } from "@/components/brand/Logo";
 import { BadgeDateFictive, Button } from "@/components/ui";
 import { salveazaBriefCustom } from "@/lib/amprenta/sesiune";
+import { OptiuniDemo } from "./OptiuniDemo";
 import styles from "./intrare.module.css";
 
 export interface ExempluBrief {
@@ -65,7 +66,7 @@ export function EcranBrief({ exemple, initial }: EcranBriefProps) {
     const d = detalii.trim() || undefined;
     const b = brief.trim() || undefined;
     if (!url && !p && !d && !b) {
-      setEroare("Introdu adresa unui site, detalii despre firmă sau alege un exemplu de mai sus.");
+      setEroare("Introdu adresa unui site, detalii despre firmă sau alege un brand din „Opțiuni demo”.");
       return;
     }
     if (url && !url.startsWith("/")) {
@@ -104,15 +105,6 @@ export function EcranBrief({ exemple, initial }: EcranBriefProps) {
           Lipești site-ul și scrii brief-ul în cuvintele tale. AI-ul citește tot și face amprenta brandului; pe ea o compară
           formula cu creatorii.
         </p>
-      </div>
-
-      <p className={`mono ${styles.eticheta}`}>Exemple rapide</p>
-      <div className={styles.chipuri} role="group" aria-label="Exemple rapide">
-        {exemple.map((e) => (
-          <button key={e.id} type="button" className={styles.chip} aria-pressed={ales === e.id} onClick={() => alege(e)}>
-            {e.nume}
-          </button>
-        ))}
       </div>
 
       <form
@@ -184,6 +176,17 @@ export function EcranBrief({ exemple, initial }: EcranBriefProps) {
           </Button>
         </div>
       </form>
+
+      <OptiuniDemo
+        titlu="Branduri demo"
+        explicatie="Opt branduri fictive, fiecare cu site-ul și brief-ul lui. Alege unul și completăm formularul."
+        optiuni={exemple.map((e) => ({ id: e.id, titlu: e.nume, detalii: e.produs }))}
+        ales={ales}
+        laAlegere={(id) => {
+          const e = exemple.find((x) => x.id === id);
+          if (e) alege(e);
+        }}
+      />
     </main>
   );
 }

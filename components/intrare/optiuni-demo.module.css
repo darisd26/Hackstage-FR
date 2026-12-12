@@ -1,0 +1,29 @@
+/* Butonul fix „Opțiuni demo” (/brief, /creator). Culoarea vine din varianta „principal” (portocaliul designului). */
+
+.flotant {
+  position: fixed;
+  right: var(--sp-5);
+  bottom: var(--sp-5);
+  z-index: 50;
+}
+
+.spatiu {
+  height: 88px;
+}
+
+.optiune {
+  width: 100%;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.optiune[aria-pressed="true"] {
+  border-color: var(--portocaliu);
+}
+
+@media print {
+  .flotant {
+    display: none;
+  }
+}

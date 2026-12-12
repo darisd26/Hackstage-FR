@@ -1,12 +1,13 @@
 "use client";
 
 // Ecranul creatorului: formularul, analiza live (aceiași 6 pași ca în camera de control) și brandurile potrivite.
-// Singurul buton portocaliu e „Analizează” din AnalizaCreator; „Caută profilul” rămâne secundar.
+// Butoane portocalii: „Analizează” (AnalizaCreator) și „Opțiuni demo” (fix în colț, cerut explicit); „Caută profilul” rămâne secundar.
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useState } from "react";
 import { Logo } from "@/components/brand/Logo";
 import { AnalizaCreator } from "@/components/control/AnalizaCreator";
+import { OptiuniDemo } from "@/components/intrare/OptiuniDemo";
 import { BadgeDateFictive, BadgeGeneratCuAI, Button, Card, RiskLight, ScoreRing } from "@/components/ui";
 import styles from "@/components/intrare/intrare.module.css";
 import type { RezultatCreator } from "@/lib/creator/branduri-creator";
@@ -118,7 +119,7 @@ export function EcranCreator({
     if (!acord) return setEroare("Bifează acordul pentru analiză.");
     const gasit = profiluri.find((p) => scrise.includes(normal(p.handle)));
     if (!gasit) {
-      return setEroare("În demo putem analiza doar profilurile fictive de mai jos. În produs îți conectezi contul.");
+      return setEroare("În demo putem analiza doar profilurile fictive din „Opțiuni demo”. În produs îți conectezi contul.");
     }
     const q = new URLSearchParams({ id: gasit.id });
     const suma = Number(onorariu.replace(/\./g, "").replace(",", "."));
@@ -146,15 +147,6 @@ export function EcranCreator({
           Scrii cine ești, handle-urile tale, ce nu promovezi și cât ceri pe clip. AI-ul îți citește profilul o singură dată, apoi
           formula te compară cu fiecare brand, la fel cum te vede brandul.
         </p>
-      </div>
-
-      <p className={`mono ${styles.eticheta}`}>Profiluri fictive pentru demo</p>
-      <div className={styles.chipuri} role="group" aria-label="Profiluri fictive pentru demo">
-        {profiluri.map((p) => (
-          <button key={p.id} type="button" className={styles.chip} aria-pressed={selectat === p.id} onClick={() => alegeExemplu(p)}>
-            {p.handle}
-          </button>
-        ))}
       </div>
 
       <form
@@ -282,6 +274,21 @@ export function EcranCreator({
       ) : null}
 
       {ales && analiza ? <Branduri analiza={analiza} /> : null}
+
+      <OptiuniDemo
+        titlu="Profiluri demo"
+        explicatie="Cinci creatori fictivi, analizați live. Alege unul și completăm formularul."
+        optiuni={profiluri.map((p) => ({
+          id: p.id,
+          titlu: p.handle,
+          detalii: `${p.nume} · ${ETICHETE_NISA[p.nisa]} · ${p.oras}`,
+        }))}
+        ales={selectat}
+        laAlegere={(id) => {
+          const p = profiluri.find((x) => x.id === id);
+          if (p) alegeExemplu(p);
+        }}
+      />
     </main>
   );
 }
