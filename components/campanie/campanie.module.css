@@ -70,8 +70,10 @@
 
 .titlu {
   margin: 0;
-  font-size: var(--text-2xl);
-  line-height: 1.1;
+  font-size: clamp(36px, 3.6vw, 54px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.04;
   color: var(--indigo-inchis);
   overflow-wrap: anywhere;
 }
@@ -321,7 +323,8 @@
   align-items: flex-start;
   max-width: 640px;
   padding: var(--sp-5);
-  border: 1px solid var(--linie);
+  border: 1px solid rgba(30, 26, 64, 0.08);
+  box-shadow: var(--muchie-lumina), var(--umbra-card);
   border-left: 4px solid var(--risc-rosu);
   border-radius: var(--raza-card);
   background: var(--alb-pur);

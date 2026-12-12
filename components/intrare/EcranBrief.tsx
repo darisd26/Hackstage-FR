@@ -90,7 +90,7 @@ export function EcranBrief({ exemple, initial }: EcranBriefProps) {
 
   return (
     <main className={styles.ecran}>
-      <header className={styles.bara}>
+      <header className={`${styles.bara} bara-plutitoare`}>
         <Link href="/" aria-label="OVRlap, înapoi la start">
           <Logo inaltime={32} />
         </Link>
@@ -165,7 +165,7 @@ export function EcranBrief({ exemple, initial }: EcranBriefProps) {
           <textarea
             id="brief"
             className={styles.textarea}
-            placeholder="Pe cine vrei să atingi, ce ton, ce nu vrei să apară, pe ce platformă, ce buget."
+            placeholder="Pe cine vrei să atingi, ce ton, ce nu vrei să apară, pe ce rețele (una sau mai multe), ce buget."
             value={brief}
             onChange={(e) => setBrief(e.target.value)}
           />

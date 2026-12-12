@@ -1,32 +1,27 @@
-// Pagina „nu există” în stilul aplicației. Cea implicită din Next pune fundal negru pe sistemele cu temă întunecată,
-// iar textul nostru indigo devenea ilizibil (inclusiv la /campanie cu un creator necunoscut).
+// Pagina „nu există” în stilul aplicației, cu emblema 3D: cele două bucle care nu și-au găsit potrivirea.
+// (Cea implicită din Next pune fundal negru pe sistemele cu temă întunecată și textul nostru devenea ilizibil.)
 
 import Link from "next/link";
+import { Emblema3D } from "@/components/efecte/Emblema3D";
 import { Logo } from "@/components/brand/Logo";
+import styles from "./not-found.module.css";
 
 export const metadata = { title: "Pagina nu există · OVRlap" };
 
 export default function NuExista() {
   return (
-    <main
-      style={{
-        minHeight: "100vh",
-        display: "flex",
-        flexDirection: "column",
-        alignItems: "center",
-        justifyContent: "center",
-        gap: "var(--sp-5)",
-        padding: "var(--sp-6)",
-        textAlign: "center",
-      }}
-    >
-      <Logo inaltime={40} />
-      <h1 style={{ margin: 0, fontFamily: "var(--font-titlu)", color: "var(--indigo-inchis)" }}>Pagina nu există</h1>
-      <p style={{ margin: 0, color: "var(--text-secundar)", fontSize: "var(--text-base)" }}>
-        Brandul sau creatorul căutat nu e în datele demo-ului.
-      </p>
-      <Link href="/potrivire" style={{ color: "var(--indigo)", fontSize: "var(--text-base)" }}>
-        Înapoi la top 5
+    <main className={styles.pagina}>
+      <Link href="/" aria-label="OVRlap, înapoi la start" className={styles.logo}>
+        <Logo peInchis inaltime={32} />
+      </Link>
+      <div className={styles.scena}>
+        <Emblema3D etichete={false} />
+      </div>
+      <p className={`mono ${styles.cod}`}>404</p>
+      <h1 className={styles.titlu}>Pagina nu există</h1>
+      <p className={styles.text}>Brandul sau creatorul căutat nu e în datele demo-ului.</p>
+      <Link href="/potrivire" className={styles.link}>
+        Înapoi la top 5 <span aria-hidden="true">→</span>
       </Link>
     </main>
   );

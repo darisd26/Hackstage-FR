@@ -29,7 +29,7 @@ export function EcranTop5({ brand, rezultat }: EcranTop5Props) {
 
   return (
     <main className={styles.ecran}>
-      <header className={styles.bara}>
+      <header className={`${styles.bara} bara-plutitoare`}>
         <Link href="/" aria-label="OVRlap, înapoi la start" style={{ display: "inline-flex" }}>
           <Logo inaltime={32} />
         </Link>
@@ -41,7 +41,11 @@ export function EcranTop5({ brand, rezultat }: EcranTop5Props) {
           <p className={`mono ${styles.eticheta}`}>Brandul</p>
           <h1 className={styles.titluBrand}>{brand.nume}</h1>
           <p className={styles.metaBrand}>
-            {brand.produs} · {PLATFORME[brand.platforma_principala] ?? brand.platforma_principala} · buget{" "}
+            {brand.produs} ·{" "}
+            {(brand.platforme.length ? brand.platforme : [brand.platforma_principala])
+              .map((p) => PLATFORME[p] ?? p)
+              .join(" + ")}{" "}
+            · buget{" "}
             <span className="mono">{fmtEur(brand.buget_eur)}</span> · {brand.public_tinta.orase.join(", ")}
           </p>
         </div>

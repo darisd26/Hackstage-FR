@@ -37,7 +37,7 @@ export function CardCreator({ creator: c, brandId, loc, index, cuButonPrincipal 
 
   return (
     <article className={styles.aparitie} style={{ "--i": index } as CSSProperties} aria-label={`${c.nume_afisat}, scor ${c.scor}`}>
-      <Card className={styles.card}>
+      <Card className={`${styles.card} card-3d`} data-inclinare="2.5">
         <div className={styles.coloanaScor}>
           {loc !== null && <span className={`mono ${styles.loc}`}>{String(loc).padStart(2, "0")}</span>}
           <ScoreRing scor={c.scor} marime={136} />
@@ -125,7 +125,7 @@ export function CardCreator({ creator: c, brandId, loc, index, cuButonPrincipal 
           </dl>
 
           <div className={styles.actiuni}>
-            {cuButonPrincipal && <ButonConcept brandId={brandId} creatorId={c.creator_id} />}
+            {cuButonPrincipal && <ButonConcept brandId={brandId} creatorId={c.creator_id} retea={c.platforma} />}
             <ButonDetalii creator={c} brandId={brandId} />
           </div>
         </aside>

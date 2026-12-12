@@ -16,7 +16,7 @@ import type {
   Valoare,
 } from "@/lib/types";
 import { citestePagina } from "./citire";
-import { extrageBugetDinText, extragePlatformaDinText } from "./local";
+import { extrageBugetDinText, extragePlatformeDinText } from "./local";
 import {
   citireSite,
   modelRapid,
@@ -337,8 +337,9 @@ export function construiesteAmprenta(d: {
   } else {
     const textCustom = [custom?.produs, custom?.detalii, custom?.brief].filter(Boolean).join(" ");
     const bugetExtras = extrageBugetDinText(textCustom);
-    principala = textCustom ? extragePlatformaDinText(textCustom) : "tiktok";
-    platforme = [principala];
+    const dinText = extragePlatformeDinText(textCustom);
+    platforme = dinText.length ? dinText : ["tiktok"];
+    principala = platforme[0]!;
     buget = bugetExtras ?? 5000;
     obiectiv = "notorietate";
     cati = { min: 3, max: 5 };
