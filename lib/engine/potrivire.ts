@@ -28,7 +28,9 @@ import { calculeazaScor } from "./score";
 
 export const TOP_MAX = 5;
 
-interface Scorat {
+export interface Scorat {
+  /** rezultatul complet al formulei (componente, detalii, S) */
+  rezultat: ReturnType<typeof calculeazaScor>;
   card: PotrivireCreator;
   scor_exact: number;
   urmaritori: number;
@@ -38,7 +40,8 @@ interface Scorat {
 
 const rotunjeste = (x: number, zecimale: number) => Math.round(x * 10 ** zecimale) / 10 ** zecimale;
 
-function scoreaza(brand: AmprentaBrand, c: CreatorMotor, azi: string): Scorat {
+/** Cardul unui creator pentru un brand, fără filtre. Îl folosesc și top 5, și panoul de detaliu (aceeași formulă). */
+export function scoreaza(brand: AmprentaBrand, c: CreatorMotor, azi: string): Scorat {
   const reper = REPERE[c.nisa];
   const { intrari, gri, competitor } = adaptareCreator(brand, c, azi);
   const scor = calculeazaScor(adaptareBrand(brand), intrari, reper);
@@ -80,6 +83,7 @@ function scoreaza(brand: AmprentaBrand, c: CreatorMotor, azi: string): Scorat {
     avertismente: avertismenteCuText(ctx),
   };
   return {
+    rezultat: scor,
     card,
     scor_exact: scor.scor_exact,
     urmaritori: c.urmaritori,

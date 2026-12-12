@@ -1,0 +1,51 @@
+// POST /api/campaign { brand_id, creator_id } -> ConceptCampanie (P4, ecranul 6).
+// Întâi cache-ul (perechile din demo), apoi AI live. Clientul Anthropic se creează doar aici, din ANTHROPIC_API_KEY.
+import Anthropic from "@anthropic-ai/sdk";
+import { brandDupaId } from "@/data/branduri";
+import { conceptDinCache, obtineConcept } from "@/lib/campanie/cache";
+import { creatorDupaId, EroareCampanie, type ClientCampanie } from "@/lib/campanie/genereaza";
+
+export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
+
+function json(status: number, corp: unknown) {
+  return Response.json(corp, { status });
+}
+
+export async function POST(req: Request) {
+  let corp: { brand_id?: unknown; creator_id?: unknown };
+  try {
+    corp = await req.json();
+  } catch {
+    return json(400, { eroare: "cerere_invalida", mesaj: "Trimite JSON cu brand_id și creator_id." });
+  }
+  const brand_id = typeof corp?.brand_id === "string" ? corp.brand_id : "";
+  const creator_id = typeof corp?.creator_id === "string" ? corp.creator_id : "";
+  if (!brand_id || !creator_id) {
+    return json(400, { eroare: "cerere_invalida", mesaj: "Trimite brand_id și creator_id." });
+  }
+  if (!brandDupaId(brand_id)) return json(404, { eroare: "brand_necunoscut", mesaj: "Brand necunoscut." });
+  if (!creatorDupaId(creator_id)) return json(404, { eroare: "creator_necunoscut", mesaj: "Creator necunoscut." });
+
+  const cache = conceptDinCache(brand_id, creator_id);
+  if (cache) return json(200, cache);
+
+  const cheie = process.env.ANTHROPIC_API_KEY;
+  if (!cheie) {
+    return json(503, {
+      eroare: "ai_neconfigurat",
+      mesaj: "Lipsește ANTHROPIC_API_KEY pe server; conceptul nu se poate genera pentru această pereche.",
+    });
+  }
+  const client = new Anthropic({ apiKey: cheie }) as unknown as ClientCampanie;
+  try {
+    const r = await obtineConcept({ brand_id, creator_id, client });
+    return json(200, r);
+  } catch (e) {
+    if (e instanceof EroareCampanie) {
+      const status = e.cod === "ai_esuat" ? 502 : 404;
+      return json(status, { eroare: e.cod, mesaj: e.message });
+    }
+    return json(500, { eroare: "eroare_interna", mesaj: "Conceptul nu s-a putut genera." });
+  }
+}

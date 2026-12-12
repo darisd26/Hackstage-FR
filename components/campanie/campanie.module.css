@@ -1,0 +1,385 @@
+/* Ecranul 6 · conceptul de campanie. Desenat pentru 1440 × 900 (proiector); încape și pe 375 px. Text minim 16 px. */
+
+.ecran {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: var(--sp-5) var(--sp-5) var(--sp-8);
+  font-size: var(--text-base);
+}
+
+.bara {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--sp-5);
+}
+
+.inapoi,
+.legaturaFantoma {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: 44px;
+  color: var(--indigo);
+  font-size: var(--text-base);
+  text-decoration: none;
+  transition: color var(--durata-hover) var(--ease-out);
+}
+
+.inapoi:hover,
+.legaturaFantoma:hover {
+  color: var(--indigo-inchis);
+  text-decoration: underline;
+}
+
+.inapoi:focus-visible,
+.legaturaFantoma:focus-visible {
+  outline: 2px solid var(--indigo);
+  outline-offset: 3px;
+  border-radius: var(--raza-badge);
+}
+
+.eticheta {
+  margin: 0;
+  font-size: var(--text-base);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-secundar);
+}
+
+/* ---------- antet ---------- */
+.antet {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-5);
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: var(--sp-3) 0 var(--sp-5);
+  border-bottom: 1px solid var(--linie);
+  margin-bottom: var(--sp-6);
+}
+
+.antetText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+
+.titlu {
+  margin: 0;
+  font-size: var(--text-2xl);
+  line-height: 1.1;
+  color: var(--indigo-inchis);
+  overflow-wrap: anywhere;
+}
+
+.x {
+  color: var(--text-secundar);
+  font-weight: 400;
+}
+
+.meta {
+  margin: 0;
+  color: var(--text-secundar);
+  max-width: 62ch;
+}
+
+.randBadge {
+  display: flex;
+  gap: var(--sp-2);
+  margin-top: var(--sp-1);
+}
+
+.actiune {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--sp-2);
+}
+
+.stareCopiere {
+  margin: 0;
+  min-height: 1.4em;
+  max-width: 32ch;
+  text-align: right;
+  color: var(--text-secundar);
+}
+
+/* ---------- lista de concepte ---------- */
+.sectiune {
+  margin-bottom: var(--sp-6);
+}
+
+.lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+}
+
+/* Fade la intrare: 180 ms, 40 ms între blocuri. Doar opacitate. */
+.aparitie {
+  animation: apare var(--durata-ecran) var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * var(--pas-carduri));
+}
+
+@keyframes apare {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.concept {
+  padding: var(--sp-6);
+}
+
+.conceptGrila {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--sp-6);
+  align-items: start;
+}
+
+.conceptStanga,
+.conceptDreapta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  min-width: 0;
+}
+
+.titluConcept {
+  margin: 0;
+  font-size: var(--text-xl);
+  line-height: 1.2;
+  color: var(--indigo-inchis);
+}
+
+/* hook-ul de 2 secunde: scos în evidență */
+.hook {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-4) var(--sp-5);
+  background: var(--indigo-deschis);
+  border-left: 4px solid var(--indigo);
+  border-radius: 0 var(--raza-card) var(--raza-card) 0;
+}
+
+.hookText {
+  margin: 0;
+  font-family: var(--font-titlu);
+  font-size: var(--text-lg);
+  line-height: 1.35;
+  font-weight: 600;
+  color: var(--indigo-inchis);
+}
+
+.detalii {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.detalii dt {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-secundar);
+}
+
+.detalii dd {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.hashtaguri {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.hashtag {
+  padding: 2px var(--sp-3);
+  border: 1px solid var(--linie);
+  border-radius: var(--raza-pastila);
+  color: var(--indigo);
+}
+
+.cadre {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.cadru {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr);
+  gap: var(--sp-3);
+  align-items: start;
+  line-height: 1.5;
+}
+
+.numarCadru {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--indigo);
+  color: var(--alb-pur);
+  font-size: var(--text-base);
+}
+
+.doarCititor {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.deCe {
+  padding-top: var(--sp-4);
+  border-top: 1px solid var(--linie);
+}
+
+.deCe p {
+  margin: var(--sp-1) 0 0;
+  line-height: 1.5;
+}
+
+/* ---------- când să postezi + KPI ---------- */
+.final {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--sp-5);
+}
+
+.cardFinal p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.titluFinal {
+  margin: 0 0 var(--sp-3);
+  font-size: var(--text-lg);
+  color: var(--indigo-inchis);
+}
+
+.kpi {
+  margin: 0;
+  padding-left: var(--sp-5);
+  line-height: 1.6;
+}
+
+/* ---------- stări ---------- */
+.stareText {
+  margin: 0 0 var(--sp-4);
+  font-size: var(--text-lg);
+  color: var(--indigo-inchis);
+}
+
+.lent {
+  margin-top: calc(var(--sp-2) * -1);
+  font-size: var(--text-base);
+  color: var(--text-secundar);
+}
+
+.schelet {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  padding: var(--sp-6);
+  min-height: 220px;
+}
+
+.barSchelet {
+  height: 20px;
+  border-radius: var(--raza-badge);
+  background: var(--indigo-deschis);
+}
+
+.eroare {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  align-items: flex-start;
+  max-width: 640px;
+  padding: var(--sp-5);
+  border: 1px solid var(--linie);
+  border-left: 4px solid var(--risc-rosu);
+  border-radius: var(--raza-card);
+  background: var(--alb-pur);
+}
+
+.eroare p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.titluEroare {
+  margin: 0;
+  font-size: var(--text-lg);
+  color: var(--indigo-inchis);
+}
+
+.randButoane {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+  align-items: center;
+  margin-top: var(--sp-2);
+}
+
+/* ---------- ecrane înguste ---------- */
+@media (max-width: 900px) {
+  .conceptGrila,
+  .final {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .actiune {
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .stareCopiere {
+    text-align: left;
+  }
+}
+
+@media (max-width: 600px) {
+  .ecran {
+    padding: var(--sp-4) var(--sp-4) var(--sp-7);
+  }
+
+  .titlu {
+    font-size: var(--text-xl);
+  }
+
+  .concept,
+  .schelet {
+    padding: var(--sp-4);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aparitie {
+    animation: none;
+  }
+}

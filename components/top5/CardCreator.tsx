@@ -2,9 +2,11 @@
 // predicția cu interval, costul și valorile comune. Datele vin gata calculate de motor (RezultatPotrivire).
 
 import type { CSSProperties } from "react";
-import { Badge, Button, Card, RiskLight, ScoreBar, ScoreRing } from "@/components/ui";
+import { ButonDetalii } from "@/components/detaliu/ButonDetalii";
+import { Badge, Card, RiskLight, ScoreBar, ScoreRing } from "@/components/ui";
 import { fmtEur, fmtK, fmtNumar, fmtNumarFix, fmtProcent } from "@/lib/engine/format";
 import type { PotrivireCreator } from "@/lib/types";
+import { ButonConcept } from "./ButonConcept";
 import styles from "./top5.module.css";
 
 const COMPONENTE = [
@@ -19,6 +21,8 @@ const PLATFORME: Record<string, string> = { tiktok: "TikTok", instagram: "Instag
 
 export interface CardCreatorProps {
   creator: PotrivireCreator;
+  /** brandul pentru care s-a calculat potrivirea (detaliul și conceptul se cer pe pereche) */
+  brandId: string;
   /** locul în listă (1 = primul); null la semnalați */
   loc: number | null;
   /** ordinea de apariție pe ecran (cardurile apar la 40 ms unul de altul) */
@@ -27,7 +31,7 @@ export interface CardCreatorProps {
   cuButonPrincipal?: boolean;
 }
 
-export function CardCreator({ creator: c, loc, index, cuButonPrincipal = false }: CardCreatorProps) {
+export function CardCreator({ creator: c, brandId, loc, index, cuButonPrincipal = false }: CardCreatorProps) {
   const p = c.predictie;
   const platforma = PLATFORME[c.platforma] ?? c.platforma;
 
@@ -121,8 +125,8 @@ export function CardCreator({ creator: c, loc, index, cuButonPrincipal = false }
           </dl>
 
           <div className={styles.actiuni}>
-            {cuButonPrincipal && <Button varianta="principal">Fă conceptul de campanie</Button>}
-            <Button varianta="fantoma">Vezi detaliile</Button>
+            {cuButonPrincipal && <ButonConcept brandId={brandId} creatorId={c.creator_id} />}
+            <ButonDetalii creator={c} brandId={brandId} />
           </div>
         </aside>
       </Card>

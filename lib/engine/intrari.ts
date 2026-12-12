@@ -4,7 +4,7 @@
 //
 // Convenții ca în anexe/18: procente 0–100, bani în euro întregi, null = necunoscut (niciodată 0 în loc de necunoscut).
 
-import type { DistributieVarsta, SubiectSensibil, Ton, Valoare } from "@/lib/types";
+import type { DistributieVarsta, Motivator, SubiectSensibil, Ton, Valoare } from "@/lib/types";
 import type { Nisa } from "./reper";
 
 export interface CampanieAnterioara {
@@ -90,6 +90,19 @@ export interface CreatorMotor {
   /** true pentru c31–c35 (profilurile analizate live) */
   live: boolean;
   amprenta: AmprentaCreator | null;
+
+  // Câmpuri OPȚIONALE din raportul AI al creatorului (P7), încă absente din fixture. Le folosește doar panoul de
+  // detaliu (lib/engine/detaliu.ts); scorul nu depinde de ele. Lipsă = secțiunea respectivă se ascunde.
+  /** biografia scurtă a creatorului */
+  bio?: string;
+  /** agenția care îl reprezintă */
+  agentie?: string;
+  /** ce îl mișcă pe public, 0–1 pe fiecare motivator */
+  motivatori?: Record<Motivator, number>;
+  /** fișa pe categorii (nota și motivul fiecăreia) */
+  fisa?: { categorie: number; nume: string; nota: number; motiv: string }[];
+  /** tipul și nota hook-ului, pe id-ul clipului */
+  hook_pe_clip?: Record<string, { tip: string; nota: number }>;
 }
 
 export interface OptiuniPotrivire {

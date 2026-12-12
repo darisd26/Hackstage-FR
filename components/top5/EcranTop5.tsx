@@ -61,7 +61,7 @@ export function EcranTop5({ brand, rezultat }: EcranTop5Props) {
         <ol className={styles.lista}>
           {top.map((c, i) => (
             <li key={c.creator_id}>
-              <CardCreator creator={c} loc={i + 1} index={i} cuButonPrincipal={i === 0} />
+              <CardCreator creator={c} brandId={brand.id} loc={i + 1} index={i} cuButonPrincipal={i === 0} />
             </li>
           ))}
         </ol>
@@ -77,7 +77,7 @@ export function EcranTop5({ brand, rezultat }: EcranTop5Props) {
           <ol className={styles.lista}>
             {semnalati.map((c, i) => (
               <li key={c.creator_id}>
-                <CardCreator creator={c} loc={null} index={top.length + i} />
+                <CardCreator creator={c} brandId={brand.id} loc={null} index={top.length + i} />
               </li>
             ))}
           </ol>
