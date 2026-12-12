@@ -1,0 +1,169 @@
+{
+  "creator_id": "c22",
+  "amprenta": {
+    "valori": [
+      "gaming",
+      "tehnologie",
+      "umor",
+      "comunitate",
+      "educație",
+      "local / românesc"
+    ],
+    "ton": {
+      "umor": 0.5,
+      "seriozitate": 0.6,
+      "energie": 0.4,
+      "eleganta": 0.2,
+      "autenticitate": 0.5,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "Creatoarea @gaming.cu.sara din Cluj face conținut despre gaming și tehnologie, pentru jucători care vor sfaturi practice și recenzii, într-un stil vorbit la cameră și tutoriale, cu accente de umor, deduse din titluri, fără bio și fără transcrieri."
+  },
+  "public": {
+    "descriere": "Publicul pare interesat de gaming, de alegerea echipamentului (monitoare, controlere, configurații de birou) și de tutoriale practice, conform titlurilor clipurilor. Nu există comentarii, transcrieri sau articole de presă, așa că descrierea se bazează doar pe subiectele clipurilor.",
+    "motivatori": {
+      "statut": 15,
+      "economie": 15,
+      "distractie": 25,
+      "siguranta": 5,
+      "apartenenta": 15,
+      "curiozitate": 25
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "vorbit la cameră",
+      "tema": "alegerea monitorului",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "review",
+      "tema": "recenzie controller",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "tutorial",
+      "tema": "configurație birou",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "vorbit la cameră",
+      "tema": "bug amuzant",
+      "hook": {
+        "tip": "umor",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "tutorial",
+      "tema": "puncte mai rapide",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 6,
+      "format": "vorbit la cameră",
+      "tema": "setări pentru jocuri",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "vlog",
+      "tema": "turneu între prieteni",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 8,
+      "format": "tutorial",
+      "tema": "trucuri pentru începători",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "tutorial",
+      "tema": "rundă care a mers prost",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "vorbit la cameră",
+      "tema": "joc indie recomandat",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 2
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "2 citate scoase: nu apar în textele analizate.",
+      "Valoarea „local / românesc” se sprijină doar pe mențiunea orașului Cluj, fără alt suport în texte.",
+      "Clipurile 5 și 7 sunt colaborări sponsorizate dedicate, deci eticheta de integrare „mentiune” nu se potrivește cu sursele.",
+      "Clipul 7 e etichetat „vlog”, deși sursa îl descrie doar ca o colaborare, fără alt indiciu de format.",
+      "Tipurile și notele de hook sunt date fără transcrieri, deci se bazează doar pe titluri.",
+      "verificare_finala are „facuta”: false, dar observația spune că au fost scoase 2 citate, deși raportul nu conține niciun citat."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

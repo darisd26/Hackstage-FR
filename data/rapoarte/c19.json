@@ -1,0 +1,169 @@
+{
+  "creator_id": "c19",
+  "amprenta": {
+    "valori": [
+      "modă",
+      "eleganță",
+      "minimalism",
+      "sustenabilitate",
+      "preț accesibil",
+      "creativitate"
+    ],
+    "ton": {
+      "umor": 0.3,
+      "seriozitate": 0.6,
+      "energie": 0.4,
+      "eleganta": 0.7,
+      "autenticitate": 0.4,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "Creatoare de modă din Timișoara, cu tutoriale și trenduri pe sunet despre sacouri, pantofi, garderobă capsulă și haine second-hand, pentru cei care caută ținute practice și elegante, într-un stil curat și ordonat; bio și comentariile lipsesc, iar un clip este o colaborare sponsorizată cu Vânt Bike."
+  },
+  "public": {
+    "descriere": "Din clipurile de modă și fără comentarii sau presă disponibile, publicul pare format din persoane interesate de a se îmbrăca bine, de tutoriale despre combinarea hainelor și de trenduri pe sunet. Analiza se bazează doar pe titlurile și temele clipurilor.",
+    "motivatori": {
+      "statut": 30,
+      "economie": 20,
+      "distractie": 15,
+      "siguranta": 5,
+      "apartenenta": 15,
+      "curiozitate": 15
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "tutorial",
+      "tema": "purtare sacou",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "trend pe sunet",
+      "tema": "outfit zi de birou",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "tutorial",
+      "tema": "alegere pantofi",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "tutorial",
+      "tema": "ținută interviu",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 5,
+      "format": "tutorial",
+      "tema": "garderobă capsulă",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "tutorial",
+      "tema": "culori combinate",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "trend pe sunet",
+      "tema": "haine second-hand",
+      "hook": {
+        "tip": "poveste",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "trend pe sunet",
+      "tema": "ținută weekend munte",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "tutorial",
+      "tema": "accesorii",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "tutorial",
+      "tema": "ținută nuntă",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "1 citat scos: nu apar în textele analizate.",
+      "Clipul 4 este etichetat «tutorial», deși titlul îl prezintă ca o colaborare sponsorizată cu Vânt Bike, nu ca tutorial.",
+      "Tipurile și notele hook-urilor, precum și scorurile de ton, nu au susținere, fiindcă niciun clip nu are transcriere.",
+      "Valorile «creativitate» și «preț accesibil» nu se susțin în titlurile clipurilor, iar «sustenabilitate» se sprijină doar pe un singur clip despre haine second-hand.",
+      "Lista de subiecte este goală, deși rezumatul enumeră subiecte concrete (sacouri, pantofi, garderobă capsulă, haine second-hand).",
+      "Observația despre un citat scos nu are acoperire, pentru că sursele nu conțin comentarii, presă sau transcrieri din care să provină vreun citat."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

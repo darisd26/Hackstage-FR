@@ -1,0 +1,169 @@
+{
+  "creator_id": "c25",
+  "amprenta": {
+    "valori": [
+      "gaming",
+      "educație",
+      "tehnologie",
+      "umor",
+      "comunitate",
+      "autenticitate"
+    ],
+    "ton": {
+      "umor": 0.5,
+      "seriozitate": 0.6,
+      "energie": 0.5,
+      "eleganta": 0.1,
+      "autenticitate": 0.6,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "Creator de gaming din București, fără bio și fără transcrieri, care publică mai ales tutoriale practice pentru începători și clipuri vorbite la cameră, într-un stil informal, cu unele colaborări sponsorizate, conform titlurilor."
+  },
+  "public": {
+    "descriere": "Publicul pare să fie format din jucători, mai ales începători, care caută tutoriale practice, trucuri și recomandări de echipament. Analiza se bazează doar pe titlurile clipurilor, fără transcrieri, bio sau comentarii.",
+    "motivatori": {
+      "statut": 14,
+      "economie": 18,
+      "distractie": 20,
+      "siguranta": 4,
+      "apartenenta": 19,
+      "curiozitate": 25
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "tutorial",
+      "tema": "trucuri pentru începători",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "tutorial",
+      "tema": "strângere rapidă puncte",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "review",
+      "tema": "alegerea monitorului",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": "naturala"
+    },
+    {
+      "nr": 4,
+      "format": "tutorial",
+      "tema": "configurația de birou",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "tutorial",
+      "tema": "rundă care a mers prost",
+      "hook": {
+        "tip": "poveste",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "review",
+      "tema": "recenzie controller",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "tutorial",
+      "tema": "cel mai amuzant bug",
+      "hook": {
+        "tip": "umor",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "tutorial",
+      "tema": "setări pentru joc nou",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": "naturala"
+    },
+    {
+      "nr": 9,
+      "format": "vorbit la cameră",
+      "tema": "joc indie recomandat",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "vorbit la cameră",
+      "tema": "turneu între prieteni",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "2 citate scoase: nu apar în textele analizate.",
+      "Rezumatul spune că stilul e „informal”, dar asta nu se poate verifica: lipsesc bio-ul și transcrierile, există doar titlurile.",
+      "Integrarea marcată «naturala» la clipurile 3 și 8 nu se sprijină pe nimic, pentru că niciun clip nu are transcriere.",
+      "Câmpul «subiecte» e gol, deși titlurile arată subiecte clare: tutoriale de joc, echipament, jocuri indie și turnee.",
+      "Valoarea «autenticitate» și nota ei de ton de 0,6 nu au o bază clară în titlurile clipurilor.",
+      "Raportul spune că publicul e „mai ales” format din începători, dar doar titlul clipului 1 vorbește despre începători."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

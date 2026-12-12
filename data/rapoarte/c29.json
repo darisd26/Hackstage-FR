@@ -1,0 +1,168 @@
+{
+  "creator_id": "c29",
+  "amprenta": {
+    "valori": [
+      "mâncare",
+      "gătit acasă",
+      "preț accesibil",
+      "local / românesc",
+      "familie",
+      "autenticitate"
+    ],
+    "ton": {
+      "umor": 0,
+      "seriozitate": 0.6,
+      "energie": 0.3,
+      "eleganta": 0.1,
+      "autenticitate": 0.6,
+      "controversa": 0
+    },
+    "subiecte": [],
+    "rezumat": "@papa.iasi este un creator de food din Iași care face tutoriale și review-uri practice de gătit acasă pentru un public care caută rețete simple și mese accesibile, pe un ton serios și prietenos; tonul este dedus doar din titluri, deoarece lipsesc bio, transcrierile, comentariile și presa."
+  },
+  "public": {
+    "descriere": "Publicul urmărește mai ales tutoriale de gătit și recenzii de mâncare, cu rețete practice, bugete mici și sfaturi pentru ingrediente, probabil persoane care vor să gătească acasă cu mijloace simple. Estimarea se bazează doar pe titlurile clipurilor, pentru că nu există transcrieri, comentarii sau articole de presă.",
+    "motivatori": {
+      "statut": 5,
+      "economie": 35,
+      "distractie": 5,
+      "siguranta": 5,
+      "apartenenta": 10,
+      "curiozitate": 40
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "tutorial",
+      "tema": "ascuțirea cuțitelor",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "tutorial",
+      "tema": "mic dejun săptămânal",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "review",
+      "tema": "cină ieftină pentru patru",
+      "hook": {
+        "tip": "soc",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "tutorial",
+      "tema": "gogoși tradiționale",
+      "hook": {
+        "tip": "poveste",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "review",
+      "tema": "desert fără cuptor",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "tutorial",
+      "tema": "alegerea roșiilor",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "tutorial",
+      "tema": "paste rapide",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "tutorial",
+      "tema": "frigider gol",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "review",
+      "tema": "street food în oraș",
+      "hook": {
+        "tip": "soc",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "tutorial",
+      "tema": "supă de toamnă",
+      "hook": {
+        "tip": "poveste",
+        "nota": 2
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "Rezumatul descrie tonul ca «prietenos», dar nicio sursă nu susține asta, fiindcă există doar titluri, fără bio, transcrieri sau comentarii.",
+      "Notele de ton (seriozitate 0.6, autenticitate 0.6, energie 0.3) nu au susținere în texte, deoarece titlurile nu arată tonul clipurilor.",
+      "Tipurile și notele de hook (de exemplu «soc» la clipurile 3 și 9 sau «poveste» la clipul 10) nu se pot verifica fără transcrieri, iar titlurile nu le susțin.",
+      "Valoarea «familie» se sprijină doar pe «cină pentru patru» și «ca la bunica», ceea ce e prea puțin pentru o valoare afirmată.",
+      "Motivatorul «curiozitate» (40) e pus peste «economie» (35), deși raportul spune că publicul vrea mai ales bugete mici și mijloace simple."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

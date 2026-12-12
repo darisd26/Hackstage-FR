@@ -1,0 +1,195 @@
+{
+  "creator_id": "c09",
+  "amprenta": {
+    "valori": [
+      "umor",
+      "familie",
+      "studenție",
+      "sport",
+      "carieră și bani"
+    ],
+    "ton": {
+      "umor": 0.9,
+      "seriozitate": 0.1,
+      "energie": 0.7,
+      "eleganta": 0.1,
+      "autenticitate": 0.6,
+      "controversa": 0.3
+    },
+    "subiecte": [
+      {
+        "subiect": "pariuri",
+        "citat": "Pariul zilei: sub 2,5 goluri, nu mă contraziceți."
+      }
+    ],
+    "rezumat": "Comedian din Constanța care, din titlurile clipurilor (bio și transcrieri lipsesc), face scenete și glume vorbite la cameră despre studenție, familie, chirie și pariuri sportive, pentru tineri și studenți, într-un stil energic și autoironic."
+  },
+  "public": {
+    "descriere": "Publicul pare să fie interesat de comedie din viața de zi cu zi și de pariuri sportive, judecând după titlurile clipurilor (skituri, monologuri și bilete de pariu). Nu există comentarii sau transcrieri, așa că descrierea se bazează doar pe tematica video-urilor.",
+    "motivatori": {
+      "statut": 8,
+      "economie": 15,
+      "distractie": 45,
+      "siguranta": 5,
+      "apartenenta": 15,
+      "curiozitate": 12
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "vorbit la cameră",
+      "tema": "întâlnire de familie",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "vorbit la cameră",
+      "tema": "biletul zilei",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "vorbit la cameră",
+      "tema": "nopți nedormite",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "vlog",
+      "tema": "job nou",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 5,
+      "format": "vorbit la cameră",
+      "tema": "combinație de weekend",
+      "hook": {
+        "tip": "soc",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "vorbit la cameră",
+      "tema": "banii de chirie",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "vorbit la cameră",
+      "tema": "pariul zilei",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "skit",
+      "tema": "colegul de apartament",
+      "hook": {
+        "tip": "umor",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "skit",
+      "tema": "examen ușor",
+      "hook": {
+        "tip": "umor",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "skit",
+      "tema": "drum cu autobuzul",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [
+    {
+      "tip": "alt_risc",
+      "gravitate": "medie",
+      "text": "Creatorul promovează repetat pariuri sportive (bilete, cote, combinații) fără nicio mențiune de avertizare sau marcaj, ceea ce reprezintă un risc de brand pentru marcile care nu vor asociere cu jocurile de noroc.",
+      "citat": "Biletul de azi, cota 3,20. Cine intră cu mine?",
+      "sursa": "clip:2"
+    },
+    {
+      "tip": "alt_risc",
+      "gravitate": "medie",
+      "text": "Conținut care prezintă pariurile ca pe o strategie câștigătoare, cu un rezultat perfect afirmat, fără context sau avertisment privind riscurile.",
+      "citat": "Am prins combinația de weekend, 5 meciuri din 5.",
+      "sursa": "clip:5"
+    },
+    {
+      "tip": "alt_risc",
+      "gravitate": "medie",
+      "text": "Îndemn direct către audiență de a urma pariul, în ton de siguranță, fără avertisment privind riscurile jocurilor de noroc.",
+      "citat": "Pariul zilei: sub 2,5 goluri, nu mă contraziceți.",
+      "sursa": "clip:7"
+    }
+  ],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "1 citat scos: nu apar în textele analizate.",
+      "Clipurile 2, 5 și 7 sunt etichetate «vorbit la cameră», dar titlurile lor nu indică formatul, spre deosebire de clipurile 1, 3 și 6.",
+      "Clipul 4 este o colaborare sponsorizată de Pâine Bună (#parteneriat), deci eticheta de integrare «mentiune» și formatul «vlog» nu se susțin în titlu.",
+      "Citatul din clipul 7 («nu mă contraziceți») nu conține un îndemn direct de a urma pariul, cum afirmă riscul; un astfel de îndemn apare doar în clipul 2 («Cine intră cu mine?»).",
+      "Riscurile afirmă că lipsește orice avertizare, dar fără transcrieri textele nu permit verificarea acestei absențe.",
+      "Stilul «energic și autoironic» din rezumat și scorurile de ton nu au susținere, deoarece există doar titluri, fără transcrieri sau comentarii."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

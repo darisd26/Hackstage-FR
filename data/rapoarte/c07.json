@@ -1,0 +1,169 @@
+{
+  "creator_id": "c07",
+  "amprenta": {
+    "valori": [
+      "umor",
+      "studenție",
+      "carieră și bani",
+      "familie",
+      "local / românesc",
+      "creativitate"
+    ],
+    "ton": {
+      "umor": 0.9,
+      "seriozitate": 0.1,
+      "energie": 0.7,
+      "eleganta": 0.1,
+      "autenticitate": 0.6,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "Tudor (@tudor.glumeste), comediant din București, face skeciuri și vloguri umoristice despre situații cotidiene relatabile, precum chiria, primul job, întâlnirile de familie și examenele, pentru publicul care se regăsește în aceste momente."
+  },
+  "public": {
+    "descriere": "Publicul pare atras de comedia de zi cu zi, cu scenete și vloguri despre rutina obișnuită, muncă, familie și relații de apartament. Nu există comentarii sau transcrieri, așa că nu se pot trage concluzii mai detaliate despre cine urmărește conținutul.",
+    "motivatori": {
+      "statut": 5,
+      "economie": 5,
+      "distractie": 50,
+      "siguranta": 5,
+      "apartenenta": 20,
+      "curiozitate": 15
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "skit",
+      "tema": "sesiune de noapte",
+      "hook": {
+        "tip": "umor",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "vlog",
+      "tema": "planuri de weekend",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "skit",
+      "tema": "prima zi la job",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "vlog",
+      "tema": "întâlnire de familie",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "skit",
+      "tema": "chirie și glume",
+      "hook": {
+        "tip": "umor",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "vlog",
+      "tema": "drum cu autobuzul",
+      "hook": {
+        "tip": "poveste",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "skit",
+      "tema": "alarma de dimineață",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "vlog",
+      "tema": "mesaje de grup",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "skit",
+      "tema": "colegul de apartament",
+      "hook": {
+        "tip": "umor",
+        "nota": 4
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 10,
+      "format": "skit",
+      "tema": "examen ușor",
+      "hook": {
+        "tip": "umor",
+        "nota": 4
+      },
+      "integrare": "mentiune"
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "2 citate scoase: nu apar în textele analizate.",
+      "Valoarea «creativitate» din amprentă nu are susținere în textele creatorului.",
+      "Lista «subiecte» este goală, deși rezumatul enumeră subiecte concrete (chirie, primul job, familie, examene).",
+      "Tipurile și notele de hook nu se pot susține, pentru că niciun clip nu are transcriere.",
+      "Integrarea «mentiune» la clipurile 9 și 10 nu se susține, pentru că textele arată doar că sunt sponsorizate, fără transcriere.",
+      "Clipurile 9 și 10 sunt etichetate «skit», deși în surse apar ca «Colaborare», fără precizarea formatului."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

@@ -1,0 +1,168 @@
+{
+  "creator_id": "c02",
+  "amprenta": {
+    "valori": [
+      "muzică",
+      "petrecere și festival",
+      "comunitate",
+      "local / românesc",
+      "autenticitate",
+      "creativitate"
+    ],
+    "ton": {
+      "umor": 0.2,
+      "seriozitate": 0.4,
+      "energie": 0.6,
+      "eleganta": 0.1,
+      "autenticitate": 0.6,
+      "controversa": 0
+    },
+    "subiecte": [],
+    "rezumat": "Creatoare de conținut din Cluj, axată pe muzică și festivaluri, care vorbește la cameră și în vlog-uri despre culisele concertelor, trupele locale și pregătirea pentru evenimente, pentru un public interesat de scena muzicală, într-un stil informal și autentic; evaluarea se bazează doar pe titlurile clipurilor, fără bio, transcrieri sau comentarii."
+  },
+  "public": {
+    "descriere": "Publicul pare să fie format din iubitori de muzică și festivaluri care urmăresc culisele concertelor, interviile cu trupe locale și pregătirile pentru evenimente. Concluzia se bazează doar pe titlurile clipurilor, deoarece biografia și comentariile lipsesc.",
+    "motivatori": {
+      "statut": 10,
+      "economie": 8,
+      "distractie": 20,
+      "siguranta": 7,
+      "apartenenta": 25,
+      "curiozitate": 30
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "vorbit la cameră",
+      "tema": "interviu trupă locală",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "vlog",
+      "tema": "culise concert",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "vlog",
+      "tema": "repetiție cu trupa",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 4,
+      "format": "trend pe sunet",
+      "tema": "alegerea melodiilor",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "vorbit la cameră",
+      "tema": "ce iau la festival",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "vlog",
+      "tema": "piesă nouă",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "vorbit la cameră",
+      "tema": "ziua dinaintea spectacolului",
+      "hook": {
+        "tip": "poveste",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "vlog",
+      "tema": "seară concert club",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "trend pe sunet",
+      "tema": "playlist drum festival",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "vlog",
+      "tema": "sunetul mixerului vechi",
+      "hook": {
+        "tip": "soc",
+        "nota": 3
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "1 citat scos: nu apar în textele analizate.",
+      "Clipul 3 este o colaborare sponsorizată («#parteneriat · sponsorizat de Pâine Bună»), dar integrarea e marcată doar «mentiune», iar formatul «vlog» nu apare în sursă.",
+      "Tipurile și notele de hook (de exemplu «umor» la clipul 9, «soc» la clipul 10, «intrebare» la clipurile 4 și 5) nu au susținere, fiindcă nu există transcrieri, iar titlurile nu sunt întrebări.",
+      "Valorile «autenticitate» și «creativitate» și scorul de ton autenticitate 0.6 nu se sprijină pe nimic din titlurile clipurilor.",
+      "Rezumatul descrie un stil «informal și autentic», deși spune chiar el că se bazează doar pe titluri, fără transcrieri."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

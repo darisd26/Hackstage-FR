@@ -1,0 +1,169 @@
+{
+  "creator_id": "c13",
+  "amprenta": {
+    "valori": [
+      "sport",
+      "sănătate",
+      "energie",
+      "educație",
+      "autenticitate",
+      "local / românesc"
+    ],
+    "ton": {
+      "umor": 0.2,
+      "seriozitate": 0.7,
+      "energie": 0.7,
+      "eleganta": 0.1,
+      "autenticitate": 0.6,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "Creatorul @fitcuvlad din Iași face conținut de fitness pentru persoane interesate de antrenament, recuperare și progres, într-un stil practic, vorbit la cameră și tutorial, cu accent pe explicații simple și pe experiența personală."
+  },
+  "public": {
+    "descriere": "Din titlurile clipurilor, publicul pare să fie interesat de antrenamente de fitness acasă și la sală, tehnică, recuperare și progres. Nu există comentarii, transcrieri sau articole de presă, așa că această descriere se bazează doar pe titluri și este o estimare.",
+    "motivatori": {
+      "statut": 20,
+      "economie": 10,
+      "distractie": 5,
+      "siguranta": 25,
+      "apartenenta": 10,
+      "curiozitate": 30
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "vorbit la cameră",
+      "tema": "antrenament picioare",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "tutorial",
+      "tema": "somn și recuperare",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "vorbit la cameră",
+      "tema": "progres trei luni",
+      "hook": {
+        "tip": "poveste",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "vlog",
+      "tema": "alimentație zilnică",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 5,
+      "format": "tutorial",
+      "tema": "încălzire corectă",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "tutorial",
+      "tema": "rutină mobilitate",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "vlog",
+      "tema": "alergare dimineața",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 8,
+      "format": "vlog",
+      "tema": "antrenament acasă",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 9,
+      "format": "vorbit la cameră",
+      "tema": "reluare după pauză",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "vorbit la cameră",
+      "tema": "greșeli la tracțiuni",
+      "hook": {
+        "tip": "soc",
+        "nota": 4
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "3 citate scoase: nu apar în textele analizate.",
+      "Tipurile și notele de hook pentru toate cele 10 clipuri nu au susținere, deoarece niciun clip nu are transcriere.",
+      "Valorile «autenticitate» și «local / românesc» nu au susținere în texte, singurul indiciu local fiind orașul Iași.",
+      "Afirmația din rezumat despre «accent pe explicații simple și pe experiența personală» nu se poate verifica fără transcrieri.",
+      "Clipurile 4, 7 și 8 au titluri de colaborări sponsorizate dedicate, așa că eticheta de integrare «mentiune» și formatul «vlog» nu se susțin în texte.",
+      "Scorurile de ton, de exemplu autenticitate 0.6 și energie 0.7, nu au susținere fără transcrieri sau comentarii."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

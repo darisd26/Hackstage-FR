@@ -1,0 +1,169 @@
+{
+  "creator_id": "c18",
+  "amprenta": {
+    "valori": [
+      "modă",
+      "eleganță",
+      "sustenabilitate",
+      "preț accesibil",
+      "minimalism",
+      "carieră și bani"
+    ],
+    "ton": {
+      "umor": 0.2,
+      "seriozitate": 0.6,
+      "energie": 0.4,
+      "eleganta": 0.7,
+      "autenticitate": 0.4,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "Creator de modă din București care face clipuri scurte cu ținute pentru birou, interviu, nuntă și weekend, plus recenzii de haine second-hand și colaborări sponsorizate, pentru un public interesat de stil îngrijit și garderobă practică, într-un ton sobru și elegant; tonul este dedus doar din titluri, fără transcrieri și fără bio."
+  },
+  "public": {
+    "descriere": "Din clipurile de modă, fără comentarii și fără biografie, publicul pare interesat de ținute, stil vestimentar și sfaturi practice despre cum se combină hainele, pentru zile de birou, weekend, interviuri sau nunți. Datele nu arată cine sunt concret aceste persoane.",
+    "motivatori": {
+      "statut": 30,
+      "economie": 20,
+      "distractie": 15,
+      "siguranta": 5,
+      "apartenenta": 15,
+      "curiozitate": 15
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "vorbit la cameră",
+      "tema": "outfit zi de birou",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 2,
+      "format": "trend pe sunet",
+      "tema": "accesorii outfit",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "trend pe sunet",
+      "tema": "ținută interviu",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "review",
+      "tema": "haine second-hand",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "trend pe sunet",
+      "tema": "alegerea pantofilor",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "trend pe sunet",
+      "tema": "ținută de nuntă",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "vorbit la cameră",
+      "tema": "ținută weekend munte",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 8,
+      "format": "vorbit la cameră",
+      "tema": "garderobă capsulă",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 9,
+      "format": "review",
+      "tema": "moduri de purtat sacou",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "review",
+      "tema": "combinații de culori",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 2
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "3 citate scoase: nu apar în textele analizate.",
+      "Valoarea «carieră și bani» nu are susținere în surse: titlurile despre birou și interviu țin de ținute, iar despre bani nu scrie nimic.",
+      "Clipurile 1, 7 și 8 sunt marcate «vorbit la cameră», dar sursele nu au transcriere și nu precizează formatul acestor colaborări.",
+      "Integrarea «mentiune» la clipurile 1, 7 și 8 contrazice sursele, care le descriu drept colaborări sponsorizate dedicate, nu simple mențiuni.",
+      "Tipurile și notele de hook pentru toate clipurile nu se pot susține, pentru că sursele nu au nicio transcriere.",
+      "Observația «3 citate scoase» nu se potrivește cu sursele, care nu conțin comentarii, presă, bio sau transcrieri din care să fi fost luate citate."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

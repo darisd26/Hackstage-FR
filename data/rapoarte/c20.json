@@ -1,0 +1,168 @@
+{
+  "creator_id": "c20",
+  "amprenta": {
+    "valori": [
+      "modă",
+      "eleganță",
+      "sustenabilitate",
+      "minimalism",
+      "carieră și bani",
+      "creativitate"
+    ],
+    "ton": {
+      "umor": 0.2,
+      "seriozitate": 0.5,
+      "energie": 0.6,
+      "eleganta": 0.6,
+      "autenticitate": 0.4,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "Creator de modă din Iași, cu tutoriale, trenduri pe sunet și review-uri de ținute, pentru cei interesați de cum se combină și se alege garderoba, într-un stil practic și vizual."
+  },
+  "public": {
+    "descriere": "Din clipurile creatorului reiese un public interesat de modă și de ținute pentru diverse ocazii, dar nu avem comentarii sau alte date despre cine îl urmărește, deci descrierea se bazează doar pe titlurile și tipurile de clipuri. Publicul pare atras de sfaturi practice de garderobă și de tendințe.",
+    "motivatori": {
+      "statut": 40,
+      "economie": 15,
+      "distractie": 5,
+      "siguranta": 5,
+      "apartenenta": 15,
+      "curiozitate": 20
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "tutorial",
+      "tema": "ținută weekend munte",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "trend pe sunet",
+      "tema": "moduri purtat sacou",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "trend pe sunet",
+      "tema": "ținută nuntă",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "trend pe sunet",
+      "tema": "accesorii transformatoare",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "tutorial",
+      "tema": "haine second-hand",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "trend pe sunet",
+      "tema": "culori combinate",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "tutorial",
+      "tema": "alegerea pantofilor",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "review",
+      "tema": "ținută interviu",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "review",
+      "tema": "outfit zi birou",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "review",
+      "tema": "garderoba capsulă",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "Tipurile și notele de hook pentru toate cele 10 clipuri nu au susținere, fiindcă niciun clip nu are transcriere.",
+      "Scorurile de ton (umor, energie, eleganță, autenticitate etc.) nu se pot susține din surse care conțin doar titluri de clipuri.",
+      "Procentele motivatorilor publicului (de exemplu statut 40) nu au susținere, fiindcă nu există comentarii sau alte date despre public, așa cum recunoaște chiar descrierea.",
+      "Valoarea «creativitate» nu reiese din niciun titlu de clip, iar «eleganță» are doar o susținere indirectă.",
+      "Formularea din rezumat despre un stil «practic și vizual» nu are susținere în texte, fiindcă bio-ul și transcrierile lipsesc."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

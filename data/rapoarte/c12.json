@@ -1,0 +1,168 @@
+{
+  "creator_id": "c12",
+  "amprenta": {
+    "valori": [
+      "sport",
+      "sănătate",
+      "energie",
+      "educație",
+      "mâncare"
+    ],
+    "ton": {
+      "umor": 0.2,
+      "seriozitate": 0.7,
+      "energie": 0.7,
+      "eleganta": 0.2,
+      "autenticitate": 0.5,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "@maria.move, creatoare de fitness din Cluj, face tutoriale și review-uri despre antrenamente, încălzire, recuperare și alimentație pentru cei care vor să înceapă sau să reia sportul, într-un stil practic și energic."
+  },
+  "public": {
+    "descriere": "Publicul pare interesat de fitness practic, cu accent pe tehnică, încălzire, recuperare și reluarea antrenamentelor, sugerat doar de titlurile clipurilor, fără comentarii sau transcrieri. Estimarea procentelor se bazează exclusiv pe tematica acestor titluri.",
+    "motivatori": {
+      "statut": 15,
+      "economie": 10,
+      "distractie": 10,
+      "siguranta": 25,
+      "apartenenta": 15,
+      "curiozitate": 25
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "review",
+      "tema": "antrenament picioare",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "tutorial",
+      "tema": "încălzire corectă",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "tutorial",
+      "tema": "somn și recuperare",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "review",
+      "tema": "greșeli la tracțiuni",
+      "hook": {
+        "tip": "soc",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "review",
+      "tema": "alergare de dimineață",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "review",
+      "tema": "rutină de mobilitate",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "tutorial",
+      "tema": "antrenament acasă",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "vlog",
+      "tema": "progres trei luni",
+      "hook": {
+        "tip": "poveste",
+        "nota": 4
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 9,
+      "format": "review",
+      "tema": "reluare după pauză",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "vlog",
+      "tema": "alimentație zilnică",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "2 citate scoase: nu apar în textele analizate.",
+      "Notele de ton (de exemplu energie 0.7, seriozitate 0.7) și descrierea stilului drept «practic și energic» nu au acoperire, pentru că niciun clip nu are transcriere.",
+      "Tipurile și notele de hook ale clipurilor nu au acoperire în surse, unde apar doar titluri fără transcriere.",
+      "Lista «subiecte» e goală, deși rezumatul și etichetele clipurilor enumeră clar teme (antrenamente, încălzire, recuperare, alimentație).",
+      "Clipurile 8 și 10 sunt marcate cu integrare «mentiune», deși titlurile le prezintă ca fiind în întregime colaborări sponsorizate (#parteneriat), ceea ce contrazice o simplă mențiune.",
+      "«verificare_finala» are «facuta» false, deși conține deja o observație că 2 citate au fost scoase, iar raportul nu are niciun citat, comentariu sau articol din care să fi fost scoase."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

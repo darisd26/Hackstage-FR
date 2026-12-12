@@ -1,0 +1,169 @@
+{
+  "creator_id": "c15",
+  "amprenta": {
+    "valori": [
+      "sport",
+      "sănătate",
+      "energie",
+      "educație",
+      "autenticitate",
+      "mâncare"
+    ],
+    "ton": {
+      "umor": 0.2,
+      "seriozitate": 0.7,
+      "energie": 0.6,
+      "eleganta": 0.1,
+      "autenticitate": 0.6,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "Bogdan (@bogdan.extrem) este un creator de fitness din Cluj care face conținut pentru cei care vor să se antreneze acasă sau să-și corecteze tehnica, într-un stil practic, cu tutoriale, sfaturi vorbite la cameră, vlog-uri și câteva colaborări sponsorizate."
+  },
+  "public": {
+    "descriere": "Publicul pare să fie format din persoane interesate de fitness, care vor să se antreneze acasă, corect și în siguranță, și care caută sfaturi practice despre încălzire, tehnică, recuperare și alimentație. Concluzia se bazează doar pe titlurile clipurilor, fără transcrieri și fără comentarii.",
+    "motivatori": {
+      "statut": 15,
+      "economie": 15,
+      "distractie": 5,
+      "siguranta": 25,
+      "apartenenta": 10,
+      "curiozitate": 30
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "tutorial",
+      "tema": "antrenament acasă",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "vlog",
+      "tema": "somn și recuperare",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "tutorial",
+      "tema": "încălzirea corectă",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "vorbit la cameră",
+      "tema": "greșeli la tracțiuni",
+      "hook": {
+        "tip": "soc",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "vorbit la cameră",
+      "tema": "rutina de mobilitate",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "tutorial",
+      "tema": "alimentație zilnică",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "vorbit la cameră",
+      "tema": "progres trei luni",
+      "hook": {
+        "tip": "poveste",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "vlog",
+      "tema": "alergarea de dimineață",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "naturala"
+    },
+    {
+      "nr": 9,
+      "format": "vorbit la cameră",
+      "tema": "reluare după pauză",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": "fortata"
+    },
+    {
+      "nr": 10,
+      "format": "vorbit la cameră",
+      "tema": "antrenament picioare",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "2 citate scoase: nu apar în textele analizate.",
+      "Valoarea «autenticitate» și scorul de ton autenticitate 0.6 nu se sprijină pe texte, pentru că nu există transcrieri sau comentarii.",
+      "Tipurile și notele de hook, de exemplu «soc» la clipul 4, nu se pot susține doar din titluri, fără transcrieri.",
+      "Integrarea «naturala» la clipul 8 și «fortata» la clipul 9 nu se sprijină pe texte, care conțin doar titlul și mențiunea de sponsorizare.",
+      "Formatul «vlog» la clipul 8 nu apare în sursă, unde clipul este descris doar ca o colaborare.",
+      "Lista «subiecte» este goală, deși etichetele clipurilor arată teme clare, ceea ce face raportul contradictoriu."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

@@ -1,0 +1,168 @@
+{
+  "creator_id": "c11",
+  "amprenta": {
+    "valori": [
+      "sport",
+      "sănătate",
+      "educație",
+      "energie",
+      "autenticitate",
+      "mâncare"
+    ],
+    "ton": {
+      "umor": 0.1,
+      "seriozitate": 0.7,
+      "energie": 0.6,
+      "eleganta": 0.1,
+      "autenticitate": 0.7,
+      "controversa": 0
+    },
+    "subiecte": [],
+    "rezumat": "Alex Forta este un creator de fitness din București care, din titlurile clipurilor (fără bio și fără transcrieri), face tutoriale și clipuri vorbite la cameră despre încălzire, mobilitate, somn, alimentație și progres, pentru oameni care vor să înceapă sau să reia sportul, într-un stil practic și direct, cu câteva colaborări marcate ca parteneriat."
+  },
+  "public": {
+    "descriere": "Din titlurile clipurilor, fără comentarii, bio sau transcrieri, publicul pare interesat de fitness practic: încălzire, mobilitate, reluarea antrenamentului după pauză și nutriție. Aceasta este o presupunere bazată doar pe titluri, nu o concluzie confirmată de date.",
+    "motivatori": {
+      "statut": 10,
+      "economie": 12,
+      "distractie": 3,
+      "siguranta": 25,
+      "apartenenta": 13,
+      "curiozitate": 37
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "tutorial",
+      "tema": "încălzire corectă",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "tutorial",
+      "tema": "rutină mobilitate",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "tutorial",
+      "tema": "reluarea după pauză",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "tutorial",
+      "tema": "alimentație zilnică",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "tutorial",
+      "tema": "antrenament picioare",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 6,
+      "format": "tutorial",
+      "tema": "antrenament acasă",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 7,
+      "format": "vorbit la cameră",
+      "tema": "progres trei luni",
+      "hook": {
+        "tip": "poveste",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "tutorial",
+      "tema": "somn și recuperare",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "vorbit la cameră",
+      "tema": "alergare dimineață",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "vorbit la cameră",
+      "tema": "greșeli la tracțiuni",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "2 citate scoase: nu apar în textele analizate.",
+      "Valorile «energie» și «autenticitate», ca și tonul cu autenticitate 0.7, nu au susținere în texte, pentru că lipsesc bio-ul, transcrierile și comentariile.",
+      "Clipurile 5 și 6 sunt etichetate «tutorial», deși titlurile le prezintă ca «Colaborare», iar integrarea «mentiune» nu poate fi verificată fără transcriere.",
+      "Tipurile și notele de hook sunt date fără transcrieri, iar unele contrazic titlul: clipul 4 primește «intrebare», deși titlul nu e o întrebare, iar clipul 3 primește «poveste», deși e tutorial.",
+      "Procentele exacte ale motivatorilor publicului nu au nicio sursă, deși descrierea publicului spune că este doar o presupunere făcută din titluri."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

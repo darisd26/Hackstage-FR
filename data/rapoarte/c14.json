@@ -1,0 +1,168 @@
+{
+  "creator_id": "c14",
+  "amprenta": {
+    "valori": [
+      "sport",
+      "sănătate",
+      "energie",
+      "autenticitate",
+      "educație",
+      "mâncare"
+    ],
+    "ton": {
+      "umor": 0.2,
+      "seriozitate": 0.7,
+      "energie": 0.6,
+      "eleganta": 0.2,
+      "autenticitate": 0.6,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "Elena (@elena.run), creatoare de fitness din Brașov, face vlog-uri și review-uri despre antrenament, alergare, mobilitate și recuperare pentru cei care vor să se miște regulat, într-un stil practic și serios."
+  },
+  "public": {
+    "descriere": "Publicul pare să fie format din persoane interesate de fitness, care vor să reia antrenamentele, să înțeleagă progresul, recuperarea și tehnica corectă. Concluzia se bazează doar pe titlurile clipurilor, deoarece nu există comentarii, transcrieri sau articole de presă.",
+    "motivatori": {
+      "statut": 10,
+      "economie": 10,
+      "distractie": 10,
+      "siguranta": 25,
+      "apartenenta": 15,
+      "curiozitate": 30
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "vlog",
+      "tema": "reluare după pauză",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "review",
+      "tema": "progres trei luni",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "review",
+      "tema": "alergare dimineața",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "vlog",
+      "tema": "antrenament acasă",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "review",
+      "tema": "somn și recuperare",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "review",
+      "tema": "încălzire corectă",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "review",
+      "tema": "rutină de mobilitate",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "review",
+      "tema": "greșeli la tracțiuni",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "review",
+      "tema": "picioare în 20 minute",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "vlog",
+      "tema": "alimentație zilnică",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "Valorile «autenticitate» și «energie» nu apar în surse, fiindcă nu există bio, transcrieri sau comentarii.",
+      "Scorurile de ton și descrierea «stil practic și serios» din rezumat nu au acoperire, deoarece clipurile nu au transcriere.",
+      "Tipurile și notele de hook pentru toate cele 10 clipuri nu se pot verifica fără transcrieri, iar raportul le dă ca date sigure.",
+      "Procentele motivatorilor (de exemplu curiozitate 30, siguranță 25) nu se sprijină pe nicio cifră sau text din surse, deși descrierea publicului spune că se bazează doar pe titluri.",
+      "Prenumele «Elena» e dedus doar din handle-ul @elena.run, pentru că bio-ul lipsește."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

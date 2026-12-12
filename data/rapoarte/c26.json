@@ -1,0 +1,169 @@
+{
+  "creator_id": "c26",
+  "amprenta": {
+    "valori": [
+      "mâncare",
+      "gătit acasă",
+      "autenticitate",
+      "familie",
+      "preț accesibil",
+      "local / românesc"
+    ],
+    "ton": {
+      "umor": 0.2,
+      "seriozitate": 0.6,
+      "energie": 0.4,
+      "eleganta": 0.1,
+      "autenticitate": 0.7,
+      "controversa": 0
+    },
+    "subiecte": [],
+    "rezumat": "Creatoare de conținut food din București, fără bio disponibil, care face vlog-uri și tutoriale de gătit acasă cu rețete simple și mese accesibile, într-un stil autentic și practic, pentru publicul care caută idei de mâncare de făcut acasă."
+  },
+  "public": {
+    "descriere": "Din titlurile clipurilor, publicul pare să fie interesat de gătit acasă, de rețete rapide și de mâncare accesibilă, fiind atras mai ales de idei practice și de tutoriale. Nu există comentarii sau transcrieri, așa că această descriere se bazează doar pe titluri și pe tipurile de clipuri.",
+    "motivatori": {
+      "statut": 5,
+      "economie": 30,
+      "distractie": 15,
+      "siguranta": 5,
+      "apartenenta": 10,
+      "curiozitate": 35
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "vlog",
+      "tema": "gogoși de bunica",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "vlog",
+      "tema": "paste rapide",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "POV",
+      "tema": "mic dejun săptămânal",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "vlog",
+      "tema": "supă de toamnă",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "skit",
+      "tema": "frigider gol",
+      "hook": {
+        "tip": "umor",
+        "nota": 4
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 6,
+      "format": "tutorial",
+      "tema": "alegerea roșiilor",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "POV",
+      "tema": "street food",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "POV",
+      "tema": "cină pentru patru",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "vlog",
+      "tema": "ascuțirea cuțitelor",
+      "hook": {
+        "tip": "soc",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "tutorial",
+      "tema": "desert fără cuptor",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "1 citat scos: nu apar în textele analizate.",
+      "Clipul 6 apare ca «tutorial», deși titlul îl numește «Vlog».",
+      "Clipul 5 apare ca «skit» cu hook de tip «umor», dar titlul arată doar o colaborare sponsorizată, iar transcrierea lipsește.",
+      "Pentru clipul 5, integrarea marcată «mentiune» nu se susține, pentru că titlul arată o colaborare sponsorizată dedicată cu Burger Strada.",
+      "Valoarea «autenticitate» și nota de ton 0,7 nu au susținere în texte, pentru că nu există transcrieri, comentarii sau bio.",
+      "Hook-ul de tip «soc» de la clipul 9 nu se susține în titlul «cum ascut cuțitele»."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

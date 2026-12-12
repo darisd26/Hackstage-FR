@@ -1,0 +1,168 @@
+{
+  "creator_id": "c08",
+  "amprenta": {
+    "valori": [
+      "umor",
+      "studenție",
+      "familie",
+      "autenticitate",
+      "carieră și bani",
+      "local / românesc"
+    ],
+    "ton": {
+      "umor": 0.8,
+      "seriozitate": 0.3,
+      "energie": 0.6,
+      "eleganta": 0.1,
+      "autenticitate": 0.7,
+      "controversa": 0.2
+    },
+    "subiecte": [],
+    "rezumat": "Ioana, creatoare de comedie din Cluj, face clipuri pe sunete în trend și vlog-uri despre viața de student și de tânăr adult, pentru cei care se regăsesc în situațiile ei de zi cu zi, într-un stil ironic și relatabil."
+  },
+  "public": {
+    "descriere": "Publicul pare atras de glume relatabile despre viața de zi cu zi: colegi de apartament, familie, job nou, examene și sesiuni de învățat, bazate pe trenduri pe sunet și clipuri vorbite la cameră. Nu există comentarii sau transcrieri care să confirme mai mult despre cine urmărește conținutul.",
+    "motivatori": {
+      "statut": 5,
+      "economie": 10,
+      "distractie": 50,
+      "siguranta": 3,
+      "apartenenta": 27,
+      "curiozitate": 5
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "trend pe sunet",
+      "tema": "colegul și frigiderul",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "trend pe sunet",
+      "tema": "întâlnirea de familie",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "vlog",
+      "tema": "primul job nou",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "vlog",
+      "tema": "mesajele de grup",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "vorbit la cameră",
+      "tema": "drumul cu autobuzul",
+      "hook": {
+        "tip": "poveste",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "trend pe sunet",
+      "tema": "alarma de dimineață",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "vorbit la cameră",
+      "tema": "weekend vs realitate",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "trend pe sunet",
+      "tema": "banii de chirie",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "vorbit la cameră",
+      "tema": "examenul ușor",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "vlog",
+      "tema": "sesiunea de învățat",
+      "hook": {
+        "tip": "poveste",
+        "nota": 2
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "Valoarea «autenticitate» și tonul de 0.7 pentru autenticitate nu se sprijină pe nimic din texte, pentru că lipsesc bio-ul, transcrierile și comentariile.",
+      "«Stilul ironic» din rezumat și tipurile și notele de hook, de exemplu «promisiune» la clipul 7, nu pot fi verificate fără transcrieri.",
+      "Motivatorii publicului au procente precise, deși raportul spune singur că nu există comentarii care să arate cine urmărește conținutul.",
+      "Câmpul «subiecte» este gol, deși rezumatul și etichetele clipurilor enumeră subiecte clare.",
+      "Tema clipului 3, «primul job nou», nu redă exact titlul «prima zi la un job nou»."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

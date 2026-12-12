@@ -1,0 +1,168 @@
+{
+  "creator_id": "c17",
+  "amprenta": {
+    "valori": [
+      "modă",
+      "creativitate",
+      "eleganță",
+      "minimalism",
+      "sustenabilitate"
+    ],
+    "ton": {
+      "umor": 0.2,
+      "seriozitate": 0.5,
+      "energie": 0.4,
+      "eleganta": 0.6,
+      "autenticitate": 0.5,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "Creator de modă din Cluj care face tutoriale de outfit și vlog-uri despre garderobă și cumpărături second-hand, cu colaborări marcate #parteneriat, într-un stil practic și ordonat (publicul țintă nu este precizat în texte)."
+  },
+  "public": {
+    "descriere": "Din clipurile despre stil, outfituri și haine second-hand, publicul pare interesat de moda de zi cu zi și de cum să se îmbrace bine. Nu există comentarii, transcrieri sau articole de presă, deci această descriere se bazează doar pe temele clipurilor.",
+    "motivatori": {
+      "statut": 30,
+      "economie": 25,
+      "distractie": 10,
+      "siguranta": 5,
+      "apartenenta": 10,
+      "curiozitate": 20
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "vlog",
+      "tema": "alegerea pantofilor",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "tutorial",
+      "tema": "accesorii pentru outfit",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "tutorial",
+      "tema": "outfit pentru birou",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "vlog",
+      "tema": "garderoba capsulă",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "vlog",
+      "tema": "haine second-hand",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 6,
+      "format": "tutorial",
+      "tema": "moduri de a purta sacou",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "vlog",
+      "tema": "ținută de weekend",
+      "hook": {
+        "tip": "poveste",
+        "nota": 2
+      },
+      "integrare": "fortata"
+    },
+    {
+      "nr": 8,
+      "format": "vlog",
+      "tema": "ținută pentru interviu",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "tutorial",
+      "tema": "culori care merg",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "vlog",
+      "tema": "ținută pentru nuntă",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 4
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "2 citate scoase: nu apar în textele analizate.",
+      "Clipul 6 apare ca «tutorial», deși în surse este marcat «Vlog: trei moduri de a purta un sacou».",
+      "Notele integrărilor pentru clipul 5 («mentiune») și clipul 7 («fortata») nu au susținere, fiindcă niciun clip nu are transcriere.",
+      "Tipurile de hook și notele lor nu se pot verifica, pentru că lipsesc transcrierile.",
+      "Scorurile de ton, procentele motivatorilor și descrierea stilului («practic și ordonat») nu reies din texte, care conțin doar titlurile clipurilor.",
+      "Valorile «eleganță» și «creativitate» nu au susținere directă în titlurile clipurilor."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

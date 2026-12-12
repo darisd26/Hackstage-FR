@@ -1,0 +1,170 @@
+{
+  "creator_id": "c03",
+  "amprenta": {
+    "valori": [
+      "muzică",
+      "petrecere și festival",
+      "energie",
+      "autenticitate",
+      "comunitate",
+      "creativitate",
+      "local / românesc"
+    ],
+    "ton": {
+      "umor": 0.1,
+      "seriozitate": 0.5,
+      "energie": 0.8,
+      "eleganta": 0.2,
+      "autenticitate": 0.6,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "Creator din București care face conținut despre muzică și festivaluri pentru public tânăr interesat de concerte, în stil energic, cu clipuri pe sunete în trend și scurte intervenții vorbite la cameră."
+  },
+  "public": {
+    "descriere": "Din clipuri reiese doar că interesul principal este muzica, concertele și festivalurile, dar nu există comentarii, presă sau biografie, așa că nu se poate descrie publicul în detaliu. Urmăritorii par atrași de conținutul despre trupe, melodii noi și atmosfera din concerte.",
+    "motivatori": {
+      "statut": 5,
+      "economie": 5,
+      "distractie": 25,
+      "siguranta": 5,
+      "apartenenta": 30,
+      "curiozitate": 30
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "trend pe sunet",
+      "tema": "seară concert club",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "trend pe sunet",
+      "tema": "culise concert",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "vorbit la cameră",
+      "tema": "repetiție cu trupa",
+      "hook": {
+        "tip": "poveste",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "vlog",
+      "tema": "weekend festival noiembrie",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 5,
+      "format": "vorbit la cameră",
+      "tema": "echipament pentru festival",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "trend pe sunet",
+      "tema": "prima ascultare piesă",
+      "hook": {
+        "tip": "soc",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "vorbit la cameră",
+      "tema": "sunet mixer vechi",
+      "hook": {
+        "tip": "poveste",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "vorbit la cameră",
+      "tema": "interviu trupă locală",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "vorbit la cameră",
+      "tema": "alegere melodii seară",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "vorbit la cameră",
+      "tema": "playlist drum festival",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "1 citat scos: nu apar în textele analizate.",
+      "Rezumatul spune că publicul este „tânăr”, dar textele nu susțin asta, iar secțiunea despre public recunoaște că publicul nu se poate descrie în detaliu.",
+      "Valorile „autenticitate”, „comunitate” și „creativitate” nu reies din titlurile clipurilor, din bio, din comentarii sau din presă.",
+      "Clipul 4 apare ca „mentiune”, deși sursa îl arată sponsorizat de Ritm Fest și marcat #parteneriat, deci este o colaborare plătită declarată.",
+      "Formatul „vlog” la clipul 4 nu apare nicăieri în surse.",
+      "Hook-urile au tipuri și note, deși niciun clip nu are transcriere, așa că aceste etichete nu au susținere în texte."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

@@ -1,0 +1,168 @@
+{
+  "creator_id": "c05",
+  "amprenta": {
+    "valori": [
+      "muzică",
+      "petrecere și festival",
+      "local / românesc",
+      "autenticitate",
+      "creativitate"
+    ],
+    "ton": {
+      "umor": 0.2,
+      "seriozitate": 0.5,
+      "energie": 0.6,
+      "eleganta": 0.2,
+      "autenticitate": 0.7,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "@sound.of.iasi este un creator din Iași care face conținut despre muzică și festivaluri pentru publicul interesat de scena locală, într-un stil de vlog și live, cu accent pe culise, repetiții și concerte, fără bio și fără transcrieri, deci tonul este estimat din titluri."
+  },
+  "public": {
+    "descriere": "Din titlurile clipurilor, fără comentarii sau transcrieri, publicul pare interesat de muzica live, de festivaluri și de culisele concertelor, în special de scena locală ieșeană. Concluziile sunt inferențe din subiecte, nu date despre urmăritori.",
+    "motivatori": {
+      "statut": 5,
+      "economie": 10,
+      "distractie": 15,
+      "siguranta": 5,
+      "apartenenta": 30,
+      "curiozitate": 35
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "vlog",
+      "tema": "ziua dinaintea spectacolului",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 2,
+      "format": "live/scenă",
+      "tema": "interviu trupă locală",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "vlog",
+      "tema": "sunetul mixerului vechi",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "live/scenă",
+      "tema": "seară de concert",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "vlog",
+      "tema": "playlist pentru festival",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "vlog",
+      "tema": "repetiție cu trupa",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "vlog",
+      "tema": "culise înainte de concert",
+      "hook": {
+        "tip": "poveste",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "tutorial",
+      "tema": "alegerea melodiilor",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "vorbit la cameră",
+      "tema": "ce iau la festival",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 10,
+      "format": "live/scenă",
+      "tema": "piesă nouă",
+      "hook": {
+        "tip": "soc",
+        "nota": 4
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "2 citate scoase: nu apar în textele analizate.",
+      "Clipul 8 apare ca «tutorial», dar în surse e marcat «Vlog».",
+      "Clipurile 1 și 9 au integrarea «mentiune», deși titlurile arată colaborări sponsorizate dedicate, iar fără transcrieri nivelul integrării nu se poate susține.",
+      "Câmpul «subiecte» e gol, deși rezumatul enumeră culise, repetiții și concerte.",
+      "Tipurile și notele de hook, de exemplu «soc» la clipul 10, nu se pot susține fără transcrieri.",
+      "Valoarea «autenticitate» și scorul de ton 0.7 nu se sprijină pe niciun text din surse."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

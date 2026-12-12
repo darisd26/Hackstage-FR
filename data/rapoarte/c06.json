@@ -1,0 +1,179 @@
+{
+  "creator_id": "c06",
+  "amprenta": {
+    "valori": [
+      "umor",
+      "studenție",
+      "autenticitate",
+      "gaming",
+      "local / românesc",
+      "energie"
+    ],
+    "ton": {
+      "umor": 0.9,
+      "seriozitate": 0.2,
+      "energie": 0.6,
+      "eleganta": 0.1,
+      "autenticitate": 0.7,
+      "controversa": 0.2
+    },
+    "subiecte": [],
+    "rezumat": "Radu Farafiltru este un creator de comedie din București care face clipuri scurte, trenduri pe sunet și vlog-uri despre examene, chirie, colegi de apartament și primul job, pentru un public tânăr, într-un stil autoironic și relaxat."
+  },
+  "public": {
+    "descriere": "Publicul pare să fie atras de comedia de zi cu zi, cu trenduri pe sunet și vlog-uri despre școală, job, chirie și viața de familie sau de apartament. Concluziile se bazează doar pe clipuri, fiindcă nu există comentarii sau transcrieri.",
+    "motivatori": {
+      "statut": 8,
+      "economie": 8,
+      "distractie": 50,
+      "siguranta": 7,
+      "apartenenta": 20,
+      "curiozitate": 7
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "trend pe sunet",
+      "tema": "examen și profesoară",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "vlog",
+      "tema": "alarma de dimineață",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "trend pe sunet",
+      "tema": "colegul de apartament",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "vorbit la cameră",
+      "tema": "sesiune de noapte",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 5,
+      "format": "trend pe sunet",
+      "tema": "prima zi la job",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "trend pe sunet",
+      "tema": "drum cu autobuzul",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "vlog",
+      "tema": "întâlnire de familie",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "trend pe sunet",
+      "tema": "răspuns la mesaje",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "skit",
+      "tema": "sesiune vs eu",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 10,
+      "format": "vlog",
+      "tema": "chirie și glume",
+      "hook": {
+        "tip": "umor",
+        "nota": 2
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [
+    {
+      "text": "Clipul sponsorizat de Fulger Drink este marcat clar ca reclamă prin hashtagul #reclama.",
+      "citat": "#fulgerdrink #reclama",
+      "sursa": "clip:4"
+    },
+    {
+      "text": "Colaborarea cu Pixel Arena este marcată explicit ca parteneriat.",
+      "citat": "Colaborare cu Pixel Arena",
+      "sursa": "clip:9"
+    }
+  ],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "Câmpul «subiecte» este gol, deși rezumatul enumeră teme concrete (examene, chirie, colegi de apartament, primul job), deci raportul se contrazice.",
+      "Valorile «gaming» și «autenticitate» nu se sprijină pe texte: Pixel Arena nu este descrisă nicăieri ca brand de gaming, iar despre autenticitate nu scrie nimic.",
+      "Numele «Radu Farafiltru» și stilul «autoironic și relaxat» din rezumat nu apar în surse, care conțin doar handle-ul și titluri de clipuri fără transcriere.",
+      "Formatul «vorbit la cameră» la clipul 4, formatul «skit» la clipul 9 și integrarea «mentiune» la amândouă nu au susținere fără transcrieri, iar clipul 9 este numit «Colaborare», ceea ce înseamnă mai mult decât o mențiune.",
+      "Citatul «Colaborare cu Pixel Arena» nu arată singur marcarea ca parteneriat, pe care o susține de fapt hashtagul «#parteneriat» din același titlu."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

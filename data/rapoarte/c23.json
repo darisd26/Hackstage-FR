@@ -1,0 +1,169 @@
+{
+  "creator_id": "c23",
+  "amprenta": {
+    "valori": [
+      "gaming",
+      "tehnologie",
+      "umor",
+      "educație",
+      "autenticitate",
+      "comunitate"
+    ],
+    "ton": {
+      "umor": 0.6,
+      "seriozitate": 0.6,
+      "energie": 0.5,
+      "eleganta": 0.1,
+      "autenticitate": 0.6,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "@tech.tavi este un creator de gaming din Timișoara care face tutoriale, recenzii și clipuri vorbite la cameră pentru jucătorii pasionați și începători, într-un stil direct și amuzant."
+  },
+  "public": {
+    "descriere": "Publicul pare să fie format din persoane interesate de gaming, de tutoriale despre echipament și jocuri și de review-uri, după titlurile clipurilor; comentariile și transcrierile lipsesc, deci această descriere se bazează doar pe titluri. Colaborările sponsorizate apar în mai multe clipuri, dar fără comentarii nu se poate spune cum le primește publicul.",
+    "motivatori": {
+      "statut": 20,
+      "economie": 10,
+      "distractie": 25,
+      "siguranta": 5,
+      "apartenenta": 15,
+      "curiozitate": 25
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "tutorial",
+      "tema": "setări joc nou",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 2,
+      "format": "review",
+      "tema": "recenzie controller",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "naturala"
+    },
+    {
+      "nr": 3,
+      "format": "tutorial",
+      "tema": "alegerea monitorului",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "review",
+      "tema": "bug amuzant",
+      "hook": {
+        "tip": "umor",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "vorbit la cameră",
+      "tema": "configurație birou",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "tutorial",
+      "tema": "trucuri pentru începători",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "review",
+      "tema": "joc indie",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "naturala"
+    },
+    {
+      "nr": 8,
+      "format": "vorbit la cameră",
+      "tema": "strângerea punctelor",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "vlog",
+      "tema": "turneu între prieteni",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "vorbit la cameră",
+      "tema": "rundă care a mers prost",
+      "hook": {
+        "tip": "poveste",
+        "nota": 4
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "3 citate scoase: nu apar în textele analizate.",
+      "Clipul 9 apare în raport ca «vlog», dar titlul din surse îl prezintă ca «Review».",
+      "Integrările marcate «naturala» (clipurile 2 și 7) și «mentiune» (clipul 1) nu se pot susține, pentru că aceste clipuri nu au transcriere.",
+      "Rezumatul spune că stilul este «direct și amuzant», iar valorile includ «umor», «autenticitate» și «comunitate», dar nu există transcrieri sau comentarii care să le confirme.",
+      "Notele și tipurile de hook pentru toate cele 10 clipuri nu au acoperire în surse, pentru că nu există transcrieri.",
+      "Scorurile pentru ton și motivatorii publicului nu au acoperire în surse, pentru că nu există nici transcrieri, nici comentarii."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

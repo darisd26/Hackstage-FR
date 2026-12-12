@@ -1,0 +1,166 @@
+{
+  "creator_id": "c24",
+  "amprenta": {
+    "valori": [
+      "gaming",
+      "tehnologie",
+      "educație",
+      "comunitate",
+      "umor"
+    ],
+    "ton": {
+      "umor": 0,
+      "seriozitate": 0,
+      "energie": 0,
+      "eleganta": 0,
+      "autenticitate": 0,
+      "controversa": 0
+    },
+    "subiecte": [],
+    "rezumat": "Creator de gaming din Craiova, fără bio, care face review-uri, tutoriale și clipuri vorbite la cameră pentru jucătorii începători și pasionați, iar stilul și tonul nu pot fi evaluate deoarece niciun clip nu are transcriere."
+  },
+  "public": {
+    "descriere": "Din titlurile clipurilor reiese că publicul urmărește conținut de gaming cu accent pe sfaturi, tutoriale și recenzii de echipamente, mai ales pentru cei care vor să joace mai bine. Nu există comentarii sau transcrieri, așa că descrierea se bazează doar pe titluri.",
+    "motivatori": {
+      "statut": 10,
+      "economie": 16,
+      "distractie": 22,
+      "siguranta": 8,
+      "apartenenta": 14,
+      "curiozitate": 30
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "vorbit la cameră",
+      "tema": "alegerea monitorului",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "review",
+      "tema": "turneu între prieteni",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "review",
+      "tema": "setări pentru joc nou",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "review",
+      "tema": "trucuri pentru începători",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "review",
+      "tema": "recenzie controller",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "tutorial",
+      "tema": "joc indie",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "vorbit la cameră",
+      "tema": "rundă care a mers prost",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "vorbit la cameră",
+      "tema": "bug amuzant",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "tutorial",
+      "tema": "strângere puncte",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "tutorial",
+      "tema": "configurația biroului",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 2
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "Rezumatul spune că publicul țintă sunt «jucătorii începători și pasionați», dar doar titlul clipului 4 pomenește începătorii, iar «pasionați» nu apare nicăieri.",
+      "Valorile «umor» și «comunitate» au la bază câte un singur titlu (clipul 8 și clipul 2), deși raportul spune că stilul și tonul nu pot fi evaluate fără transcrieri.",
+      "Procentele motivatorilor publicului (de exemplu curiozitate 30, distracție 22) nu au susținere în surse, pentru că nu există comentarii sau transcrieri.",
+      "Notele și tipurile de hook pentru cele 10 clipuri nu se pot susține, pentru că niciun clip nu are transcriere și hook-ul nu se poate evalua doar din titlu."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

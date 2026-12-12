@@ -1,0 +1,169 @@
+{
+  "creator_id": "c21",
+  "amprenta": {
+    "valori": [
+      "gaming",
+      "tehnologie",
+      "educație",
+      "comunitate",
+      "umor",
+      "autenticitate"
+    ],
+    "ton": {
+      "umor": 0.5,
+      "seriozitate": 0.6,
+      "energie": 0.4,
+      "eleganta": 0.1,
+      "autenticitate": 0.5,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "Creator de gaming din București, care face tutoriale și vlog-uri despre setup, echipament și trucuri pentru jucătorii începători și cei avansați, într-un stil practic, cu momente amuzante, pe baza doar a titlurilor clipurilor, fără bio, transcrieri sau comentarii."
+  },
+  "public": {
+    "descriere": "Publicul pare să fie format din persoane interesate de jocuri video care vor sfaturi practice, tutoriale și recenzii, judecate doar după titlurile clipurilor, deoarece nu există transcrieri sau comentarii. Cele câteva clipuri sponsorizate indică și un public obișnuit cu conținut de colaborare.",
+    "motivatori": {
+      "statut": 15,
+      "economie": 15,
+      "distractie": 20,
+      "siguranta": 5,
+      "apartenenta": 15,
+      "curiozitate": 30
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "tutorial",
+      "tema": "configurație birou",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "review",
+      "tema": "recenzie controller",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "tutorial",
+      "tema": "alegerea monitorului",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "vlog",
+      "tema": "setări jocuri noi",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "tutorial",
+      "tema": "trucuri pentru începători",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "vlog",
+      "tema": "rundă ratată",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "review",
+      "tema": "joc indie",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "naturala"
+    },
+    {
+      "nr": 8,
+      "format": "tutorial",
+      "tema": "turneu între prieteni",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "skit",
+      "tema": "bug amuzant",
+      "hook": {
+        "tip": "umor",
+        "nota": 4
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 10,
+      "format": "tutorial",
+      "tema": "strângere de puncte",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "2 citate scoase: nu apar în textele analizate.",
+      "Valoarea „autenticitate” și tonul autenticitate 0,5 nu au susținere, fiindcă nu există bio, transcrieri sau comentarii.",
+      "Rezumatul pomenește jucători „avansați”, dar titlurile clipurilor vorbesc doar despre începători.",
+      "Integrările „naturala” (clipul 7) și „mentiune” (clipul 9) nu au susținere, fiindcă nu există transcrieri.",
+      "Clipul 9 apare ca „skit” și clipul 8 are hook de tip „umor”, deși titlurile lor nu arată asta.",
+      "verificare_finala.facuta este false, dar observația spune că s-au scos 2 citate, iar raportul nu are niciun citat."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

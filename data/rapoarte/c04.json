@@ -1,0 +1,168 @@
+{
+  "creator_id": "c04",
+  "amprenta": {
+    "valori": [
+      "muzică",
+      "petrecere și festival",
+      "local / românesc",
+      "autenticitate",
+      "creativitate",
+      "comunitate"
+    ],
+    "ton": {
+      "umor": 0.2,
+      "seriozitate": 0.4,
+      "energie": 0.6,
+      "eleganta": 0.1,
+      "autenticitate": 0.6,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "Creatoare de conținut din Timișoara, pentru fanii muzicii și ai festivalurilor, care din titlurile clipurilor (fără bio și fără transcriere) pare să arate culisele, concertele și alegerea melodiilor într-un stil direct, energic și apropiat."
+  },
+  "public": {
+    "descriere": "Din titlurile clipurilor, nu din comentarii (lipsesc), se pare că publicul urmărește conținut despre muzică și festivaluri, în special din culisele concertelor și din pregătirile pentru ele. Datele sunt insuficiente pentru un profil mai detaliat.",
+    "motivatori": {
+      "statut": 5,
+      "economie": 3,
+      "distractie": 20,
+      "siguranta": 2,
+      "apartenenta": 30,
+      "curiozitate": 40
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "vlog",
+      "tema": "pregătire pentru festival",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "live/scenă",
+      "tema": "playlist drum festival",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "trend pe sunet",
+      "tema": "piesă nouă, prima ascultare",
+      "hook": {
+        "tip": "soc",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "trend pe sunet",
+      "tema": "culise înainte de concert",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "vlog",
+      "tema": "ziua dinaintea spectacolului",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "live/scenă",
+      "tema": "alegerea melodiilor",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "trend pe sunet",
+      "tema": "sunet de mixer vechi",
+      "hook": {
+        "tip": "soc",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "trend pe sunet",
+      "tema": "interviu cu trupă locală",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "trend pe sunet",
+      "tema": "repetiție cu trupa",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "vlog",
+      "tema": "seară de concert în club",
+      "hook": {
+        "tip": "poveste",
+        "nota": 4
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "Rezumatul descrie un stil «direct, energic și apropiat», dar fără bio și fără transcrieri sursele nu spun nimic despre ton sau stil.",
+      "Scorurile de ton (energie, autenticitate și celelalte) nu au susținere în texte, pentru că sursele au doar titluri de clipuri.",
+      "Valorile «autenticitate», «creativitate» și «comunitate» nu apar și nu reies din titluri, deci nu sunt susținute.",
+      "Scorurile pentru motivatorii publicului nu au bază, pentru că nu există niciun comentariu, iar raportul însuși spune că datele sunt insuficiente.",
+      "Tipurile și notele hook-urilor (de exemplu «soc» la clipurile 3 și 7) nu pot fi verificate, pentru că niciun clip nu are transcriere."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

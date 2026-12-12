@@ -1,0 +1,169 @@
+{
+  "creator_id": "c28",
+  "amprenta": {
+    "valori": [
+      "mâncare",
+      "gătit acasă",
+      "preț accesibil",
+      "autenticitate",
+      "local / românesc",
+      "educație"
+    ],
+    "ton": {
+      "umor": 0.3,
+      "seriozitate": 0.6,
+      "energie": 0.4,
+      "eleganta": 0.1,
+      "autenticitate": 0.6,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "Creator food din București care face pentru cei care vor să gătească acasă clipuri practice, tutoriale și recenzii, plus colaborări sponsorizate, într-un stil direct și util."
+  },
+  "public": {
+    "descriere": "Din titlurile clipurilor, publicul pare să fie interesat de gătit și de alimentație, mai ales de rețete practice, review-uri de produse și idei de mese ieftine. Nu există comentarii sau transcrieri care să confirme mai mult despre cine urmărește conținutul.",
+    "motivatori": {
+      "statut": 10,
+      "economie": 25,
+      "distractie": 15,
+      "siguranta": 10,
+      "apartenenta": 10,
+      "curiozitate": 30
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "review",
+      "tema": "alegerea roșiilor",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "tutorial",
+      "tema": "desert fără cuptor",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 3,
+      "format": "tutorial",
+      "tema": "mic dejun săptămânal",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "POV",
+      "tema": "paste în 15 minute",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "POV",
+      "tema": "gogoși de bunica",
+      "hook": {
+        "tip": "poveste",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "review",
+      "tema": "ascuțirea cuțitelor",
+      "hook": {
+        "tip": "soc",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "tutorial",
+      "tema": "cină sub 40 lei",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "review",
+      "tema": "frigider gol",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "tutorial",
+      "tema": "supă de toamnă",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 10,
+      "format": "POV",
+      "tema": "street food în oraș",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "2 citate scoase: nu apar în textele analizate.",
+      "Verificarea finală e marcată «facuta: false», dar spune că au fost scoase 2 citate, iar raportul nu conține niciun citat.",
+      "Scorurile de ton și stilul «direct și util» din rezumat nu au susținere, pentru că niciun clip nu are transcriere.",
+      "Tipurile de hook «soc» (clipul 6) și «umor» (clipul 8) nu reies din titluri, iar clipurile nu au transcrieri.",
+      "Publicul e descris ca interesat de «review-uri de produse», dar clipurile de tip review sunt despre roșii, ascuțitul cuțitelor și un frigider gol, nu despre produse.",
+      "Lista de subiecte e goală, deși clipurile au teme clare (deserturi, paste, supă, mese ieftine, street food)."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

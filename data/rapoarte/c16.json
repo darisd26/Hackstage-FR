@@ -1,0 +1,168 @@
+{
+  "creator_id": "c16",
+  "amprenta": {
+    "valori": [
+      "modă",
+      "eleganță",
+      "creativitate",
+      "sustenabilitate",
+      "minimalism"
+    ],
+    "ton": {
+      "umor": 0.2,
+      "seriozitate": 0.4,
+      "energie": 0.5,
+      "eleganta": 0.7,
+      "autenticitate": 0.4,
+      "controversa": 0
+    },
+    "subiecte": [],
+    "rezumat": "@irina.outfit este o creatoare de modă din București, fără bio disponibilă, care le arată urmăritorilor interesați de haine și ținute cum să combine piese, să poarte sacouri, să găsească haine second-hand și să construiască o garderobă capsulă, într-un stil scurt și vizual, cu trenduri pe sunet, vlog-uri și colaborări marcate #parteneriat."
+  },
+  "public": {
+    "descriere": "Publicul pare interesat de modă și de ținute pentru diverse ocazii, urmărind mai ales trenduri pe sunet și vlog-uri despre garderobă. Fără comentarii și fără bio, distribuția motivatorilor este o estimare făcută doar din temele clipurilor.",
+    "motivatori": {
+      "statut": 35,
+      "economie": 15,
+      "distractie": 10,
+      "siguranta": 5,
+      "apartenenta": 20,
+      "curiozitate": 15
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "review",
+      "tema": "accesorii colaborare",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 2,
+      "format": "trend pe sunet",
+      "tema": "outfit zi de birou",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "trend pe sunet",
+      "tema": "culori care merg",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "tutorial",
+      "tema": "trei moduri sacou",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "vlog",
+      "tema": "garderoba capsulă",
+      "hook": {
+        "tip": "poveste",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "trend pe sunet",
+      "tema": "haine second-hand",
+      "hook": {
+        "tip": "soc",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "vlog",
+      "tema": "ce port la nuntă",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "trend pe sunet",
+      "tema": "ținută weekend munte",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "vlog",
+      "tema": "ținută pentru interviu",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "tutorial",
+      "tema": "alegerea pantofilor",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "fortata"
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "2 citate scoase: nu apar în textele analizate.",
+      "Clipul 4 e etichetat «tutorial», deși în sursă apare ca «Trend pe sunet».",
+      "Clipurile de colaborare 1 și 10 au formatele «review» și «tutorial» și integrările «mentiune» și «fortata», deși nu există transcrieri care să le susțină.",
+      "Tipurile și notele de hook, de exemplu «umor» la clipul 2 și «soc» la clipul 6, nu au susținere, pentru că niciun clip nu are transcriere.",
+      "Scorurile de ton și valorile «eleganță» și «creativitate» nu au susținere în texte, pentru că lipsesc transcrierile, bio-ul și comentariile.",
+      "Câmpul «subiecte» e gol, deși rezumatul și etichetele clipurilor enumeră teme clare, cum ar fi sacouri, second-hand și garderoba capsulă."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

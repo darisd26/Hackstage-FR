@@ -1,0 +1,169 @@
+{
+  "creator_id": "c30",
+  "amprenta": {
+    "valori": [
+      "mâncare",
+      "gătit acasă",
+      "autenticitate",
+      "preț accesibil",
+      "local / românesc",
+      "familie"
+    ],
+    "ton": {
+      "umor": 0.4,
+      "seriozitate": 0.6,
+      "energie": 0.5,
+      "eleganta": 0.2,
+      "autenticitate": 0.7,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "@chef.horia este un creator food din Timișoara, care le arată celor care vor să gătească acasă rețete practice, tutoriale și vlog-uri simple, cu un ton prietenos și autentic, inspirat din bucătăria de familie."
+  },
+  "public": {
+    "descriere": "Publicul nu se poate descrie din date demografice, pentru că nu există bio, comentarii sau articole de presă. Din titlurile clipurilor, se pare că îl urmăresc oameni interesați de gătit acasă, de rețete simple și de economisit la mâncare, deduse doar din conținut.",
+    "motivatori": {
+      "statut": 10,
+      "economie": 25,
+      "distractie": 15,
+      "siguranta": 15,
+      "apartenenta": 15,
+      "curiozitate": 20
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "tutorial",
+      "tema": "paste rapide",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "vlog",
+      "tema": "alegerea roșiilor",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "vlog",
+      "tema": "mic dejun săptămânal",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "tutorial",
+      "tema": "supă de toamnă",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "POV",
+      "tema": "gogoși de bunica",
+      "hook": {
+        "tip": "poveste",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "POV",
+      "tema": "frigider gol",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "vlog",
+      "tema": "ascuțirea cuțitelor",
+      "hook": {
+        "tip": "poveste",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "POV",
+      "tema": "desert fără cuptor",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "tutorial",
+      "tema": "street food în oraș",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "vorbit la cameră",
+      "tema": "cină pentru patru",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "1 citat scos: nu apar în textele analizate.",
+      "Scorurile de ton și formularea „ton prietenos și autentic” nu se sprijină pe nimic, pentru că niciun clip nu are transcriere.",
+      "Valorile „autenticitate”, „local / românesc” și „familie” se sprijină doar pe titluri izolate, de exemplu „gogoși ca la bunica”, iar asta e prea puțin.",
+      "Clipul 10 e marcat „mentiune”, deși titlul îl numește colaborare sponsorizată de Zâmbet Dental, iar formatul „vorbit la cameră” nu reiese din surse.",
+      "Tipurile și notele de hook nu se pot verifica, pentru că au fost date fără transcrieri.",
+      "„subiecte” este gol, deși clipurile au teme clare, iar nota „1 citat scos” nu are corespondent în surse, care nu conțin niciun citat."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

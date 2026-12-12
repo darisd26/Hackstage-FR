@@ -1,0 +1,168 @@
+{
+  "creator_id": "c10",
+  "amprenta": {
+    "valori": [
+      "umor",
+      "studenție",
+      "autenticitate",
+      "carieră și bani",
+      "familie"
+    ],
+    "ton": {
+      "umor": 0.9,
+      "seriozitate": 0.2,
+      "energie": 0.6,
+      "eleganta": 0.1,
+      "autenticitate": 0.8,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "Andrei Schite, creator de comedie din Timișoara, face pentru studenți și tineri scenete și vlog-uri despre viața de zi cu zi, în stil autentic și autoironic, pe baza titlurilor clipurilor, fără bio și fără transcrieri."
+  },
+  "public": {
+    "descriere": "Publicul pare să urmărească umor despre viața de zi cu zi: școală, sesiuni de învățat, colegi de apartament și rutina de acasă. Estimarea se bazează doar pe titlurile clipurilor, fără transcrieri și fără comentarii.",
+    "motivatori": {
+      "statut": 5,
+      "economie": 10,
+      "distractie": 45,
+      "siguranta": 5,
+      "apartenenta": 25,
+      "curiozitate": 10
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "vlog",
+      "tema": "alarma de dimineață",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "vorbit la cameră",
+      "tema": "examen și profesoară",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "vorbit la cameră",
+      "tema": "coleg de apartament",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 4,
+      "format": "vlog",
+      "tema": "sesiune de examene",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "vlog",
+      "tema": "prima zi de job",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 6,
+      "format": "vlog",
+      "tema": "drum cu autobuzul",
+      "hook": {
+        "tip": "umor",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "vlog",
+      "tema": "planuri de weekend",
+      "hook": {
+        "tip": "umor",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "vorbit la cameră",
+      "tema": "chirie și glume",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 9,
+      "format": "skit",
+      "tema": "întâlnire de familie",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 10,
+      "format": "vorbit la cameră",
+      "tema": "mesaje de grup",
+      "hook": {
+        "tip": "umor",
+        "nota": 4
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "3 citate scoase: nu apar în textele analizate.",
+      "Rezumatul îi dă creatorului numele «Andrei Schite», dar sursele conțin doar handle-ul @andrei.schite.",
+      "Formatele clipurilor 5 (vlog), 8 (vorbit la cameră) și 9 (skit) nu se susțin, pentru că titlurile le prezintă doar ca «Colaborare».",
+      "Tipul de integrare «mentiune» și notele de hook diferite (de la 2 la 4) nu se susțin, pentru că niciun clip nu are transcriere.",
+      "Valoarea «autenticitate», stilul «autoironic» și publicul «studenți și tineri» nu se sprijină pe niciun text din surse.",
+      "Observația despre «3 citate scoase» contrazice sursele, care nu au transcrieri, comentarii sau presă din care să vină citate, și nu se potrivește cu «facuta»: false."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

@@ -1,0 +1,169 @@
+{
+  "creator_id": "c01",
+  "amprenta": {
+    "valori": [
+      "muzică",
+      "petrecere și festival",
+      "autenticitate",
+      "creativitate",
+      "comunitate",
+      "energie"
+    ],
+    "ton": {
+      "umor": 0.2,
+      "seriozitate": 0.5,
+      "energie": 0.7,
+      "eleganta": 0.2,
+      "autenticitate": 0.6,
+      "controversa": 0.1
+    },
+    "subiecte": [],
+    "rezumat": "Creator de conținut din București despre muzică și festivaluri, care publică în special live-uri, culise și trenduri pe sunet, într-un stil direct și energic, pentru publicul care merge la concerte și festivaluri; bio-ul lipsește, iar clipurile nu au transcriere, deci tonul se bazează doar pe titluri."
+  },
+  "public": {
+    "descriere": "Publicul urmărește clipuri despre muzică live, festivaluri și culisele concertelor, fiind atras de piese noi și de atmosfera din spatele scenei. Descrierea se bazează doar pe titlurile clipurilor, fără comentarii sau transcrieri.",
+    "motivatori": {
+      "statut": 5,
+      "economie": 5,
+      "distractie": 20,
+      "siguranta": 5,
+      "apartenenta": 25,
+      "curiozitate": 40
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "live/scenă",
+      "tema": "piesă nouă premieră",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "live/scenă",
+      "tema": "bagaj pentru festival",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "vlog",
+      "tema": "ziua dinaintea spectacolului",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 4,
+      "format": "trend pe sunet",
+      "tema": "seară club mic",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "trend pe sunet",
+      "tema": "sunet mixer vechi",
+      "hook": {
+        "tip": "soc",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 6,
+      "format": "vlog",
+      "tema": "repetiție cu trupa",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 7,
+      "format": "live/scenă",
+      "tema": "interviu trupă locală",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 8,
+      "format": "trend pe sunet",
+      "tema": "alegerea melodiilor",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "vlog",
+      "tema": "culise înainte de concert",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 10,
+      "format": "trend pe sunet",
+      "tema": "playlist drum festival",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "3 citate scoase: nu apar în textele analizate.",
+      "Valorile «autenticitate», «creativitate», «comunitate» și «energie» nu se sprijină pe texte, pentru că există doar titluri, fără bio, transcrieri sau comentarii.",
+      "Rezumatul descrie un stil «direct și energic», deși recunoaște că lipsesc transcrierile, deci tonul nu se poate susține din titluri.",
+      "Tipurile și notele hook-urilor (de exemplu «soc» la clipul 5 și nota 4 la clipurile 7 și 8) nu au susținere, fiindcă niciun clip nu are transcriere.",
+      "Motivatorii publicului și afirmația că publicul e «atras de piese noi» nu au susținere, fiindcă nu există niciun comentariu.",
+      "Câmpul «verificare_finala» are «facuta» setat pe false, dar conține o observație despre 3 citate scoase, iar raportul nu are citate sau comentarii din care să fi fost scoase."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}

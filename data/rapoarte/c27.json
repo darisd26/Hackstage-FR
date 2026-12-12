@@ -1,0 +1,168 @@
+{
+  "creator_id": "c27",
+  "amprenta": {
+    "valori": [
+      "mâncare",
+      "gătit acasă",
+      "preț accesibil",
+      "local / românesc",
+      "autenticitate"
+    ],
+    "ton": {
+      "umor": 0.3,
+      "seriozitate": 0.6,
+      "energie": 0.5,
+      "eleganta": 0.2,
+      "autenticitate": 0.7,
+      "controversa": 0
+    },
+    "subiecte": [],
+    "rezumat": "Creator de conținut culinar din Cluj, care face tutoriale și vlog-uri practice despre mâncare de zi cu zi, rețete rapide și opțiuni ieftine, într-un stil simplu și apropiat, cu câteva colaborări sponsorizate marcate clar."
+  },
+  "public": {
+    "descriere": "Publicul pare interesat de gătit acasă, rețete rapide și sfaturi practice, judecând după titlurile clipurilor de tutorial și vlog. Fără comentarii, bio sau presă, concluzia se bazează doar pe titluri.",
+    "motivatori": {
+      "statut": 10,
+      "economie": 30,
+      "distractie": 15,
+      "siguranta": 5,
+      "apartenenta": 10,
+      "curiozitate": 30
+    }
+  },
+  "etichete_clipuri": [
+    {
+      "nr": 1,
+      "format": "tutorial",
+      "tema": "supă de legume",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 2,
+      "format": "vlog",
+      "tema": "alegerea roșiilor",
+      "hook": {
+        "tip": "intrebare",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 3,
+      "format": "vorbit la cameră",
+      "tema": "mic dejun săptămânal",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 4,
+      "format": "vlog",
+      "tema": "cină pentru patru",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 5,
+      "format": "tutorial",
+      "tema": "gogoși de bunica",
+      "hook": {
+        "tip": "poveste",
+        "nota": 3
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 6,
+      "format": "tutorial",
+      "tema": "street food în oraș",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": null
+    },
+    {
+      "nr": 7,
+      "format": "tutorial",
+      "tema": "paste în 15 minute",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 4
+      },
+      "integrare": "mentiune"
+    },
+    {
+      "nr": 8,
+      "format": "tutorial",
+      "tema": "ascuțirea cuțitelor",
+      "hook": {
+        "tip": "promisiune",
+        "nota": 2
+      },
+      "integrare": null
+    },
+    {
+      "nr": 9,
+      "format": "POV",
+      "tema": "desert fără cuptor",
+      "hook": {
+        "tip": "soc",
+        "nota": 3
+      },
+      "integrare": null
+    },
+    {
+      "nr": 10,
+      "format": "vlog",
+      "tema": "frigider gol",
+      "hook": {
+        "tip": "umor",
+        "nota": 3
+      },
+      "integrare": null
+    }
+  ],
+  "comentarii": {
+    "etichete": [],
+    "procente": {
+      "gen": 0,
+      "poz": 0,
+      "intre": 0,
+      "crit": 0,
+      "tox": 0
+    }
+  },
+  "riscuri": [],
+  "semne_bune": [],
+  "nimic_in_presa": true,
+  "verificare_finala": {
+    "facuta": true,
+    "observatii": [
+      "3 citate scoase: nu apar în textele analizate.",
+      "Valoarea «autenticitate» din amprentă și scorul ridicat de autenticitate din ton nu au susținere, deoarece lipsesc transcrierile, bio-ul și comentariile.",
+      "Tipurile și notele de hook, de exemplu «soc» la clipul 9 și «umor» la clipul 10, nu se pot susține doar din titluri, fără transcrieri.",
+      "Integrarea «mentiune» la clipurile 3, 5 și 7 nu are susținere, pentru că textele arată doar că sunt sponsorizate, nu cum apare brandul în clip.",
+      "Formatul «vorbit la cameră» la clipul 3 nu reiese din titlul clipului.",
+      "Verificarea finală e marcată ca nefăcută, deși observația ei spune că au fost scoase citate."
+    ]
+  },
+  "pasi_esuati": [],
+  "modele": {
+    "public": "claude-haiku-5-5",
+    "valori": "claude-haiku-5-5",
+    "linii_rosii": "claude-haiku-5-5",
+    "investigator": "claude-sonnet-5-5",
+    "sinteza": "claude-opus-5-5"
+  },
+  "generat_cu_ai": true
+}
