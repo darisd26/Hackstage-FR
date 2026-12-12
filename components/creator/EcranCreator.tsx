@@ -10,7 +10,9 @@ import { AnalizaCreator } from "@/components/control/AnalizaCreator";
 import { BadgeDateFictive, BadgeGeneratCuAI, Button, Card, RiskLight, ScoreRing } from "@/components/ui";
 import styles from "@/components/intrare/intrare.module.css";
 import type { RezultatCreator } from "@/lib/creator/branduri-creator";
+import { ETICHETE_NISA } from "@/lib/creator/nise";
 import { fmtEur } from "@/lib/engine/format";
+import type { Nisa } from "@/lib/engine/reper";
 import type { StareJob } from "@/lib/types";
 import cs from "./creator.module.css";
 
@@ -20,11 +22,16 @@ export interface ProfilLive {
   nume: string;
   platforma: string;
   onorariu_eur: number;
+  nisa: Nisa;
+  oras: string;
 }
 
 export interface AnalizaAfisata {
   rezumat: string;
   valori: string[];
+  nume: string;
+  nisa: string;
+  oras: string;
   onorariu_eur: number;
   nume_branduri: Record<string, string>;
   rezultat: RezultatCreator;
@@ -33,9 +40,14 @@ export interface AnalizaAfisata {
 export interface EcranCreatorProps {
   profiluri: ProfilLive[];
   industrii: string[];
+  nise: Nisa[];
+  orase: string[];
   selectat: string | null;
   liniiInitiale: string[];
   onorariuInitial: string;
+  numeInitial: string;
+  nisaInitiala: Nisa | null;
+  orasInitial: string;
   analiza: AnalizaAfisata | null;
 }
 
@@ -49,7 +61,19 @@ type Cheie = (typeof PLATFORME)[number]["cheie"];
 
 const normal = (h: string) => h.trim().toLowerCase().replace(/^@/, "");
 
-export function EcranCreator({ profiluri, industrii, selectat, liniiInitiale, onorariuInitial, analiza }: EcranCreatorProps) {
+export function EcranCreator({
+  profiluri,
+  industrii,
+  nise,
+  orase,
+  selectat,
+  liniiInitiale,
+  onorariuInitial,
+  numeInitial,
+  nisaInitiala,
+  orasInitial,
+  analiza,
+}: EcranCreatorProps) {
   const router = useRouter();
   const ales = profiluri.find((p) => p.id === selectat) ?? null;
 
@@ -58,6 +82,9 @@ export function EcranCreator({ profiluri, industrii, selectat, liniiInitiale, on
     instagram: ales?.platforma === "instagram" ? ales.handle : "",
     youtube: ales?.platforma === "youtube" ? ales.handle : "",
   }));
+  const [nume, setNume] = useState(numeInitial || ales?.nume || "");
+  const [nisa, setNisa] = useState<Nisa | null>(nisaInitiala ?? ales?.nisa ?? null);
+  const [oras, setOras] = useState(orasInitial || ales?.oras || "");
   const [onorariu, setOnorariu] = useState(onorariuInitial);
   const [linii, setLinii] = useState<string[]>(liniiInitiale);
   const [acord, setAcord] = useState(ales !== null);
@@ -73,6 +100,9 @@ export function EcranCreator({ profiluri, industrii, selectat, liniiInitiale, on
   function alegeExemplu(p: ProfilLive) {
     const cheie = (PLATFORME.some((x) => x.cheie === p.platforma) ? p.platforma : "tiktok") as Cheie;
     setHandles({ tiktok: "", instagram: "", youtube: "", [cheie]: p.handle });
+    setNume(p.nume);
+    setNisa(p.nisa);
+    setOras(p.oras);
     if (!onorariu) setOnorariu(String(p.onorariu_eur));
     setEroare(null);
   }
@@ -93,6 +123,9 @@ export function EcranCreator({ profiluri, industrii, selectat, liniiInitiale, on
     const q = new URLSearchParams({ id: gasit.id });
     const suma = Number(onorariu.replace(/\./g, "").replace(",", "."));
     if (onorariu.trim() && Number.isFinite(suma) && suma > 0) q.set("onorariu", String(Math.round(suma)));
+    if (nume.trim()) q.set("nume", nume.trim());
+    if (nisa) q.set("nisa", nisa);
+    if (oras) q.set("oras", oras);
     for (const l of linii) q.append("linie", l);
     router.push(`/creator?${q.toString()}`);
   }
@@ -110,7 +143,7 @@ export function EcranCreator({ profiluri, industrii, selectat, liniiInitiale, on
         <p className={`mono ${styles.eticheta}`}>Sunt creator</p>
         <h1 className={styles.titluPagina}>Cu ce branduri ai putea lucra</h1>
         <p className={styles.explicatie}>
-          Scrii handle-urile tale, ce nu promovezi și cât ceri pe clip. AI-ul îți citește profilul o singură dată, apoi
+          Scrii cine ești, handle-urile tale, ce nu promovezi și cât ceri pe clip. AI-ul îți citește profilul o singură dată, apoi
           formula te compară cu fiecare brand, la fel cum te vede brandul.
         </p>
       </div>
@@ -131,6 +164,48 @@ export function EcranCreator({ profiluri, industrii, selectat, liniiInitiale, on
           cauta();
         }}
       >
+        <div className={cs.identitate}>
+          <div className={styles.camp}>
+            <label className={styles.label} htmlFor="nume">
+              Numele tău
+            </label>
+            <input
+              id="nume"
+              className={styles.input}
+              type="text"
+              autoComplete="name"
+              maxLength={60}
+              placeholder="cum vrei să apari pe card"
+              value={nume}
+              onChange={(e) => setNume(e.target.value)}
+            />
+          </div>
+          <div className={styles.camp}>
+            <label className={styles.label} htmlFor="oras">
+              Orașul tău
+            </label>
+            <select id="oras" className={styles.select} value={oras} onChange={(e) => setOras(e.target.value)}>
+              <option value="">Alege orașul</option>
+              {orase.map((o) => (
+                <option key={o} value={o}>
+                  {o}
+                </option>
+              ))}
+            </select>
+          </div>
+        </div>
+
+        <fieldset className={`${styles.camp} ${cs.grup}`}>
+          <legend className={styles.label}>Nișa ta</legend>
+          <div className={styles.chipuri}>
+            {nise.map((n) => (
+              <button key={n} type="button" className={styles.chip} aria-pressed={nisa === n} onClick={() => setNisa(n)}>
+                {ETICHETE_NISA[n]}
+              </button>
+            ))}
+          </div>
+        </fieldset>
+
         <div className={cs.handluri}>
           {PLATFORME.map((p) => (
             <div key={p.cheie} className={styles.camp}>
@@ -220,6 +295,9 @@ function Branduri({ analiza }: { analiza: AnalizaAfisata }) {
           <p className={`mono ${styles.eticheta}`}>Amprenta ta</p>
           <BadgeGeneratCuAI />
         </div>
+        <p className={cs.meta}>
+          {analiza.nume} · {analiza.nisa} · {analiza.oras}
+        </p>
         <p className={cs.text}>{analiza.rezumat}</p>
         <p className={cs.meta}>
           Valori: {analiza.valori.join(", ")} · Onorariu folosit: {fmtEur(analiza.onorariu_eur)}

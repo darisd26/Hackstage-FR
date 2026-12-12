@@ -1,6 +1,24 @@
 /* Ecranul creatorului (/creator). Învelișul, formularul și chipurile vin din intrare.module.css; aici doar ce e nou.
    Fără efecte noi (03_design_ovrlap.md): culorile vin din tokeni, portocaliul rămâne doar pe „Analizează”. */
 
+.identitate {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-4);
+}
+
+.grup {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.grup > legend {
+  padding: 0;
+  margin-bottom: var(--sp-2);
+}
+
 .handluri {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -92,6 +110,7 @@
 }
 
 @media (max-width: 800px) {
+  .identitate,
   .handluri {
     grid-template-columns: 1fr;
   }

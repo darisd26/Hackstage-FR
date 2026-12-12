@@ -5,7 +5,9 @@ import { AZI_IMPLICIT } from "@/lib/engine/adaptor";
 import { aplicaFiltre } from "@/lib/engine/filtre";
 import type { CreatorMotor } from "@/lib/engine/intrari";
 import { scoreaza } from "@/lib/engine/potrivire";
+import type { Nisa } from "@/lib/engine/reper";
 import type { AmprentaBrand, MotivExclus, PotrivireCreator } from "@/lib/types";
+import { ETICHETE_NISA } from "./nise";
 
 export interface BrandIntrare {
   amprenta: AmprentaBrand;
@@ -35,14 +37,39 @@ export interface PreferinteCreator {
   linii_rosii?: string[];
   /** onorariul scris în formular; înlocuiește pe cel din profil */
   onorariu_eur?: number | null;
+  /** numele scris în formular; înlocuiește numele afișat (și inițialele) */
+  nume_afisat?: string | null;
+  /** nișa aleasă; schimbă reperul din formulă (REPERE) și nișa de pe card */
+  nisa?: Nisa | null;
+  /** orașul creatorului; apare în profil, nu intră în scor (scorul folosește orașele audienței) */
+  oras?: string | null;
 }
+
+const initiale = (nume: string) =>
+  nume
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((w) => w[0])
+    .join("")
+    .slice(0, 2)
+    .toUpperCase();
 
 /** Profilul cu ce a scris creatorul în formular. */
 export function cuPreferinte(c: CreatorMotor, p: PreferinteCreator): CreatorMotor {
   const linii = [...c.linii_rosii_proprii];
   for (const l of p.linii_rosii ?? []) if (l.trim() && !linii.includes(l)) linii.push(l);
   const onorariu = p.onorariu_eur && p.onorariu_eur > 0 ? Math.round(p.onorariu_eur) : c.onorariu_eur;
-  return { ...c, linii_rosii_proprii: linii, onorariu_eur: onorariu };
+  const nume = p.nume_afisat?.trim();
+  const nisa = p.nisa && p.nisa !== c.nisa ? p.nisa : null;
+  const oras = p.oras?.trim();
+  return {
+    ...c,
+    linii_rosii_proprii: linii,
+    onorariu_eur: onorariu,
+    ...(nume ? { nume_afisat: nume, initiale: initiale(nume) } : {}),
+    ...(nisa ? { nisa, nisa_afisata: ETICHETE_NISA[nisa] } : {}),
+    ...(oras ? { oras } : {}),
+  };
 }
 
 /** Brandurile pentru un creator analizat: potrivite (scor descrescător) și excluse (cu motivul). */

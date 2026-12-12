@@ -52,4 +52,22 @@ describe("cuPreferinte", () => {
     expect(c.linii_rosii_proprii.filter((l) => l === "alcool")).toHaveLength(1);
     expect(c.onorariu_eur).toBe(baza.onorariu_eur);
   });
+
+  it("numele, nișa și orașul din formular înlocuiesc profilul", () => {
+    const c = cuPreferinte(analizat("c32"), { nume_afisat: "Demo Creator", nisa: "fitness", oras: "Cluj" });
+    expect(c.nume_afisat).toBe("Demo Creator");
+    expect(c.initiale).toBe("DC");
+    expect(c.nisa).toBe("fitness");
+    expect(c.nisa_afisata).toBe("Fitness");
+    expect(c.oras).toBe("Cluj");
+  });
+
+  it("câmpurile goale păstrează profilul", () => {
+    const baza = analizat("c31");
+    const c = cuPreferinte(baza, { nume_afisat: "  ", nisa: null, oras: "" });
+    expect(c.nume_afisat).toBe(baza.nume_afisat);
+    expect(c.nisa).toBe(baza.nisa);
+    expect(c.nisa_afisata).toBe(baza.nisa_afisata);
+    expect(c.oras).toBe(baza.oras);
+  });
 });

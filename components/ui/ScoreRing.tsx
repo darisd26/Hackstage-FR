@@ -44,6 +44,8 @@ export function ScoreRing({ scor, marime = 160 }: ScoreRingProps) {
   const lungime = 2 * Math.PI * raza;
   const centru = marime / 2;
   const dimensiune = marime / 160;
+  // Sub 100px eticheta „% MATCH” (14px mono, fixă) nu mai încape în cerc: rămâne doar „%”.
+  const compact = marime < 100;
 
   return (
     <div
@@ -73,7 +75,7 @@ export function ScoreRing({ scor, marime = 160 }: ScoreRingProps) {
         >
           {Math.round(afisat)}
         </span>
-        <span className={styles.sufix}>% MATCH</span>
+        <span className={styles.sufix}>{compact ? "%" : "% MATCH"}</span>
       </div>
     </div>
   );
