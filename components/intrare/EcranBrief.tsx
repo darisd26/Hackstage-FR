@@ -10,6 +10,7 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { Logo } from "@/components/brand/Logo";
 import { BadgeDateFictive, Button } from "@/components/ui";
+import { salveazaBriefCustom } from "@/lib/amprenta/sesiune";
 import styles from "./intrare.module.css";
 
 export interface ExempluBrief {
@@ -46,22 +47,44 @@ export function EcranBrief({ exemple, initial }: EcranBriefProps) {
     setEroare(null);
   }
 
+  function normalizeazaUrl(brut: string): string | undefined {
+    const curat = brut.trim();
+    if (!curat) return undefined;
+    if (/^https?:\/\//i.test(curat)) return curat;
+    if (curat.startsWith("/")) return curat;
+    return `https://${curat}`;
+  }
+
   function genereaza() {
     if (ales) {
       router.push(`/amprenta?brand=${encodeURIComponent(ales)}`);
       return;
     }
-    const url = site.trim();
-    if (!/^https?:\/\//i.test(url)) {
-      setEroare("Lipește adresa completă a site-ului (cu https://) sau alege un exemplu de mai sus.");
+    const url = normalizeazaUrl(site);
+    const p = produs.trim() || undefined;
+    const d = detalii.trim() || undefined;
+    const b = brief.trim() || undefined;
+    if (!url && !p && !d && !b) {
+      setEroare("Introdu adresa unui site, detalii despre firmă sau alege un exemplu de mai sus.");
       return;
     }
-    router.push(`/amprenta?url=${encodeURIComponent(url)}`);
+    if (url && !url.startsWith("/")) {
+      try {
+        new URL(url);
+      } catch {
+        setEroare("Adresa site-ului nu pare validă. Exemplu: https://firma-ta.ro");
+        return;
+      }
+    }
+    salveazaBriefCustom({ url, produs: p, detalii: d, brief: b });
+    const qs = url ? `custom=1&url=${encodeURIComponent(url)}` : "custom=1";
+    router.push(`/amprenta?${qs}`);
   }
 
   // Dacă omul schimbă adresa site-ului, nu mai e exemplul ales.
   function schimbaSite(v: string) {
     setSite(v);
+    setEroare(null);
     if (ales && v !== exemple.find((e) => e.id === ales)?.site) setAles(null);
   }
 

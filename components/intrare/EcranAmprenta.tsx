@@ -11,7 +11,7 @@ import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
 import { Logo } from "@/components/brand/Logo";
 import { Badge, BadgeDateFictive, BadgeGeneratCuAI, Button } from "@/components/ui";
-import { salveazaAmprenta } from "@/lib/amprenta/sesiune";
+import { citesteBriefCustom, salveazaAmprenta } from "@/lib/amprenta/sesiune";
 import { fmtEur } from "@/lib/engine/format";
 import {
   SUBIECTE_SENSIBILE,
@@ -67,6 +67,7 @@ type Stare = "lucru" | "gata" | "eroare";
 export interface EcranAmprentaProps {
   brandId: string | null;
   url: string | null;
+  custom?: boolean;
 }
 
 /** Citește un răspuns SSE (POST) și apelează `la` pentru fiecare eveniment. */
@@ -93,7 +94,7 @@ async function citesteSse(r: Response, la: (ev: string, date: unknown) => void) 
   }
 }
 
-export function EcranAmprenta({ brandId, url }: EcranAmprentaProps) {
+export function EcranAmprenta({ brandId, url, custom = false }: EcranAmprentaProps) {
   const router = useRouter();
   const [pasi, setPasi] = useState<PasAfisat[]>(PASI_INITIALI);
   const [stare, setStare] = useState<Stare>("lucru");
@@ -111,10 +112,19 @@ export function EcranAmprenta({ brandId, url }: EcranAmprentaProps) {
     setAmprenta(null);
     const ceas = window.setTimeout(() => setLent(true), PRAG_LENT_MS);
     try {
+      const briefCustom = !brandId ? citesteBriefCustom() : null;
+      const corpCerere = brandId
+        ? { brand_id: brandId }
+        : {
+            url: url ?? briefCustom?.url,
+            produs: briefCustom?.produs,
+            detalii: briefCustom?.detalii,
+            brief: briefCustom?.brief,
+          };
       const r = await fetch("/api/brand-job", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(brandId ? { brand_id: brandId } : { url }),
+        body: JSON.stringify(corpCerere),
       });
       if (!r.ok || !r.body) {
         const corp = (await r.json().catch(() => null)) as { mesaj?: string } | null;
@@ -139,7 +149,7 @@ export function EcranAmprenta({ brandId, url }: EcranAmprentaProps) {
       window.clearTimeout(ceas);
       setLent(false);
     }
-  }, [brandId, url]);
+  }, [brandId, url, custom]);
 
   useEffect(() => {
     if (pornit.current) return; // o singură pornire (și în dezvoltare, unde efectele rulează de două ori)

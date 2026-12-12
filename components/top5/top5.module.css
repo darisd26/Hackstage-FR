@@ -67,6 +67,21 @@
   color: var(--text-secundar);
 }
 
+.gol {
+  padding: var(--sp-6);
+  border: 1px dashed var(--linie);
+  border-radius: var(--raza-card);
+  background: var(--alb-pur);
+}
+
+.linkActiune {
+  display: inline-flex;
+  font-weight: 500;
+  color: var(--indigo);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .numar {
   font-size: var(--text-xs);
   padding: 2px var(--sp-2);

@@ -1,8 +1,16 @@
 // Amprenta corectată pe ecranul 3 ajunge pe ecranul 4 prin sessionStorage (aceeași filă).
-// Ecranul 4 o trimite la /api/match și afișează rezultatul calculat din amprenta corectată.
+// Tot aici păstrăm și datele introduse pe ecranul 2 (orice site + detalii despre firmă) pentru ecranul 3.
 import type { AmprentaBrand } from "@/lib/types";
 
 const CHEIE = "ovrlap:amprenta";
+const CHEIE_BRIEF = "ovrlap:brief";
+
+export interface BriefCustom {
+  url?: string;
+  produs?: string;
+  detalii?: string;
+  brief?: string;
+}
 
 export function salveazaAmprenta(a: AmprentaBrand): void {
   try {
@@ -28,3 +36,21 @@ export function stergeAmprenta(): void {
     /* nimic */
   }
 }
+
+export function salveazaBriefCustom(b: BriefCustom): void {
+  try {
+    sessionStorage.setItem(CHEIE_BRIEF, JSON.stringify(b));
+  } catch {
+    /* nimic */
+  }
+}
+
+export function citesteBriefCustom(): BriefCustom | null {
+  try {
+    const t = sessionStorage.getItem(CHEIE_BRIEF);
+    return t ? (JSON.parse(t) as BriefCustom) : null;
+  } catch {
+    return null;
+  }
+}
+
