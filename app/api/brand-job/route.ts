@@ -53,8 +53,13 @@ export async function POST(req: Request) {
           /* clientul a plecat */
         }
       };
+      // ultimul pas picat, ca mesajul de eroare să spună unde s-a oprit
+      const urma = { pasPicat: null as string | null };
       try {
-        const emite = (e: EvenimentProgres) => trimite("progres", e);
+        const emite = (e: EvenimentProgres) => {
+          if (e.stare_pas === "esuat") urma.pasPicat = e.eticheta;
+          trimite("progres", e);
+        };
         let r: RezultatJob;
         if (dinCache && brand) {
           r = await ruleazaJobBrandDinCache({ brand, emite });
@@ -80,8 +85,14 @@ export async function POST(req: Request) {
         }
         if (!r.amprenta) throw new Error("fara_amprenta");
         trimite("rezultat", { amprenta: r.amprenta, potrivire: r.potrivire });
-      } catch {
-        trimite("eroare", { mesaj: "Jobul de brand a eșuat." });
+      } catch (e) {
+        const motiv = e instanceof Error ? e.message : "eroare";
+        console.error(`[brand-job] eșuat${urma.pasPicat ? ` la „${urma.pasPicat}”` : ""}: ${motiv.replace(/sk-[A-Za-z0-9_-]+/g, "[ascuns]")}`);
+        trimite("eroare", {
+          mesaj: urma.pasPicat
+            ? `AI-ul nu a răspuns la pasul „${urma.pasPicat}”. Încearcă din nou peste câteva secunde.`
+            : "Jobul de brand a eșuat.",
+        });
       } finally {
         try {
           controller.close();

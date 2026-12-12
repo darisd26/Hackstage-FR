@@ -13,7 +13,11 @@ import {
 } from "./schemas";
 
 export const MODEL_IMPLICIT = "claude-haiku-5-5";
-export const TIMEOUT_PAS_MS = 20_000;
+export const TIMEOUT_PAS_MS = 30_000;
+/** Pauza înainte de o nouă încercare după o eroare a AI-ului (timeout, suprasolicitare); crește cu fiecare încercare. */
+export const PAUZA_REINCERCARE_MS = 1_500;
+/** Câte încercări are un pas când AI-ul dă eroare. La JSON invalid rămâne o singură reîncercare, ca înainte. */
+const MAX_INCERCARI = 3;
 
 export function modelRapid(): string {
   return process.env.AI_MODEL_RAPID || MODEL_IMPLICIT;
@@ -40,6 +44,8 @@ export interface OptiuniPas {
   timeoutMs?: number;
   /** Apelat înainte de a doua încercare (pasul trimite starea „reincerc”). */
   laReincerc?: () => void;
+  /** Pauza de bază dintre încercări după o eroare a AI-ului; implicit PAUZA_REINCERCARE_MS. */
+  pauzaMs?: number;
 }
 
 export class EroarePas extends Error {}
@@ -68,7 +74,22 @@ async function cuTimeout<T>(ms: number, f: (signal: AbortSignal) => Promise<T>):
   }
 }
 
-/** O cerere AI cu JSON validat; la JSON invalid sau timeout reîncearcă o dată, apoi aruncă EroarePas. */
+/** Eroarea AI-ului într-un rând scurt pentru jurnal (codul HTTP dacă există), fără nimic ce seamănă a cheie. */
+function descrieEroare(e: unknown): string {
+  if (!(e instanceof Error)) return "eroare necunoscută";
+  const status = (e as { status?: unknown }).status;
+  const text = `${typeof status === "number" ? `HTTP ${status} · ` : ""}${e.name}: ${e.message}`;
+  return text.replace(/sk-[A-Za-z0-9_-]+/g, "[ascuns]").replace(/\s+/g, " ").slice(0, 300);
+}
+
+const asteapta = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
+
+/**
+ * O cerere AI cu JSON validat.
+ * - Eroare a AI-ului (timeout, suprasolicitare, rețea): până la 3 încercări, cu pauză crescătoare între ele.
+ * - JSON invalid: o singură reîncercare, ca înainte.
+ * Fiecare încercare picată se scrie în jurnalul serverului; la final aruncă EroarePas cu ultimul motiv.
+ */
 export async function cereJson<S extends z.ZodType>(
   schema: S,
   sistem: string,
@@ -76,9 +97,12 @@ export async function cereJson<S extends z.ZodType>(
   opt: OptiuniPas,
 ): Promise<z.infer<S>> {
   const model = opt.model ?? modelRapid();
+  const pas = /^\[([^\]]+)\]/.exec(sistem)?.[1] ?? "pas";
   let ultima = "necunoscută";
-  for (let incercare = 0; incercare < 2; incercare++) {
+  let invalide = 0;
+  for (let incercare = 0; incercare < MAX_INCERCARI; incercare++) {
     if (incercare === 1) opt.laReincerc?.();
+    let text: string;
     try {
       const r = await cuTimeout(opt.timeoutMs ?? TIMEOUT_PAS_MS, (signal) =>
         opt.client.messages.create(
@@ -86,13 +110,28 @@ export async function cereJson<S extends z.ZodType>(
           { signal },
         ),
       );
-      const text = r.content.map((c) => (c.type === "text" ? (c.text ?? "") : "")).join("");
-      const parsat = schema.safeParse(extrageJson(text));
+      text = r.content.map((c) => (c.type === "text" ? (c.text ?? "") : "")).join("");
+    } catch (e) {
+      ultima = descrieEroare(e);
+      console.warn(`[ai] ${pas}: încercarea ${incercare + 1}/${MAX_INCERCARI} a eșuat: ${ultima}`);
+      if (incercare < MAX_INCERCARI - 1) await asteapta((opt.pauzaMs ?? PAUZA_REINCERCARE_MS) * (incercare + 1));
+      continue;
+    }
+    let date: unknown;
+    try {
+      date = extrageJson(text);
+    } catch (e) {
+      date = undefined;
+      ultima = e instanceof Error ? e.message : "fără JSON";
+    }
+    if (date !== undefined) {
+      const parsat = schema.safeParse(date);
       if (parsat.success) return parsat.data;
       ultima = parsat.error.issues[0]?.message ?? "schemă nerespectată";
-    } catch (e) {
-      ultima = e instanceof Error ? e.message : "eroare";
     }
+    console.warn(`[ai] ${pas}: încercarea ${incercare + 1} a întors JSON invalid: ${ultima.slice(0, 200)}`);
+    invalide++;
+    if (invalide >= 2) break;
   }
   throw new EroarePas(`Pasul AI a eșuat: ${ultima}`);
 }
