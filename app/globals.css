@@ -1,0 +1,21 @@
+/* Tokenurile de culoare din build-plan/Daris/03_design_ovrlap.md. Fonturile și componentele vin la pasul de design. */
+:root {
+  --alb-curat: #fafafa;
+  --alb-pur: #ffffff;
+  --indigo: #3d348b;
+  --indigo-inchis: #1e1a40;
+  --portocaliu: #f35b04;
+  --risc-verde: #1f9d5b;
+  --risc-chihlimbar: #d99a00;
+  --risc-rosu: #d92d3a;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--alb-curat);
+  color: var(--indigo-inchis);
+  font-family: system-ui, sans-serif;
+  font-size: 16px;
+}
