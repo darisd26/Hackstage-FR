@@ -15,6 +15,7 @@ import {
   fmtProcent,
   numeLuna,
 } from "@/lib/engine/format";
+import { citesteAmprenta } from "@/lib/amprenta/sesiune";
 import type { ExtraDetaliu } from "@/lib/engine/detaliu";
 import type { DetaliuCreator, GrupaVarsta, Motivator, PotrivireCreator } from "@/lib/types";
 import { CardPotrivire } from "./CardPotrivire";
@@ -23,6 +24,7 @@ import { CumColaborati } from "./CumColaborati";
 import { Cost } from "./Cost";
 import { GraficLunar } from "./GraficLunar";
 import { Radar } from "./Radar";
+import { RaportInPanou } from "./RaportInPanou";
 import { Semnatura } from "./Semnatura";
 import styles from "./detaliu.module.css";
 
@@ -89,7 +91,20 @@ export function PanouDetaliu({ creator: c, brandId, onInchide }: PanouDetaliuPro
   useEffect(() => {
     const control = new AbortController();
     setStare({ tip: "incarca" });
-    fetch(`/api/creator/${encodeURIComponent(c.creator_id)}?brand=${encodeURIComponent(brandId)}`, { signal: control.signal })
+    // Dacă top-ul s-a calculat pe amprenta corectată pe ecranul 3, trimitem aceeași amprentă (POST),
+    // ca scorul din panou să fie cel de pe card. Altfel, amprenta fixă a brandului (GET).
+    const salvata = citesteAmprenta();
+    const url = `/api/creator/${encodeURIComponent(c.creator_id)}`;
+    const cerere =
+      salvata && salvata.id === brandId
+        ? fetch(url, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ amprenta: salvata }),
+            signal: control.signal,
+          })
+        : fetch(`${url}?brand=${encodeURIComponent(brandId)}`, { signal: control.signal });
+    cerere
       .then(async (r) => {
         const corp = await r.json().catch(() => null);
         if (!r.ok) throw new Error(corp?.eroare ?? "Nu am putut încărca detaliile.");
@@ -408,6 +423,10 @@ function Continut({ d, p, brandId }: { d: DetaliuPanou; p: PotrivireCreator; bra
           </ul>
         </Sectiune>
       )}
+
+      <Sectiune titlu="Ce a găsit analiza">
+        <RaportInPanou creatorId={p.creator_id} />
+      </Sectiune>
 
       <Sectiune titlu="Conceptul de campanie">
         <ConceptInPanou brandId={brandId} creatorId={p.creator_id} />
