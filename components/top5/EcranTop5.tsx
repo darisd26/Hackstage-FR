@@ -6,6 +6,7 @@ import type { CSSProperties } from "react";
 import { Logo } from "@/components/brand/Logo";
 import { Badge, BadgeDateFictive, BadgeGeneratCuAI, Button } from "@/components/ui";
 import { fmtEur, fmtK, fmtNumar } from "@/lib/engine/format";
+import { CREATORI } from "@/lib/engine/sursa-creatori";
 import type { AmprentaBrand, PotrivireCreator, RezultatPotrivire } from "@/lib/types";
 import { CardCreator } from "./CardCreator";
 import { ExclusiPliati } from "./ExclusiPliati";
@@ -23,7 +24,8 @@ export function EcranTop5({ brand, rezultat }: EcranTop5Props) {
   const semnalati = rezultat.semnalati ?? [];
   const live = rezultat.profiluri_live ?? [];
   const toti: PotrivireCreator[] = [...top, ...semnalati];
-  const handle = (id: string) => toti.find((c) => c.creator_id === id)?.handle ?? id;
+  const handle = (id: string) =>
+    toti.find((c) => c.creator_id === id)?.handle ?? CREATORI.find((c) => c.id === id)?.handle ?? id;
 
   return (
     <main className={styles.ecran}>
@@ -144,7 +146,7 @@ export function EcranTop5({ brand, rezultat }: EcranTop5Props) {
         </div>
         <p className={styles.explicatie}>
           {rezultat.buget_mesaj}
-          {combinatie.include_micro ? " Include un micro-influencer." : ""}
+          {combinatie.include_micro && !rezultat.buget_mesaj.includes("micro-influencer") ? " Include un micro-influencer." : ""}
         </p>
       </section>
     </main>

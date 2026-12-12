@@ -263,10 +263,9 @@ export function EcranAmprenta({ brandId, url }: EcranAmprentaProps) {
                     ))}
                     <div className={styles.randDistributie}>
                       <span>Gen</span>
-                      <span className="mono">
+                      <span className="mono" style={{ gridColumn: "2 / -1" }}>
                         {amprenta.public_tinta.gen.F}% femei · {amprenta.public_tinta.gen.B}% bărbați
                       </span>
-                      <span />
                     </div>
                   </div>
                   <div className={styles.camp}>
