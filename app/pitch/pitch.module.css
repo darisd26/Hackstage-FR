@@ -203,6 +203,105 @@
   margin: clamp(24px, 4vh, 48px) 0 0;
 }
 
+/* Slide 2: cei trei pași, legați de o linie fină */
+.pasi {
+  list-style: none;
+  padding: 0;
+  margin: clamp(32px, 6vh, 64px) 0 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 56px);
+  max-width: 1240px;
+  position: relative;
+}
+
+.pasi::before {
+  content: "";
+  position: absolute;
+  top: 28px;
+  left: 28px;
+  right: calc((100% - 2 * clamp(24px, 3vw, 56px)) / 3 - 28px);
+  height: 1px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0.12));
+  z-index: -1;
+}
+
+.pasNumar {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: #1e1a40;
+  font-family: var(--font-mono), monospace;
+  font-size: 24px;
+}
+
+.pasTitlu {
+  font-family: var(--font-titlu), sans-serif;
+  font-weight: 700;
+  font-size: clamp(28px, 2.6vw, 44px);
+  line-height: 1.15;
+  margin: 20px 0 0;
+}
+
+.pasText {
+  font-family: var(--font-text), sans-serif;
+  font-size: 24px;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.85);
+  margin: 10px 0 0;
+}
+
+/* Slide 3: ponderile formulei, ca bare */
+.factori {
+  list-style: none;
+  padding: 0;
+  margin: clamp(28px, 5vh, 52px) 0 0;
+  display: grid;
+  gap: clamp(10px, 1.6vh, 18px);
+  max-width: 1240px;
+}
+
+.factor {
+  display: grid;
+  grid-template-columns: 4.2ch minmax(120px, 280px) minmax(9em, auto) 1fr;
+  align-items: center;
+  gap: clamp(14px, 1.6vw, 28px);
+  font-family: var(--font-text), sans-serif;
+  font-size: 24px;
+  line-height: 1.3;
+}
+
+.factorPondere {
+  font-family: var(--font-mono), monospace;
+  text-align: right;
+}
+
+.factorBara {
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+}
+
+.factorBara > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #8f86e6, #ffffff);
+}
+
+.factorNume {
+  font-family: var(--font-titlu), sans-serif;
+  font-weight: 700;
+}
+
+.factorText {
+  color: rgba(255, 255, 255, 0.75);
+}
+
 /* Navigarea: discretă, în partea de jos. */
 .comenzi {
   position: absolute;

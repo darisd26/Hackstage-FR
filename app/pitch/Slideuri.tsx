@@ -2,9 +2,42 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { Logo } from "@/components/brand/Logo";
+import { fmtEur, fmtK } from "@/lib/engine/format";
 import styles from "./pitch.module.css";
 
-const TOTAL = 5;
+const TOTAL = 6;
+
+/** Cifrele exemplului din demo, calculate pe server de motor (vezi page.tsx). */
+export interface CifreDemo {
+  buget_eur: number;
+  nume_brand: string;
+  cost_ovrlap_eur: number | null;
+  cost_naiv_eur: number | null;
+  economie_procent: number | null;
+  bani_risc_eur: number;
+  numar_risc: number;
+  public_ovrlap: number;
+  public_naiv: number;
+}
+
+// Cei trei pași, în propoziții întregi.
+const PASI = [
+  { titlu: "Tu ne dai adresa site-ului.", text: "Aplicația înțelege singură ce vinzi și cui." },
+  {
+    titlu: "Noi verificăm fiecare creator.",
+    text: "Vedem cine îl urmărește, dacă are urmăritori cumpărați și dacă tonul lui se potrivește.",
+  },
+  { titlu: "Tu primești cei mai potriviți 5.", text: "Afli cât costă, ce rezultat să aștepți și ce clipuri să ceri." },
+] as const;
+
+// Ponderile reale ale formulei (anexe/03), fiecare cu întrebarea ei.
+const FACTORI = [
+  { nume: "Publicul", pondere: 30, text: "Îl urmăresc clienții tăi?" },
+  { nume: "Valori și ton", pondere: 25, text: "Vorbește ca brandul tău?" },
+  { nume: "Performanța", pondere: 20, text: "Clipurile lui sunt văzute cu adevărat?" },
+  { nume: "Încrederea", pondere: 15, text: "Are semne de urmăritori cumpărați?" },
+  { nume: "Bugetul", pondere: 10, text: "Încape în banii tăi?" },
+] as const;
 
 // Două bucle suprapuse, ca fundal: indigo deschis (brandul) și portocaliu (creatorul).
 // Opacitatea 0,12 e în CSS (.bucle).
@@ -17,118 +50,176 @@ function Bucle() {
   );
 }
 
-function Continut({ index, demoUrl }: { index: number; demoUrl: string }) {
+function Continut({ index, demoUrl, cifre }: { index: number; demoUrl: string; cifre: CifreDemo }) {
   const adresaAfisata = demoUrl.replace(/^https?:\/\//, "").replace(/\/$/, "");
 
   switch (index) {
-    // 1 · Ce face platforma
+    // 1 · De ce facem asta
     case 0:
       return (
         <>
           <div className={styles.logo}>
-            <Logo varianta="complet" peInchis inaltime={72} />
+            <Logo varianta="complet" peInchis inaltime={48} />
           </div>
-          <p className={styles.eticheta}>01 · Ce face</p>
+          <p className={styles.eticheta}>01 · De ce facem asta</p>
           <h1 className={styles.titluMediu}>
-            Brandul lipește site-ul. În ~60 de secunde primește{" "}
-            <span className={styles.cifra}>top 5 creatori</span>, explicați.
-          </h1>
-          <p className={styles.text}>
-            Pentru fiecare: de ce se potrivește, cât costă o vizualizare, ce risc are și ce clip să-i ceară.
-          </p>
-          <p className={styles.sursa}>AI-ul înțelege, formula decide, codul explică.</p>
-        </>
-      );
-
-    // 2 · Cum ajută
-    case 1:
-      return (
-        <>
-          <p className={styles.eticheta}>02 · Cum ajută</p>
-          <h1 className={styles.titluMediu}>
-            Din <span className={styles.cifra}>48 de ore</span> de căutat, într-un minut, cu cifre.
-          </h1>
-          <ul className={styles.lista}>
-            <li>Alegi după public, valori și integritate, nu după urmăritori.</li>
-            <li>Urmăritorii cumpărați sunt prinși înainte de plată, cu dovada.</li>
-            <li>Știi vizualizările și costul pe vizualizare înainte de contract.</li>
-          </ul>
-          <p className={styles.sursa}>Azi: propunere în 24–48 h și 1.500–2.000 € pentru cercetare (MOCAPP)</p>
-        </>
-      );
-
-    // 3 · Piața
-    case 2:
-      return (
-        <>
-          <p className={styles.eticheta}>03 · Piața</p>
-          <h1 className={styles.titluMediu}>
-            Influencer marketing în România, 2026: <span className={styles.cifra}>121 mil. €</span>
+            Firmele din România dau <span className={styles.cifra}>121 de milioane de euro</span> pe an pe influenceri.
           </h1>
           <div className={styles.grila}>
             <div>
-              <p className={styles.cifraMare}>10.000+</p>
-              <p className={styles.etichetaCelula}>de companii fac campanii cu influenceri</p>
+              <p className={styles.cifraMare}>1 din 100</p>
+              <p className={styles.etichetaCelula}>Doar o firmă din o sută lucrează cu influenceri în România.</p>
             </div>
             <div>
-              <p className={styles.cifraMare}>30+</p>
-              <p className={styles.etichetaCelula}>creatori într-o campanie, față de 6–8 acum 4 ani</p>
+              <p className={styles.cifraMare}>1 din 8</p>
+              <p className={styles.etichetaCelula}>În Marea Britanie, una din opt firme mici lucrează cu influenceri.</p>
             </div>
             <div>
-              <p className={styles.cifraMare}>3 din 4</p>
-              <p className={styles.etichetaCelula}>postări plătite sunt la creatori mici</p>
+              <p className={styles.cifraMare}>0,03%</p>
+              <p className={styles.etichetaCelula}>Ambele țări dau aceeași parte din economie. Diferența este cine plătește.</p>
             </div>
           </div>
-          <p className={styles.text}>
-            Suntem unealta de decizie dinaintea contractului, între marketplace-uri și agenții care iau 15–25%.
-          </p>
-          <p className={styles.sursa}>Surse: MOCAPP + HypeAuditor, studiul 2026; ZF</p>
+          <p className={styles.sursa}>Surse: MOCAPP + HypeAuditor 2025–2026 · INS · iwoca (UK) · Marketing Week</p>
         </>
       );
 
-    // 4 · Ce aducem în plus
-    case 3:
+    // 2 · Ce face, în trei pași
+    case 1:
       return (
         <>
-          <p className={styles.eticheta}>04 · Ce aducem în plus</p>
+          <p className={styles.eticheta}>02 · Ce face OVRlap</p>
           <h1 className={styles.titluMediu}>
-            Nu doar <em>cine</em>, ci și <span className={styles.cuvantCheie}>ce clip</span>.
+            OVRlap găsește influencerii potriviți pentru afacerea ta <span className={styles.cifra}>într-un minut</span>.
           </h1>
-          <ul className={styles.lista}>
-            <li>Pornești de la site și produs, nu de la filtre.</li>
-            <li>Fiecare scor vine cu motivul scris și cu cifrele lui.</li>
-            <li>Trei concepte de clip, pe formatul care îi merge creatorului.</li>
-            <li>Invers, pentru labeluri: artistul vostru, ce branduri să sune.</li>
+          <ol className={styles.pasi}>
+            {PASI.map((p, i) => (
+              <li key={p.titlu} className={styles.pas}>
+                <span className={styles.pasNumar}>{i + 1}</span>
+                <p className={styles.pasTitlu}>{p.titlu}</p>
+                <p className={styles.pasText}>{p.text}</p>
+              </li>
+            ))}
+          </ol>
+          <p className={styles.sursa}>Aplicația funcționează pe TikTok, Instagram și YouTube, pe una sau pe toate.</p>
+        </>
+      );
+
+    // 3 · Cum alegem
+    case 2:
+      return (
+        <>
+          <p className={styles.eticheta}>03 · Cum alegem</p>
+          <h1 className={styles.titluMediu}>
+            Nu alegem după urmăritori. Ne uităm la <span className={styles.cuvantCheie}>oamenii</span> care îi urmăresc.
+          </h1>
+          <ul className={styles.factori}>
+            {FACTORI.map((f) => (
+              <li key={f.nume} className={styles.factor}>
+                <span className={styles.factorPondere}>{f.pondere}%</span>
+                <span className={styles.factorBara} aria-hidden="true">
+                  <span style={{ width: `${(f.pondere / 30) * 100}%` }} />
+                </span>
+                <span className={styles.factorNume}>{f.nume}</span>
+                <span className={styles.factorText}>{f.text}</span>
+              </li>
+            ))}
           </ul>
+          <p className={styles.text}>De exemplu, un brand pentru seniori primește creatori urmăriți de oameni peste 45 de ani.</p>
+          <p className={styles.sursa}>AI-ul înțelege textul. Formula calculează scorul. Tu vezi motivul fiecărei alegeri.</p>
+        </>
+      );
+
+    // 4 · Același buget
+    case 3: {
+      const costO = cifre.cost_ovrlap_eur;
+      const costN = cifre.cost_naiv_eur;
+      return (
+        <>
+          <p className={styles.eticheta}>04 · Același buget</p>
+          <h1 className={styles.titluMediu}>
+            Cu aceiași {fmtEur(cifre.buget_eur)}, OVRlap ajunge la <span className={styles.cuvantCheie}>mai mulți</span>{" "}
+            clienți potriviți.
+          </h1>
+          <div className={styles.grila}>
+            <div>
+              <p className={styles.cifraMare}>{costO !== null ? fmtEur(costO, 1) : "–"}</p>
+              <p className={styles.etichetaCelula}>
+                Atât costă 1.000 de oameni potriviți cu OVRlap. Alegerea după urmăritori costă{" "}
+                {costN !== null ? fmtEur(costN, 1) : "–"}.
+              </p>
+            </div>
+            <div>
+              <p className={styles.cifraMare}>{fmtEur(cifre.bani_risc_eur)}</p>
+              <p className={styles.etichetaCelula}>
+                Acești bani nu mai ajung la {cifre.numar_risc === 1 ? "un cont" : `${cifre.numar_risc} conturi`} cu urmăritori
+                suspecți.
+              </p>
+            </div>
+            <div>
+              <p className={styles.cifraMare}>~{fmtK(cifre.public_ovrlap)}</p>
+              <p className={styles.etichetaCelula}>
+                Atâția oameni din publicul tău văd campania. Alegerea după urmăritori ajunge la ~{fmtK(cifre.public_naiv)}.
+              </p>
+            </div>
+          </div>
           <p className={styles.sursa}>
-            Urmează: conturi conectate prin API-urile oficiale și rezultatele campaniilor, care învață formula.
+            Exemplul vine din demo: brandul {cifre.nume_brand}, doar TikTok, creatori fictivi. Formula și calculele sunt reale.
+          </p>
+        </>
+      );
+    }
+
+    // 5 · Cine câștigă
+    case 4:
+      return (
+        <>
+          <p className={styles.eticheta}>05 · Cine câștigă</p>
+          <h1 className={styles.titluMediu}>
+            Estimăm că OVRlap poate aduce <span className={styles.cifra}>2.000–3.000 de firme</span> care azi nu cred în
+            influenceri.
+          </h1>
+          <div className={styles.grila}>
+            <div>
+              <p className={styles.cifraMare}>Firmele</p>
+              <p className={styles.etichetaCelula}>Ele plătesc doar pentru oameni potriviți și știu dinainte ce primesc.</p>
+            </div>
+            <div>
+              <p className={styles.cifraMare}>Creatorii</p>
+              <p className={styles.etichetaCelula}>
+                Ei primesc bani noi, de la firme care nu plăteau. Creatorii mici sunt găsiți pentru ce fac bine.
+              </p>
+            </div>
+            <div>
+              <p className={styles.cifraMare}>Agențiile</p>
+              <p className={styles.etichetaCelula}>Ele fac propunerea într-un minut, nu în 24–48 de ore, și primesc clienți noi.</p>
+            </div>
+          </div>
+          <p className={styles.sursa}>
+            Estimarea noastră, realistă: +30–50% firme mici în 2–3 ani, adică ~6–10 mil. € pe an în plus în piață.
           </p>
         </>
       );
 
-    // 5 · Cu ce ajutăm clientul final
+    // 6 · Ce urmează
     default:
       return (
         <>
-          <p className={styles.eticheta}>05 · Pentru clientul final</p>
+          <p className={styles.eticheta}>06 · Ce urmează</p>
           <h1 className={styles.titluMediu}>
-            Același buget, <span className={styles.cifra}>+20–50%</span> vizualizări utile.
+            Cifrele vor deveni <span className={styles.cifra}>verificate</span>, iar formula va învăța din fiecare campanie.
           </h1>
           <ul className={styles.lista}>
-            <li>Brandul plătește creatorul potrivit și știe dinainte ce primește.</li>
-            <li>Creatorul mic e găsit pentru ce face bine, nu pentru urmăritori.</li>
-            <li>Publicul vede reclame de la oameni în care are încredere.</li>
+            <li>Creatorii își vor conecta conturile prin API-urile oficiale TikTok, Instagram și YouTube.</li>
+            <li>Rezultatele fiecărei campanii încheiate vor face estimările mai precise.</li>
+            <li>Agențiile vor putea folosi OVRlap ca unealtă pentru clienții lor.</li>
           </ul>
-          <p className={styles.sursa}>
-            Ipoteza noastră. La 30% din piață: ~11 mil. € pe an în vizualizări în plus pentru branduri.
-          </p>
           <p className={styles.final}>OVRlap · parteneriate alese pe date, nu pe impresii · {adresaAfisata}</p>
         </>
       );
   }
 }
 
-export function Slideuri({ start, demoUrl }: { start: number; demoUrl: string }) {
+export function Slideuri({ start, demoUrl, cifre }: { start: number; demoUrl: string; cifre: CifreDemo }) {
   const [index, setIndex] = useState(() => Math.min(Math.max(start - 1, 0), TOTAL - 1));
 
   const inainte = useCallback(() => setIndex((i) => Math.min(i + 1, TOTAL - 1)), []);
@@ -157,7 +248,7 @@ export function Slideuri({ start, demoUrl }: { start: number; demoUrl: string })
     <main className={styles.pagina}>
       <section key={index} className={styles.slide} aria-live="polite">
         <Bucle />
-        <Continut index={index} demoUrl={demoUrl} />
+        <Continut index={index} demoUrl={demoUrl} cifre={cifre} />
       </section>
 
       <nav className={styles.comenzi} aria-label="Navigare între slide-uri">
