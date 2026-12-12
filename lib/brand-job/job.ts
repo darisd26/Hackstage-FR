@@ -48,6 +48,11 @@ export interface OptiuniJob {
   origin: string;
   model?: string;
   timeoutMs?: number;
+  /**
+   * Calculează potrivirea direct, în același proces (fără cerere HTTP către /api/match).
+   * Lipsă = POST la `${origin}/api/match` (folosit în teste cu fetch simulat).
+   */
+  potriveste?: (amprenta: AmprentaBrand) => RezultatPotrivire | Promise<RezultatPotrivire>;
 }
 
 export interface RezultatJob {
@@ -222,15 +227,20 @@ export async function ruleazaJobBrand(opt: OptiuniJob): Promise<RezultatJob> {
   // 5. potrivire
   emitePas(4, "in_lucru", null, "in_lucru", false);
   try {
-    const f = opt.fetch ?? fetch;
-    const r = await f(`${opt.origin}/api/match`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ amprenta }),
-      signal: AbortSignal.timeout(30_000),
-    });
-    if (!r.ok) throw new Error(`match ${r.status}`);
-    const potrivire = (await r.json()) as RezultatPotrivire;
+    let potrivire: RezultatPotrivire;
+    if (opt.potriveste) {
+      potrivire = await opt.potriveste(amprenta);
+    } else {
+      const f = opt.fetch ?? fetch;
+      const r = await f(`${opt.origin}/api/match`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ amprenta }),
+        signal: AbortSignal.timeout(30_000),
+      });
+      if (!r.ok) throw new Error(`match ${r.status} (${opt.origin})`);
+      potrivire = (await r.json()) as RezultatPotrivire;
+    }
     emitePas(
       4,
       "gata",
@@ -241,7 +251,8 @@ export async function ruleazaJobBrand(opt: OptiuniJob): Promise<RezultatJob> {
       false,
     );
     return { amprenta, potrivire, citire_site: citire, stare_job: "gata" };
-  } catch {
+  } catch (e) {
+    console.error(`[brand-job] potrivirea a eșuat: ${e instanceof Error ? e.message : "eroare"}`);
     emitePas(4, "esuat", "Nu am putut calcula potrivirea.", "esuat", false);
     return { amprenta, potrivire: null, citire_site: citire, stare_job: stareJob };
   }

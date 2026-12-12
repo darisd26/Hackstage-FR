@@ -4,7 +4,17 @@ import { brandAreCache, ruleazaJobBrandDinCache } from "@/lib/brand-job/cache";
 import { ruleazaJobBrand, type RezultatJob } from "@/lib/brand-job/job";
 import { ruleazaJobBrandLocal } from "@/lib/brand-job/local";
 import type { ClientAi } from "@/lib/brand-job/pasi";
-import type { EvenimentProgres } from "@/lib/types";
+import { potrivire } from "@/lib/engine/potrivire";
+import { CREATORI } from "@/lib/engine/sursa-creatori";
+import { valideazaCerere } from "@/lib/engine/validare";
+import type { AmprentaBrand, EvenimentProgres } from "@/lib/types";
+
+/** Aceeași validare și același calcul ca POST /api/match, dar direct în proces: fără cerere HTTP prin nginx. */
+function potriveste(a: AmprentaBrand) {
+  const v = valideazaCerere({ amprenta: a });
+  if (!v.ok) throw new Error(`amprentă invalidă: ${v.eroare}`);
+  return potrivire(v.amprenta, CREATORI);
+}
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -74,6 +84,7 @@ export async function POST(req: Request) {
         } else {
           r = await ruleazaJobBrand({
             brand_id,
+            potriveste,
             url: brand_id ? undefined : url,
             produs,
             detalii,
