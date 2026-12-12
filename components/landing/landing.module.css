@@ -1,0 +1,793 @@
+/* Landing page OVRlap (ecranul 1): hero de scenă pe indigo închis + simulator interactiv + explicația platformei.
+   Respectă tokenurile din app/globals.css: un singur buton portocaliu pe ecran (CTA-ul principal din hero). */
+
+.pagina {
+  min-height: 100vh;
+  background: var(--alb-curat);
+  color: var(--indigo-inchis);
+}
+
+.container {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 var(--sp-5);
+}
+
+/* ---------- HERO pe indigo închis ---------- */
+.heroZona {
+  position: relative;
+  overflow: hidden;
+  background: var(--indigo-inchis);
+  color: var(--text-pe-inchis);
+  padding: var(--sp-5) 0 var(--sp-8);
+}
+
+.bucleFundal {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.14;
+}
+
+.heroInner {
+  position: relative;
+  z-index: 1;
+}
+
+.bara {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--sp-7);
+}
+
+.navLinkuri {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+  align-items: center;
+}
+
+.navLink {
+  color: rgba(255, 255, 255, 0.82);
+  text-decoration: none;
+  font-size: var(--text-base);
+  transition: color var(--durata-hover) var(--ease-out);
+}
+
+.navLink:hover {
+  color: var(--text-pe-inchis);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.badgeFictivPeInchis {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: var(--raza-badge);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.88);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+.heroContinut {
+  display: grid;
+  gap: var(--sp-5);
+  max-width: 820px;
+}
+
+.etichetaHero {
+  margin: 0;
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.titluHero {
+  margin: 0;
+  font-family: var(--font-titlu);
+  font-size: clamp(36px, 4.8vw, 60px);
+  font-weight: 700;
+  line-height: 1.04;
+  color: var(--text-pe-inchis);
+}
+
+.accentPortocaliu {
+  color: var(--portocaliu);
+}
+
+.frazaHero {
+  margin: 0;
+  max-width: 58ch;
+  font-size: var(--text-lg);
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.butoaneHero {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+  align-items: center;
+  margin-top: var(--sp-2);
+}
+
+.butonLink {
+  text-decoration: none;
+}
+
+.butonSecundarInchis {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 22px;
+  border-radius: var(--raza-pastila);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-pe-inchis);
+  font-family: var(--font-text);
+  font-weight: 500;
+  font-size: var(--text-base);
+  text-decoration: none;
+  transition: background-color var(--durata-hover) var(--ease-out), border-color var(--durata-hover) var(--ease-out);
+}
+
+.butonSecundarInchis:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.butonFantomaInchis {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 18px;
+  border-radius: var(--raza-pastila);
+  border: 1px dashed rgba(255, 255, 255, 0.24);
+  background: transparent;
+  color: rgba(255, 255, 255, 0.56);
+  font-family: var(--font-text);
+  font-size: var(--text-base);
+  cursor: not-allowed;
+}
+
+.principiuBanda {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3) var(--sp-6);
+  margin-top: var(--sp-5);
+  padding-top: var(--sp-5);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.principiuItem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.principiuCifra {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--text-pe-inchis);
+}
+
+.principiuText {
+  font-size: var(--text-xs);
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* ---------- SIMULATOR INTERACTIV ---------- */
+.simulatorWrap {
+  padding: var(--sp-7) 0;
+}
+
+.simulatorSectiune {
+  background: var(--indigo-inchis);
+  color: var(--text-pe-inchis);
+  border-radius: 18px;
+  padding: var(--sp-6);
+  display: grid;
+  gap: var(--sp-6);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.simulatorAntet {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: var(--sp-6);
+  align-items: end;
+}
+
+@media (max-width: 900px) {
+  .simulatorAntet {
+    grid-template-columns: 1fr;
+  }
+}
+
+.etichetaDeschisa {
+  margin: 0;
+  font-size: var(--text-xs);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.simulatorTitlu {
+  margin: var(--sp-2) 0;
+  font-size: clamp(26px, 3vw, 36px);
+  line-height: 1.1;
+  color: var(--text-pe-inchis);
+}
+
+.simulatorSubtitlu {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 56ch;
+}
+
+.controlBuget {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--raza-card);
+  padding: var(--sp-4);
+  display: grid;
+  gap: var(--sp-3);
+}
+
+.controlCap {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+
+.bugetCifra {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--text-pe-inchis);
+}
+
+.slider {
+  width: 100%;
+  accent-color: var(--portocaliu);
+  cursor: pointer;
+  height: 8px;
+}
+
+.preseturi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.preset {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  padding: 6px 12px;
+  border-radius: var(--raza-pastila);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  color: rgba(255, 255, 255, 0.84);
+  cursor: pointer;
+  transition: background-color var(--durata-hover) var(--ease-out), border-color var(--durata-hover) var(--ease-out);
+}
+
+.preset:hover {
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+.preset[aria-pressed="true"] {
+  background: var(--text-pe-inchis);
+  border-color: var(--text-pe-inchis);
+  color: var(--indigo-inchis);
+  font-weight: 700;
+}
+
+.baraImpact {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-4);
+}
+
+@media (max-width: 820px) {
+  .baraImpact {
+    grid-template-columns: 1fr;
+  }
+}
+
+.statImpact {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--raza-card);
+  padding: var(--sp-4);
+  display: grid;
+  gap: var(--sp-1);
+}
+
+.statEticheta {
+  font-size: var(--text-xs);
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.statValoareVerde,
+.statValoarePortocaliu,
+.statValoareAlb {
+  font-size: clamp(26px, 2.6vw, 34px);
+  line-height: 1.1;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  flex-wrap: wrap;
+}
+
+.statValoareVerde {
+  color: #5ee39b;
+}
+
+.statValoarePortocaliu {
+  color: #ff8b47;
+}
+
+.statValoareAlb {
+  color: var(--text-pe-inchis);
+}
+
+.tagEconomie {
+  font-size: var(--text-xs);
+  padding: 3px 8px;
+  border-radius: var(--raza-badge);
+  background: rgba(31, 157, 91, 0.25);
+  color: #7bf0af;
+}
+
+.statNota {
+  font-size: var(--text-xs);
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.comparatie {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-4);
+}
+
+@media (max-width: 900px) {
+  .comparatie {
+    grid-template-columns: 1fr;
+  }
+}
+
+.coloana {
+  border-radius: var(--raza-card);
+  padding: var(--sp-5);
+  display: grid;
+  gap: var(--sp-4);
+  align-content: start;
+}
+
+.coloanaNaiv {
+  background: rgba(217, 45, 58, 0.09);
+  border: 1px solid rgba(217, 45, 58, 0.35);
+}
+
+.coloanaOvrlap {
+  background: rgba(31, 157, 91, 0.09);
+  border: 1px solid rgba(94, 227, 155, 0.36);
+}
+
+.coloanaCap {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--sp-3);
+}
+
+.tagRosu,
+.tagVerde {
+  display: inline-block;
+  font-size: var(--text-xs);
+  padding: 2px 8px;
+  border-radius: var(--raza-badge);
+  margin-bottom: var(--sp-2);
+}
+
+.tagRosu {
+  background: rgba(217, 45, 58, 0.24);
+  color: #ff9da5;
+}
+
+.tagVerde {
+  background: rgba(31, 157, 91, 0.28);
+  color: #7bf0af;
+}
+
+.coloanaTitlu {
+  margin: 0;
+  font-size: var(--text-lg);
+  color: var(--text-pe-inchis);
+}
+
+.coloanaTotal {
+  text-align: right;
+  display: grid;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.cifraColoana {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--text-pe-inchis);
+}
+
+.cifraSub {
+  font-size: var(--text-xs);
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.cifraSubVerde {
+  font-size: var(--text-xs);
+  color: #7bf0af;
+}
+
+.alertaNaiv,
+.alertaOvrlap {
+  margin: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  padding: var(--sp-3);
+  border-radius: 8px;
+  font-size: var(--text-xs);
+  line-height: 1.45;
+}
+
+.alertaNaiv {
+  background: rgba(217, 45, 58, 0.16);
+  color: #ffd4d8;
+}
+
+.alertaOvrlap {
+  background: rgba(31, 157, 91, 0.16);
+  color: #d6fce6;
+}
+
+.punctRosu,
+.punctVerde {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.punctRosu {
+  background: var(--risc-rosu);
+}
+
+.punctVerde {
+  background: #5ee39b;
+}
+
+.listaCreatori {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.randCreator {
+  padding: var(--sp-3);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: grid;
+  gap: 4px;
+}
+
+.randRisc {
+  border-color: rgba(217, 45, 58, 0.45);
+  background: rgba(217, 45, 58, 0.12);
+}
+
+.randTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--sp-2);
+}
+
+.randDreapta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  flex-shrink: 0;
+}
+
+.numeCreator {
+  color: var(--text-pe-inchis);
+}
+
+.handleCreator {
+  font-size: var(--text-xs);
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.pretCreator {
+  font-size: var(--text-xs);
+  color: var(--text-pe-inchis);
+  font-weight: 700;
+}
+
+.pillScor {
+  font-size: var(--text-xs);
+  padding: 1px 7px;
+  border-radius: var(--raza-pastila);
+  background: rgba(94, 227, 155, 0.22);
+  color: #7bf0af;
+  font-weight: 700;
+}
+
+.metaCreator {
+  margin: 0;
+  font-size: var(--text-xs);
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.problemaRosu {
+  margin: 2px 0 0;
+  font-size: var(--text-xs);
+  color: #ffb3ba;
+}
+
+.problemaGalben {
+  margin: 2px 0 0;
+  font-size: var(--text-xs);
+  color: #ffe08a;
+}
+
+.simulatorSubsol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+  align-items: center;
+  justify-content: space-between;
+  padding-top: var(--sp-3);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.simulatorNota {
+  margin: 0;
+  font-size: var(--text-xs);
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.simulatorLinkuri {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+}
+
+.linkDeschis {
+  color: var(--text-pe-inchis);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* ---------- SECȚIUNI PE ALB CURAT (Plusvaloare + Cum funcționează + Exemple) ---------- */
+.sectiune {
+  padding: var(--sp-7) 0;
+  border-top: 1px solid var(--linie);
+}
+
+.sectiuneAntet {
+  display: grid;
+  gap: var(--sp-2);
+  margin-bottom: var(--sp-6);
+  max-width: 68ch;
+}
+
+.eticheta {
+  margin: 0;
+  font-size: var(--text-xs);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--indigo);
+}
+
+.titluSectiune {
+  margin: 0;
+  font-size: clamp(26px, 3vw, 36px);
+  line-height: 1.12;
+  color: var(--indigo-inchis);
+}
+
+.subtitluSectiune {
+  margin: 0;
+  font-size: var(--text-base);
+  color: var(--text-secundar);
+}
+
+/* 4 piloni de plusvaloare */
+.grilaPiloni {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--sp-4);
+}
+
+.cardPilon {
+  padding: var(--sp-5);
+  border-radius: var(--raza-card);
+  border: 1px solid var(--linie);
+  background: var(--alb-pur);
+  display: grid;
+  gap: var(--sp-3);
+  align-content: start;
+}
+
+.pilonNumar {
+  font-size: var(--text-xs);
+  color: var(--indigo);
+  background: var(--indigo-deschis);
+  width: fit-content;
+  padding: 3px 9px;
+  border-radius: var(--raza-badge);
+  font-weight: 700;
+}
+
+.pilonTitlu {
+  margin: 0;
+  font-size: var(--text-lg);
+  color: var(--indigo-inchis);
+}
+
+.pilonText {
+  margin: 0;
+  color: var(--text-secundar);
+  line-height: 1.55;
+}
+
+/* Cum funcționează: 4 pași */
+.grilaPasi {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: var(--sp-4);
+}
+
+.cardPas {
+  padding: var(--sp-5);
+  border-radius: var(--raza-card);
+  border: 1px solid var(--linie);
+  background: var(--alb-pur);
+  display: grid;
+  gap: var(--sp-2);
+  align-content: start;
+}
+
+.pasIndex {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--indigo);
+  line-height: 1;
+}
+
+.pasTitlu {
+  margin: var(--sp-1) 0 0;
+  font-size: var(--text-lg);
+  color: var(--indigo-inchis);
+}
+
+.pasText {
+  margin: 0;
+  color: var(--text-secundar);
+  line-height: 1.5;
+}
+
+.pasTag {
+  margin-top: var(--sp-2);
+  font-size: var(--text-xs);
+  color: var(--indigo);
+}
+
+.regulaMotor {
+  margin-top: var(--sp-5);
+  padding: var(--sp-4) var(--sp-5);
+  border-radius: var(--raza-card);
+  background: var(--indigo-deschis);
+  color: var(--indigo-inchis);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2) var(--sp-4);
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.regulaTitlu {
+  margin: 0;
+  font-family: var(--font-titlu);
+  font-weight: 700;
+  font-size: var(--text-lg);
+  color: var(--indigo-inchis);
+}
+
+.regulaText {
+  margin: 0;
+  color: var(--text-secundar);
+}
+
+/* Exemple rapide */
+.grilaExemple {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--sp-3);
+}
+
+.exemplu {
+  display: grid;
+  gap: var(--sp-1);
+  height: 100%;
+  padding: var(--sp-4);
+  border: 1px solid var(--linie);
+  border-radius: var(--raza-card);
+  background: var(--alb-pur);
+  color: var(--indigo-inchis);
+  text-decoration: none;
+  transition: border-color var(--durata-hover) var(--ease-out);
+}
+
+.exemplu:hover {
+  border-color: var(--indigo);
+}
+
+.exempluNume {
+  font-family: var(--font-titlu);
+  font-weight: 600;
+  font-size: var(--text-lg);
+  color: var(--indigo);
+}
+
+.exempluMeta {
+  font-size: var(--text-base);
+  color: var(--text-secundar);
+}
+
+/* Subsol */
+.subsolPagina {
+  border-top: 1px solid var(--linie);
+  padding: var(--sp-6) 0 var(--sp-7);
+}
+
+.subsolInner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+  align-items: center;
+  justify-content: space-between;
+  color: var(--text-secundar);
+  font-size: var(--text-xs);
+}
+
+.subsolLinkuri {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+}
