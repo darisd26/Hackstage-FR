@@ -25,6 +25,11 @@ import type { CreatorMotor, OptiuniPotrivire } from "./intrari";
 import { calculeazaIncredere, calculeazaPredictie } from "./predictie";
 import { REPERE } from "./reper";
 import { calculeazaScor } from "./score";
+import { fmtK } from "./format";
+import { estimatDinAltaRetea, peCampanie, reteleBrand } from "./platforma";
+
+const NUME_RETEA: Record<string, string> = { tiktok: "TikTok", instagram: "Instagram", youtube: "YouTube" };
+const numeRetea = (p: string) => NUME_RETEA[p.toLowerCase()] ?? p;
 
 export const TOP_MAX = 5;
 
@@ -41,7 +46,13 @@ export interface Scorat {
 const rotunjeste = (x: number, zecimale: number) => Math.round(x * 10 ** zecimale) / 10 ** zecimale;
 
 /** Cardul unui creator pentru un brand, fără filtre. Îl folosesc și top 5, și panoul de detaliu (aceeași formulă). */
-export function scoreaza(brand: AmprentaBrand, c: CreatorMotor, azi: string): Scorat {
+export function scoreaza(brand: AmprentaBrand, original: CreatorMotor, azi: string): Scorat {
+  // Campanii pe mai multe rețele: cifrele creatorului pe rețeaua pe care ar posta (vezi platforma.ts).
+  const estimat = estimatDinAltaRetea(brand, original);
+  const c = peCampanie(brand, original);
+  const notaRetea = estimat
+    ? `Ar posta pe ${numeRetea(c.platforma_principala)}, unde are ${fmtK(c.urmaritori)} urmăritori; vizualizările și onorariul sunt estimate din ${numeRetea(original.platforma_principala)}, rețeaua lui principală.`
+    : null;
   const reper = REPERE[c.nisa];
   const { intrari, gri, competitor } = adaptareCreator(brand, c, azi);
   const scor = calculeazaScor(adaptareBrand(brand), intrari, reper);
@@ -78,7 +89,7 @@ export function scoreaza(brand: AmprentaBrand, c: CreatorMotor, azi: string): Sc
     valori_comune: scor.detalii.valori_comune as Valoare[],
     ce_ii_merge: merge ? { format: merge.format, multiplicator: merge.multiplicator, sfat: merge.sfat } : null,
     de_ce: deCe(ctx),
-    atentie: atentie(ctx),
+    atentie: [atentie(ctx), notaRetea].filter(Boolean).join(" ") || null,
     semne: semneCuText(ctx),
     avertismente: avertismenteCuText(ctx),
   };
@@ -90,6 +101,23 @@ export function scoreaza(brand: AmprentaBrand, c: CreatorMotor, azi: string): Sc
     vizualizari: predictie.predictie.vizualizari ?? 0,
     credibilitate: scor.detalii.credibilitate,
   };
+}
+
+/** „ Pe rețele: 5 pe TikTok, 1 pe Instagram.”, doar când brandul a ales mai multe rețele. */
+function impartirePeRetele(brand: AmprentaBrand, ids: string[], candidati: CandidatCombinatie[]): string {
+  const retele = reteleBrand(brand);
+  if (retele.length < 2 || ids.length === 0) return "";
+  const numar = new Map<string, number>();
+  for (const id of ids) {
+    const p = candidati.find((c) => c.creator_id === id)?.platforma?.toLowerCase();
+    if (p) numar.set(p, (numar.get(p) ?? 0) + 1);
+  }
+  const parti = retele.filter((r) => numar.get(r)).map((r) => `${numar.get(r)} pe ${numeRetea(r)}`);
+  const lipsa = retele.filter((r) => !numar.get(r)).map(numeRetea);
+  return (
+    ` Pe rețele: ${parti.join(", ")}.` +
+    (lipsa.length ? ` Pe ${lipsa.join(" și ")} nu încape niciun creator potrivit în buget.` : "")
+  );
 }
 
 const dupaScor = (a: Scorat, b: Scorat) => b.scor_exact - a.scor_exact || a.card.creator_id.localeCompare(b.card.creator_id);
@@ -118,7 +146,7 @@ export function potrivire(
       });
       continue;
     }
-    const ex = aplicaFiltre(brand, c);
+    const ex = aplicaFiltre(brand, peCampanie(brand, c));
     if (ex) {
       exclusi.push(ex);
       continue;
@@ -139,11 +167,13 @@ export function potrivire(
     onorariu_eur: s.card.onorariu_eur,
     vizualizari: s.vizualizari,
     credibilitate: s.credibilitate,
+    platforma: s.card.platforma,
   }));
   const combinatie = alegeCombinatia(candidati, {
     buget_eur: brand.buget_eur,
     max_creatori: brand.cati_creatori.max,
     obiectiv: brand.obiectiv,
+    retele: reteleBrand(brand),
   });
 
   return {
@@ -152,7 +182,7 @@ export function potrivire(
     top: top.map((s) => s.card),
     exclusi,
     combinatie,
-    buget_mesaj: mesajBuget(combinatie, brand.buget_eur),
+    buget_mesaj: mesajBuget(combinatie, brand.buget_eur) + impartirePeRetele(brand, combinatie.creatori, candidati),
     semnalati: semnalati.map((s) => s.card),
     profiluri_live,
   };

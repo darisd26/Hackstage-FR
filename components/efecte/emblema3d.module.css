@@ -1,0 +1,198 @@
+/* Emblema 3D: o scenă cu perspectivă; fiecare strat e plan și stă la altă adâncime (translateZ). */
+
+.cadru {
+  --rx: 0deg;
+  --ry: 0deg;
+  --lx: 50%;
+  --ly: 40%;
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 5 / 4;
+  overflow: visible;
+  perspective: 1400px;
+  perspective-origin: 50% 40%;
+}
+
+.plutire,
+.scena {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+}
+
+.scena {
+  transform: rotateX(calc(14deg + var(--rx))) rotateY(calc(-18deg + var(--ry)));
+  transition: transform 900ms var(--ease-semnatura);
+}
+
+:global(.inclinat) .scena {
+  transition-duration: 260ms;
+}
+
+.strat {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.umbra {
+  inset: auto 14% -6% 14%;
+  height: 22%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(10, 8, 30, 0.55), transparent);
+  filter: blur(14px);
+  transform: translateZ(-120px) rotateX(80deg);
+}
+
+.ghidaj {
+  transform: translateZ(-70px);
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.16);
+  stroke-width: 1;
+}
+
+.brand {
+  transform: translateZ(0);
+  filter: drop-shadow(0 30px 40px rgba(8, 6, 28, 0.45));
+}
+
+.muchie {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.35);
+  stroke-width: 1.5;
+}
+
+.creator {
+  transform: translateZ(55px);
+}
+
+.perdea {
+  fill: rgba(243, 91, 4, 0.07);
+}
+
+.contur {
+  fill: none;
+  stroke: var(--portocaliu);
+  stroke-width: 2.5;
+}
+
+.lentila {
+  transform: translateZ(110px);
+  filter: drop-shadow(0 18px 28px rgba(243, 91, 4, 0.35));
+}
+
+.luciu {
+  transform: translateZ(130px);
+  border-radius: 50%;
+  inset: 8% 10%;
+  width: auto;
+  height: auto;
+  background: radial-gradient(circle at var(--lx) var(--ly), rgba(255, 255, 255, 0.16), transparent 42%);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+.eticheta {
+  position: absolute;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.82);
+  white-space: nowrap;
+  padding: 4px 10px;
+  border-radius: var(--raza-pastila);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(20, 17, 48, 0.55);
+  backdrop-filter: blur(6px);
+}
+
+.etBrand {
+  left: 8%;
+  top: 12%;
+  transform: translateZ(40px);
+}
+
+.etCreator {
+  right: 4%;
+  top: 8%;
+  transform: translateZ(90px);
+}
+
+.etPotrivire {
+  left: 50%;
+  bottom: 6%;
+  transform: translateX(-50%) translateZ(150px);
+  color: var(--alb-pur);
+  border-color: rgba(243, 91, 4, 0.6);
+}
+
+/* Plutirea lentă: doar cu mișcare permisă */
+:global(html.miscare) .plutire {
+  animation: pluteste 9s ease-in-out infinite;
+}
+
+/* Intrarea: buclele se apropie, apoi intersecția se aprinde (semnătura din manual) */
+:global(html.miscare) .brand {
+  animation: vineStanga 1.4s var(--ease-semnatura) both;
+}
+
+:global(html.miscare) .creator {
+  animation: vineDreapta 1.4s var(--ease-semnatura) both;
+}
+
+:global(html.miscare) .lentila {
+  animation: aprinde 700ms var(--ease-out) 1.05s both;
+}
+
+@keyframes pluteste {
+  0%,
+  100% {
+    transform: translateY(0) rotateZ(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotateZ(-1.2deg);
+  }
+}
+
+@keyframes vineStanga {
+  from {
+    opacity: 0;
+    transform: translateX(-14%) translateZ(0);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) translateZ(0);
+  }
+}
+
+@keyframes vineDreapta {
+  from {
+    opacity: 0;
+    transform: translateX(14%) translateZ(55px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) translateZ(55px);
+  }
+}
+
+@keyframes aprinde {
+  from {
+    opacity: 0;
+    transform: translateZ(60px) scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: translateZ(110px) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scena {
+    transition: none;
+  }
+}

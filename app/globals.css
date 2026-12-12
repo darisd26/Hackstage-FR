@@ -49,6 +49,15 @@
   --durata-scor: 900ms;
   --pas-bare: 60ms;
   --pas-carduri: 40ms;
+
+  /* redesign: adâncime, lumină și fundaluri */
+  --indigo-noapte: #141130;
+  --lavanda: #8b80e8;
+  --umbra-mica: 0 1px 2px rgba(30, 26, 64, 0.05), 0 2px 6px -2px rgba(30, 26, 64, 0.06);
+  --umbra-card: 0 1px 2px rgba(30, 26, 64, 0.04), 0 12px 32px -14px rgba(30, 26, 64, 0.16);
+  --umbra-ridicat: 0 2px 4px rgba(30, 26, 64, 0.05), 0 28px 56px -22px rgba(30, 26, 64, 0.28);
+  --muchie-lumina: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --granulatie: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.12 0 0 0 0 0.1 0 0 0 0 0.25 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
 }
 
 * {
@@ -61,6 +70,9 @@ body {
 }
 
 body {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
   background: var(--alb-curat);
   color: var(--indigo-inchis);
   font-family: var(--font-text);
@@ -81,9 +93,11 @@ h3 {
 h1 {
   font-size: var(--text-2xl);
   font-weight: 700;
+  letter-spacing: -0.02em;
 }
 
 h2 {
+  letter-spacing: -0.01em;
   font-size: var(--text-xl);
   font-weight: 600;
   color: var(--indigo);
@@ -112,6 +126,149 @@ a {
 ::selection {
   background: var(--indigo-deschis);
   color: var(--indigo-inchis);
+}
+
+/* ================= REDESIGN: fundalul paginilor deschise =================
+   Lumină difuză (indigo sus-stânga, lavandă dreapta, o urmă caldă jos), o rețea de puncte care se stinge
+   spre margini și o granulație fină. Stă fix în spatele conținutului; pe ecranele închise e acoperit. */
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+body::before {
+  background:
+    radial-gradient(60vmax 45vmax at 8% -10%, rgba(61, 52, 139, 0.11), transparent 62%),
+    radial-gradient(48vmax 40vmax at 104% 18%, rgba(139, 128, 232, 0.12), transparent 60%),
+    radial-gradient(40vmax 30vmax at 80% 112%, rgba(243, 91, 4, 0.06), transparent 60%),
+    radial-gradient(rgba(30, 26, 64, 0.09) 1px, transparent 1.2px) 0 0 / 26px 26px;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 55%, rgba(0, 0, 0, 0.55) 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 55%, rgba(0, 0, 0, 0.55) 100%);
+}
+
+body::after {
+  background-image: var(--granulatie);
+  opacity: 0.05;
+  mix-blend-mode: multiply;
+}
+
+/* ================= REDESIGN: bara plutitoare (antetul ecranelor) ================= */
+.bara-plutitoare {
+  position: sticky;
+  top: var(--sp-3);
+  z-index: 40;
+  padding: var(--sp-2) var(--sp-2) var(--sp-2) var(--sp-4) !important;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: var(--raza-pastila);
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: var(--muchie-lumina), var(--umbra-card);
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  backdrop-filter: blur(14px) saturate(160%);
+  transition: transform 420ms var(--ease-out), opacity 420ms var(--ease-out);
+}
+
+/* în bară, logoul nu mai are nevoie de toată zona de protecție: bara însăși îi face loc */
+.bara-plutitoare > span:has(> svg),
+.bara-plutitoare > a > span:has(> svg) {
+  padding: 6px 8px !important;
+}
+
+html[data-coborare="jos"] .bara-plutitoare {
+  transform: translateY(calc(-100% - 24px));
+  opacity: 0;
+}
+
+/* ================= REDESIGN: apariția la scroll, cu o rotire 3D ușoară =================
+   Ascuns doar sub html.miscare (pus de scriptul din <head>); fără JavaScript totul rămâne vizibil. */
+html.miscare [data-apare] {
+  opacity: 0;
+  transform: perspective(1200px) translateY(28px) rotateX(9deg);
+  transform-origin: 50% 100%;
+  transition:
+    opacity 900ms var(--ease-out),
+    transform 1100ms var(--ease-semnatura);
+  transition-delay: calc(var(--i, 0) * 70ms);
+}
+
+html.miscare [data-apare].vazut {
+  opacity: 1;
+  transform: none;
+}
+
+/* ================= REDESIGN: înclinarea 3D după cursor ================= */
+[data-inclinare] {
+  --rx: 0deg;
+  --ry: 0deg;
+  --lx: 50%;
+  --ly: 50%;
+}
+
+.card-3d {
+  position: relative;
+  transform: perspective(1000px) rotateX(var(--rx)) rotateY(var(--ry));
+  transform-style: preserve-3d;
+  transition:
+    transform 700ms var(--ease-semnatura),
+    box-shadow 300ms var(--ease-out),
+    border-color 300ms var(--ease-out);
+  will-change: transform;
+}
+
+.card-3d.inclinat {
+  transition-duration: 180ms, 300ms, 300ms;
+  box-shadow: var(--umbra-ridicat);
+}
+
+/* reflexia care urmărește cursorul */
+.card-3d::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(circle at var(--lx) var(--ly), rgba(255, 255, 255, 0.55), transparent 45%);
+  opacity: 0;
+  transition: opacity 300ms var(--ease-out);
+  pointer-events: none;
+}
+
+.card-3d.inclinat::after {
+  opacity: 1;
+}
+
+/* html.miscare + .card-3d: apariția și înclinarea nu se bat pe transform, fiindcă apariția se termină cu none */
+html.miscare .card-3d[data-apare].vazut {
+  transform: perspective(1000px) rotateX(var(--rx)) rotateY(var(--ry));
+}
+
+/* titlul care intră cuvânt cu cuvânt (masca lasă loc virgulei de la ș și ț) */
+.cuvinte .cuv {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding-block: 0.06em 0.16em;
+  margin-block: -0.06em -0.16em;
+}
+
+.cuvinte .cuv > span {
+  display: inline-block;
+}
+
+html.miscare .cuvinte .cuv > span {
+  animation: cuvantSus 1.15s var(--ease-semnatura) both;
+  animation-delay: calc(120ms + var(--i, 0) * 65ms);
+}
+
+@keyframes cuvantSus {
+  from {
+    transform: translateY(110%) rotate(4deg);
+  }
+  to {
+    transform: none;
+  }
 }
 
 /* mișcarea de poziție se scoate; opacitatea rămâne */

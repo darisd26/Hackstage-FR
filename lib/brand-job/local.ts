@@ -104,6 +104,17 @@ export function extragePlatformaDinText(text: string): string {
   return "tiktok";
 }
 
+/** Toate rețelele pomenite în text, în ordinea în care apar (prima = principala). Niciuna → listă goală. */
+export function extragePlatformeDinText(text: string): string[] {
+  const t = norm(text);
+  const gasite = (["tiktok", "instagram", "youtube"] as const)
+    .map((p) => ({ p, i: t.search(p === "tiktok" ? /tik ?tok/ : p === "youtube" ? /you ?tube/ : /insta(gram)?\b/) }))
+    .filter((x) => x.i >= 0)
+    .sort((a, b) => a.i - b.i)
+    .map((x) => x.p);
+  return gasite;
+}
+
 function extrageOrase(text: string): string[] {
   const t = norm(text);
   return ORASE_RO.filter((o) => t.includes(norm(o)));
@@ -159,7 +170,12 @@ export function construiesteAmprentaLocala(d: {
   const linii = extrageLinii(intrare.brief ?? "");
   const bugetDetectat = extrageBugetDinText(textComplet);
   const buget = bugetDetectat ?? 5000;
-  const platforma = extragePlatformaDinText(textComplet);
+  // Rețelele le luăm din ce a scris omul (site-urile au des linkuri spre toate rețelele în subsol);
+  // dacă nu a pomenit niciuna, rămâne regula veche, o singură rețea ghicită din tot textul.
+  const textOm = [intrare.produs, intrare.detalii, intrare.brief].filter(Boolean).join("\n");
+  const dinOm = extragePlatformeDinText(textOm);
+  const platformeText = dinOm.length ? dinOm : [extragePlatformaDinText(textComplet)];
+  const platforma = platformeText[0]!;
 
   const presupuneri: string[] = [
     "Analiză realizată local din textul site-ului și detaliile introduse (fără apel AI extern).",
@@ -205,7 +221,7 @@ export function construiesteAmprentaLocala(d: {
     linii_rosii: linii,
     linii_rosii_altele: [],
     competitori: [],
-    platforme: [platforma],
+    platforme: platformeText,
     platforma_principala: platforma,
     buget_eur: buget,
     obiectiv: "notorietate",

@@ -20,6 +20,17 @@ describe("combinația în buget", () => {
     expect(r.total_eur).toBeLessThanOrEqual(4000);
   });
 
+  it("după ce face loc unui micro, umple din nou bugetul rămas", () => {
+    // „a” umple singur bugetul; micro-ul „m” îl înlocuiește, apoi „c” și „d” încap în ce a rămas.
+    const r = alegeCombinatia(
+      [k("a", 81, 400000, 2000, 140000), k("m", 87, 38000, 250, 12800), k("c", 80, 52000, 350, 16800), k("d", 75, 60000, 500, 15000)],
+      { ...opt, max_creatori: 6, buget_eur: 2000 },
+    );
+    expect(r.creatori).toContain("m");
+    expect(r.creatori).toEqual(expect.arrayContaining(["c", "d"]));
+    expect(r.total_eur).toBe(1100);
+  });
+
   it("nu forțează un micro cu scor sub 80", () => {
     const r = alegeCombinatia([k("a", 90, 300000, 2000, 400000), k("m", 70, 30000, 100, 100)], { ...opt, max_creatori: 1 });
     expect(r.include_micro).toBe(false);

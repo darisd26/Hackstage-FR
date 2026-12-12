@@ -17,12 +17,16 @@ export interface CandidatCombinatie {
   vizualizari: number;
   /** credibilitatea la reclame, 0–1 (pentru obiectivul „vânzări”) */
   credibilitate: number;
+  /** rețeaua pe care ar posta în campanie (pentru campaniile pe mai multe rețele) */
+  platforma?: string;
 }
 
 export interface OptiuniCombinatie {
   buget_eur: number;
   max_creatori: number;
   obiectiv: string;
+  /** rețelele alese de brand; cu 2 sau mai multe, combinația are cel puțin un creator pe fiecare, dacă încape */
+  retele?: string[];
 }
 
 const esteMicro = (c: CandidatCombinatie) => c.urmaritori < MICRO_SUB_URMARITORI;
@@ -65,6 +69,48 @@ export function alegeCombinatia(candidati: CandidatCombinatie[], opt: OptiuniCom
       nou.push(micro);
       alesi = nou;
     }
+  }
+
+  // Campanie pe mai multe rețele: cel puțin un creator pe fiecare rețea aleasă, dacă există unul care încape.
+  // Facem loc scoțând cel mai slab creator de pe o rețea care rămâne acoperită (niciodată micro-ul obligatoriu).
+  const retele = [...new Set((opt.retele ?? []).map((r) => r.toLowerCase()))];
+  if (retele.length > 1) {
+    const pe = (c: CandidatCombinatie) => (c.platforma ?? "").toLowerCase();
+    for (const retea of retele) {
+      if (alesi.some((c) => pe(c) === retea)) continue;
+      const nou = sortati.find((c) => pe(c) === retea && c.onorariu_eur <= opt.buget_eur);
+      if (!nou) continue;
+      const lista = [...alesi];
+      const totalLista = () => lista.reduce((s, c) => s + c.onorariu_eur, 0);
+      while (lista.length > 0 && (lista.length >= max || totalLista() + nou.onorariu_eur > opt.buget_eur)) {
+        const microuri = lista.filter(esteMicro).length;
+        let slab = -1;
+        for (let i = 0; i < lista.length; i++) {
+          const c = lista[i]!;
+          const singurPeRetea = lista.filter((x) => pe(x) === pe(c)).length === 1 && retele.includes(pe(c));
+          const singurMicro = esteMicro(c) && microuri === 1 && c.scor > MICRO_SCOR_MINIM;
+          if (singurPeRetea || singurMicro) continue;
+          if (slab === -1 || eff(c) < eff(lista[slab]!)) slab = i;
+        }
+        if (slab === -1) break;
+        lista.splice(slab, 1);
+      }
+      if (lista.length < max && totalLista() + nou.onorariu_eur <= opt.buget_eur) {
+        lista.push(nou);
+        alesi = lista;
+      }
+    }
+  }
+
+  // După schimbul pentru micro-influencer, umplem din nou bugetul rămas, în aceeași ordine
+  // (anexe/03: „adăugăm creatori până se umple bugetul”). Fără pasul ăsta, un buget de 2.000 €
+  // putea rămâne cu un singur creator de 250 €.
+  total = alesi.reduce((s, c) => s + c.onorariu_eur, 0);
+  for (const c of sortati) {
+    if (alesi.length >= max) break;
+    if (alesi.includes(c) || total + c.onorariu_eur > opt.buget_eur) continue;
+    alesi.push(c);
+    total += c.onorariu_eur;
   }
 
   alesi.sort((a, b) => b.scor - a.scor || a.creator_id.localeCompare(b.creator_id));

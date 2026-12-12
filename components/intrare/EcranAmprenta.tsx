@@ -189,7 +189,7 @@ export function EcranAmprenta({ brandId, url, custom = false }: EcranAmprentaPro
 
   return (
     <main className={styles.ecran}>
-      <header className={styles.bara}>
+      <header className={`${styles.bara} bara-plutitoare`}>
         <Link href="/" aria-label="OVRlap, înapoi la start">
           <Logo inaltime={32} />
         </Link>
@@ -386,21 +386,36 @@ export function EcranAmprenta({ brandId, url, custom = false }: EcranAmprentaPro
                     />
                   </div>
                   <div className={styles.camp}>
-                    <label className={styles.label} htmlFor="platforma">
-                      Platforma principală
-                    </label>
-                    <select
-                      id="platforma"
-                      className={styles.select}
-                      value={amprenta.platforma_principala}
-                      onChange={(e) => schimba((a) => ({ ...a, platforma_principala: e.target.value, platforme: [e.target.value] }))}
-                    >
-                      {PLATFORME.map((p) => (
-                        <option key={p.cheie} value={p.cheie}>
-                          {p.eticheta}
-                        </option>
-                      ))}
-                    </select>
+                    <span className={styles.label} id="eticheta-retele">
+                      Pe ce rețele (una sau mai multe)
+                    </span>
+                    <div className={styles.chipuri} style={{ margin: 0 }} role="group" aria-labelledby="eticheta-retele">
+                      {PLATFORME.map((p) => {
+                        const alese = amprenta.platforme.length ? amprenta.platforme : [amprenta.platforma_principala];
+                        const bifat = alese.includes(p.cheie);
+                        return (
+                          <button
+                            key={p.cheie}
+                            type="button"
+                            className={styles.chip}
+                            aria-pressed={bifat}
+                            onClick={() =>
+                              schimba((a) => {
+                                const curente = a.platforme.length ? a.platforme : [a.platforma_principala];
+                                const noi = bifat ? curente.filter((x) => x !== p.cheie) : [...curente, p.cheie];
+                                // măcar o rețea rămâne aleasă; prima din listă e cea principală
+                                if (noi.length === 0) return a;
+                                const ordonate = PLATFORME.map((x) => x.cheie).filter((x) => noi.includes(x));
+                                const principala = ordonate.includes(a.platforma_principala) ? a.platforma_principala : ordonate[0]!;
+                                return { ...a, platforme: ordonate, platforma_principala: principala };
+                              })
+                            }
+                          >
+                            {p.eticheta}
+                          </button>
+                        );
+                      })}
+                    </div>
                   </div>
                 </div>
                 <p className={styles.explicatie}>

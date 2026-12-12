@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { brandDupaId } from "@/data/branduri";
 import { EcranCampanie } from "@/components/campanie/EcranCampanie";
 import { creatorDupaId } from "@/lib/campanie/genereaza";
+import { reteaDeCampanie } from "@/lib/engine/platforma";
 
 export const metadata = { title: "Conceptul de campanie · OVRlap" };
 
@@ -19,6 +20,9 @@ export default async function Campanie({ searchParams }: { searchParams: Params 
   const brand = brandDupaId(unu(sp.brand));
   const creator = creatorDupaId(unu(sp.creator));
   if (!brand || !creator) notFound();
+  // Rețeaua vine de pe cardul din top 5 (?retea=); altfel, cea pe care ar posta creatorul pentru brand.
+  const cerut = unu(sp.retea);
+  const retea = cerut in PLATFORME ? cerut : (reteaDeCampanie(brand, creator) ?? brand.platforma_principala);
 
   return (
     <EcranCampanie
@@ -26,7 +30,8 @@ export default async function Campanie({ searchParams }: { searchParams: Params 
       creator_id={creator.id}
       numeBrand={brand.nume}
       handleCreator={creator.handle}
-      platforma={PLATFORME[brand.platforma_principala] ?? brand.platforma_principala}
+      platforma={PLATFORME[retea] ?? retea}
+      retea={retea}
     />
   );
 }

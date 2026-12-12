@@ -1,4 +1,5 @@
-// POST /api/campaign { brand_id, creator_id } -> ConceptCampanie (P4, ecranul 6).
+// POST /api/campaign { brand_id, creator_id, retea? } -> ConceptCampanie (P4, ecranul 6).
+// `retea` (tiktok | instagram | youtube) = rețeaua pe care postează creatorul, la campaniile pe mai multe rețele.
 // Întâi cache-ul (perechile din demo), apoi AI live. Clientul Anthropic se creează doar aici, din ANTHROPIC_API_KEY.
 import Anthropic from "@anthropic-ai/sdk";
 import { brandDupaId } from "@/data/branduri";
@@ -8,12 +9,14 @@ import { creatorDupaId, EroareCampanie, type ClientCampanie } from "@/lib/campan
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
+const RETELE = ["tiktok", "instagram", "youtube"];
+
 function json(status: number, corp: unknown) {
   return Response.json(corp, { status });
 }
 
 export async function POST(req: Request) {
-  let corp: { brand_id?: unknown; creator_id?: unknown };
+  let corp: { brand_id?: unknown; creator_id?: unknown; retea?: unknown };
   try {
     corp = await req.json();
   } catch {
@@ -21,13 +24,14 @@ export async function POST(req: Request) {
   }
   const brand_id = typeof corp?.brand_id === "string" ? corp.brand_id : "";
   const creator_id = typeof corp?.creator_id === "string" ? corp.creator_id : "";
+  const retea = typeof corp?.retea === "string" && RETELE.includes(corp.retea) ? corp.retea : undefined;
   if (!brand_id || !creator_id) {
     return json(400, { eroare: "cerere_invalida", mesaj: "Trimite brand_id și creator_id." });
   }
   if (!brandDupaId(brand_id)) return json(404, { eroare: "brand_necunoscut", mesaj: "Brand necunoscut." });
   if (!creatorDupaId(creator_id)) return json(404, { eroare: "creator_necunoscut", mesaj: "Creator necunoscut." });
 
-  const cache = conceptDinCache(brand_id, creator_id);
+  const cache = conceptDinCache(brand_id, creator_id, retea);
   if (cache) return json(200, cache);
 
   const cheie = process.env.ANTHROPIC_API_KEY;
@@ -39,7 +43,7 @@ export async function POST(req: Request) {
   }
   const client = new Anthropic({ apiKey: cheie }) as unknown as ClientCampanie;
   try {
-    const r = await obtineConcept({ brand_id, creator_id, client });
+    const r = await obtineConcept({ brand_id, creator_id, retea, client });
     return json(200, r);
   } catch (e) {
     if (e instanceof EroareCampanie) {

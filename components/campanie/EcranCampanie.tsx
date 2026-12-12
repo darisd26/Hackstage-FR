@@ -19,6 +19,8 @@ export interface EcranCampanieProps {
   numeBrand: string;
   handleCreator: string;
   platforma: string;
+  /** cheia rețelei (tiktok | instagram | youtube) trimisă la server */
+  retea?: string;
 }
 
 type Stare =
@@ -48,7 +50,7 @@ async function copiaza(text: string): Promise<boolean> {
   }
 }
 
-export function EcranCampanie({ brand_id, creator_id, numeBrand, handleCreator, platforma }: EcranCampanieProps) {
+export function EcranCampanie({ brand_id, creator_id, numeBrand, handleCreator, platforma, retea }: EcranCampanieProps) {
   const [stare, setStare] = useState<Stare>({ tip: "incarca" });
   const [lent, setLent] = useState(false);
   const [copiat, setCopiat] = useState<"nu" | "da" | "esec">("nu");
@@ -63,7 +65,7 @@ export function EcranCampanie({ brand_id, creator_id, numeBrand, handleCreator, 
         const r = await fetch("/api/campaign", {
           method: "POST",
           headers: { "content-type": "application/json" },
-          body: JSON.stringify({ brand_id, creator_id }),
+          body: JSON.stringify({ brand_id, creator_id, retea }),
           signal: ac.signal,
         });
         const corp = await r.json().catch(() => null);
@@ -110,7 +112,7 @@ export function EcranCampanie({ brand_id, creator_id, numeBrand, handleCreator, 
 
   return (
     <main className={styles.ecran}>
-      <header className={styles.bara}>
+      <header className={`${styles.bara} bara-plutitoare`}>
         <Logo inaltime={32} />
         <BadgeDateFictive />
       </header>
